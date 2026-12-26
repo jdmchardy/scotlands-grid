@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scotland's grid</title>
+<meta name="claude:search" content="Tabbed energy dashboard for Scotland's electricity. The first tab maps the real power lines, marks where they fill up and shows what each bottleneck costs. Other tabs cover wind farms and power lines being built and how much more power could get through each year, how long planning permission takes compared with building, a map of every renewable project with filters and each wind farm's turbines, what makes up the unit price, the options of a Scottish price or public ownership, all the data by date, and sources. Also called a grid monitor or wind curtailment tracker.">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="projects.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#grid">Scotland's grid</a>
+  <nav aria-label="Sections">
+    <a href="#grid">The grid today</a><a href="#coming">What’s coming</a><a href="#planning">Planning</a><a href="#projects">Projects map</a><a href="#unit-price">Unit price</a><a href="#options">Pricing and ownership</a><a href="#data">Data</a><a href="#sources">Sources</a>
+  </nav>
+</header>
+
+<main>
+<div class="view" id="grid">
+  <section class="band take">
+    <h1 id="gridhead">Scotland’s grid over the last 12 months</h1>
+    <ul id="gridfacts" class="takes"><li><p>Adding up the last 12 months…</p></li></ul>
+    <p class="small" id="gridsource"></p>
+  </section>
+  <section class="now" aria-label="Map of the grid">
+    <div class="mapwrap">
+      <div id="map" role="application" aria-label="Map of Scottish power lines, power stations and grid bottlenecks"></div>
+      <div class="overlay">
+        <div class="modes" role="group" aria-label="Map view"><button type="button" data-mode="cost" aria-pressed="true">Last 12 months</button><button type="button" data-mode="now" aria-pressed="false">Right now</button></div>
+        <h2 id="headline">Where the lines fill up</h2>
+        <p id="asof"></p>
+      </div>
+      <div class="mapkey" id="mapkey"></div>
+    </div>
+    <aside class="nowside" id="side"></aside>
+  </section>
+  <section class="band">
+    <h2>What happens when a line is full</h2>
+    <ol class="steps">
+      <li><h3>Each route has a limit</h3><p>NESO, which runs the grid, sets how much each group of lines can carry safely. The limit drops when equipment is out for repair or building work.</p></li>
+      <li><h3>Wind behind the limit is turned down</h3><p>On windy days more power wants to go south than fits. NESO asks some wind farms to stop. Most are paid for the income they lose.</p></li>
+      <li><h3>Another power station fills the gap</h3><p>Customers beyond the limit still need the power, so a plant on their side runs instead. It is often gas.</p></li>
+      <li><h3>The cost goes on bills</h3><p>Both payments are collected from electricity customers across Great Britain, under “balancing the grid”.</p></li>
+    </ol>
+  </section>
+  <section class="band tint">
+    <h2>The four limits, north to south</h2>
+    <div id="bounds" class="bounds"></div>
+    <p class="small" id="boundsource"></p>
+  </section>
+  <p class="next"><a href="#coming">Next: what’s being built</a></p>
+</div>
+
+<div class="view" id="coming" hidden>
+  <section class="band take">
+    <h1 id="cominghead">What is being built, and how much more power could get through</h1>
+    <ul id="comingfacts" class="takes"></ul>
+    <nav class="toc" aria-label="On this page"><a href="#wind-farms">Wind farms</a><a href="#getting-through">How much gets through</a><a href="#power-lines">Power lines</a><a href="#effect-on-bills">Effect on bills</a><a href="#outlook">NESO’s forecast</a></nav>
+  </section>
+  <section id="wind-farms" class="band tint">
+    <h2>Wind farms on the way</h2>
+    <div class="two">
+      <figure><figcaption>Wind power in Scotland if every project is built, GW</figcaption><div id="windchart"></div></figure>
+      <div><h3>By type and stage, GW</h3><div class="scroll"><table class="snug" id="stages"></table></div><p class="small" id="stagenote"></p></div>
+    </div>
+    <h3>The largest projects</h3>
+    <div class="scroll"><table class="snug" id="biggest"></table></div>
+    <p class="small" id="bignote"></p>
+  </section>
+  <section id="getting-through" class="band">
+    <h2 id="throughhead">How much of that power could get through?</h2>
+    <div class="rowhead"><p id="throughask">If these are built</p><div class="presets small3" role="group" aria-labelledby="throughask"><button type="button" data-stage="building">Only those being built</button><button type="button" data-stage="permitted">Those with permission too</button><button type="button" data-stage="all">Everything applied for</button></div></div>
+    <p class="lede" id="throughtext"></p>
+    <figure><figcaption>Scottish wind power a year, TWh</figcaption><div id="throughchart"></div></figure>
+    <p class="small" id="throughnote"></p>
+  </section>
+  <section id="power-lines" class="band tint">
+    <h2>Power lines, and when they are due</h2>
+    <div class="scroll"><table class="stack" id="projects-lines"></table></div>
+    <p class="small" id="projectnote"></p>
+    <figure><figcaption id="replaycap"></figcaption><div id="replay"></div><p class="small" id="replaynote"></p></figure>
+  </section>
+  <section id="effect-on-bills" class="band">
+    <h2 id="uphead">What the upgrades are expected to do to bills, per year</h2>
+    <div class="two"><div id="home" class="hbars"></div><p class="lede" id="homenote"></p></div>
+  </section>
+  <section id="outlook" class="band tint">
+    <h2>NESO’s forecast at each limit</h2>
+    <p class="lede" id="enough"></p>
+    <div class="four" id="growth"></div>
+  </section>
+  <p class="next"><a href="#planning">Next: how long permission takes</a></p>
+</div>
+
+<div class="view" id="planning" hidden>
+  <section class="band take">
+    <h1 id="planninghead">Getting permission, and building</h1>
+    <ul id="planningfacts" class="takes"></ul>
+    <p class="small" id="planningsource"></p>
+    <nav class="toc" aria-label="On this page"><a href="#stages-in-years">Time at each stage</a><a href="#in-the-system">Inside an application</a><a href="#cost-of-delay">What it costs</a><a href="#why-it-takes-time">Why, and what is changing</a></nav>
+  </section>
+  <section id="stages-in-years" class="band tint">
+    <h2>Planning time and building time</h2>
+    <p class="lede" id="stagelede"></p>
+    <figure><figcaption>Typical years at each stage, Scottish wind farms</figcaption><div id="stagekey"></div><div id="stagebars" class="hbars"></div><div id="stagetable"></div></figure>
+    <p class="small" id="stagesnote"></p>
+    <div id="stagefacts" class="facts pair"></div>
+  </section>
+  <section id="in-the-system" class="band">
+    <h2>Where the time goes once an application is in</h2>
+    <div class="two">
+      <div><div class="scroll"><table class="snug" id="decided"></table></div><p class="small" id="decidednote"></p></div>
+      <div id="decidedfacts" class="facts"></div>
+    </div>
+  </section>
+  <section id="cost-of-delay" class="band tint">
+    <h2>What planning and delay cost</h2>
+    <p class="lede">The direct cost is a small part of a wind farm’s budget. The larger cost is delay, above all to power lines, because full lines add to every electricity bill.</p>
+    <div id="costboxes" class="bounds"></div>
+  </section>
+  <section id="why-it-takes-time" class="band">
+    <h2>Why it takes time, and what is changing</h2>
+    <div class="two"><div class="facts"><h3>Why it takes time</h3><ul id="whyslow" class="points"></ul></div><div class="facts"><h3>What is changing</h3><ul id="changing" class="points"></ul></div></div>
+  </section>
+  <p class="next"><a href="#projects">Next: every project on a map</a></p>
+</div>
+
+<div class="view" id="projects" hidden>
+  <section class="band slim"><h1>Every renewable project on a map</h1>
+    <p class="lede">Wind, solar, battery, hydro and other schemes, from planning to running. Select one for its dates, its connection to the grid and, for wind farms, where each turbine stands. The estimates under <a href="#getting-through">What’s coming</a> use the wind farms here.</p></section>
+  <div class="proj" id="pj">
+    <div class="pj-stage" id="pj-stage">
+      <div id="pj-map" role="application" aria-label="Map of renewable energy projects in Scotland. The Projects list has the same information."></div>
+      <p class="pj-wait" id="pj-wait" role="status">Loading</p>
+      <div class="pj-tip" id="pj-tip" hidden></div>
+      <div class="pj-size" id="pj-size"></div>
+      <button type="button" class="pj-lost" id="pj-lost" hidden></button>
+    </div>
+    <aside class="pj-panel" id="pj-panel" aria-label="Projects and filters">
+      <p class="pj-read" id="pj-read" aria-live="polite">Loading projects</p>
+      <div class="pj-tabs" role="tablist"><button type="button" role="tab" id="pj-tab-filters" aria-controls="pj-filters" aria-selected="true">Filters</button><button type="button" role="tab" id="pj-tab-list" aria-controls="pj-list" aria-selected="false">Projects</button></div>
+      <div class="pj-tab" id="pj-filters" role="tabpanel" aria-labelledby="pj-tab-filters">
+        <fieldset><legend>Type of development</legend><button type="button" class="link side" id="pj-all">Show all</button><div id="pj-types"></div></fieldset>
+        <fieldset><legend>Planning phase</legend><div id="pj-phases"></div></fieldset>
+        <div class="pj-pairs">
+          <label>Council area<select id="pj-council"></select></label>
+          <label id="pj-minbox">Capacity<select id="pj-min"><option value="0">Any size</option><option value="1">1 MW or more</option><option value="10">10 MW or more</option><option value="50">50 MW or more</option><option value="100">100 MW or more</option><option value="500">500 MW or more</option></select></label>
+          <label id="pj-deciderbox">Decided by<select id="pj-decider"><option value="">Anyone</option><option value="min">Scottish Ministers</option><option value="sea">Marine Directorate</option><option value="loc">Local planning authority</option></select></label>
+          <div role="group" aria-label="Colour by"><span>Colour by</span><div class="presets" id="pj-colour"><button type="button" data-v="type">Type</button><button type="button" data-v="phase">Phase</button></div></div>
+        </div>
+        <label class="check"><input type="checkbox" id="pj-lines"> <span>Main power lines, with <b class="jamkey">bottlenecks</b> in orange</span></label>
+        <label class="check" id="pj-posbox"><input type="checkbox" id="pj-pos"> Only wind farms with turbine positions</label>
+        <label class="check" id="pj-footbox"><input type="checkbox" id="pj-foot"> Outline wind farm sites</label>
+        <button type="button" class="link" id="pj-reset">Reset filters</button>
+        <fieldset class="gap"><legend>Data on the map</legend><div id="pj-files"></div></fieldset>
+        <fieldset><legend>Add your own file</legend><p class="soft">A CSV with names and coordinates, such as the next quarterly planning database. It stays in your browser.</p><input type="file" id="pj-file" accept=".csv,text/csv" aria-label="Choose a CSV file"><p class="soft" id="pj-filenote" role="status"></p></fieldset>
+        <p class="soft">Capacity is the most a project can produce at one moment, not what it makes in a year. <a href="#project-sources">Sources for this map</a></p>
+      </div>
+      <div class="pj-tab" id="pj-list" role="tabpanel" aria-labelledby="pj-tab-list" hidden>
+        <label>Search by name, developer, council or reference<input type="search" id="pj-q" autocomplete="off"></label>
+        <div class="pj-pairs"><label>Sort by<select id="pj-sort"><option value="mw">Largest first</option><option value="wait">Longest wait for a decision</option><option value="new">Newest application</option><option value="az">Name A to Z</option></select></label><button type="button" class="go" id="pj-copy">Copy as CSV</button></div>
+        <label class="check"><input type="checkbox" id="pj-only"> Only projects missing from the map</label>
+        <p class="soft" id="pj-note"></p>
+        <ul id="pj-items"></ul>
+        <button type="button" class="link" id="pj-more" hidden>Show 60 more</button>
+      </div>
+      <div class="pj-tab pj-site" id="pj-site" hidden></div>
+    </aside>
+  </div>
+  <p class="next"><a href="#unit-price">Next: what makes up a unit</a></p>
+</div>
+
+<div class="view" id="unit-price" hidden>
+  <section class="band">
+    <div class="rowhead"><h1 id="unithead">What makes up a unit</h1><div class="presets small3" role="group" aria-label="Area"><button type="button" data-area="north">North Scotland</button><button type="button" data-area="south">South Scotland</button><button type="button" data-area="gb">GB average</button></div></div>
+    <p class="lede" id="unitsub"></p>
+    <div class="two wide">
+      <div id="unit" class="unit"></div>
+      <div id="reasons" class="facts"></div>
+    </div>
+  </section>
+  <p class="next"><a href="#options">Next: pricing and ownership</a></p>
+</div>
+
+<div class="view" id="options" hidden>
+  <section class="band take">
+    <h1>Two proposals people ask about</h1>
+    <p class="lede">Neither is government policy. For each, this shows an estimate, the main arguments on both sides and where it stands.</p>
+    <nav class="toc" aria-label="On this page"><a href="#own-price">A separate Scottish price</a><a href="#ownership">Public ownership</a><a href="#exports">Exports and owners</a><a href="#reading">Further reading</a></nav>
+  </section>
+  <section id="own-price" class="band tint">
+    <h2>A separate wholesale price for Scotland</h2>
+    <div class="two wide">
+      <div><p class="lede" id="ownlede"></p>
+        <figure class="gap"><figcaption id="owncap"></figcaption><div id="ownbars" class="hbars"></div><p class="small" id="ownnote"></p></figure></div>
+      <div id="ownfacts" class="facts"></div>
+    </div>
+    <div class="two wide"><div class="facts"><h3>Arguments for</h3><ul id="ownfor" class="points"></ul></div><div class="facts"><h3>Arguments against</h3><ul id="ownagainst" class="points"></ul></div></div>
+  </section>
+  <section id="ownership" class="band">
+    <h2>Public ownership of energy companies</h2>
+    <div class="two wide">
+      <div><p class="lede" id="publede"></p>
+        <figure class="gap"><figcaption id="pubcap"></figcaption><div id="pubbars" class="hbars"></div><p class="small" id="pubnote"></p></figure></div>
+      <div id="pubfacts" class="facts"></div>
+    </div>
+    <div class="two wide"><div class="facts"><h3>Arguments for</h3><ul id="pubfor" class="points"></ul></div><div class="facts"><h3>Arguments against</h3><ul id="pubagainst" class="points"></ul></div></div>
+    <h3>How three other places do it</h3>
+    <div id="abroad" class="bounds"></div>
+  </section>
+  <section id="exports" class="band tint">
+    <h2>What Scotland’s exports sell for, and who owns the wind farms</h2>
+    <div class="two wide">
+      <div><div id="soldbars" class="hbars"></div><p class="small" id="soldnote"></p></div>
+      <div><div class="scroll"><table class="snug" id="owners"></table></div><p class="small" id="ownersnote"></p></div>
+    </div>
+  </section>
+  <section id="reading" class="band"><h2>Further reading</h2><ul id="readlist" class="points cols"></ul></section>
+  <p class="next"><a href="#data">Next: all the data</a></p>
+</div>
+
+<div class="view" id="data" hidden>
+<section class="band slim"><h1>All the data</h1><p class="lede">Pick a period. Everything on this tab follows it.</p></section>
+<div class="filters" id="filters">
+  <div class="presets" role="group" aria-label="Period">
+    <button type="button" data-days="7">7 days</button><button type="button" data-days="30">30 days</button><button type="button" data-days="90">90 days</button><button type="button" data-days="365">12 months</button>
+  </div>
+  <form id="range"><label for="from">From</label><input type="date" id="from"><label for="to">to</label><input type="date" id="to"><button type="submit">Show</button></form>
+  <p id="coverage" role="status"></p>
+</div>
+
+<div id="period">
+<section id="cost" class="band">
+  <div class="lead">
+    <div>
+      <h2 id="costhead">What the bottlenecks cost</h2>
+      <p class="hero" id="costhero">–</p>
+      <p id="costsub" class="sub"></p>
+      <div id="costsplit"></div>
+    </div>
+    <figure><figcaption id="costcap">Cost of working round full lines</figcaption><div id="costchart"></div></figure>
+  </div>
+  <div class="two">
+    <div class="prose"><h3>What is paid when a line fills up</h3>
+      <p>The wind farm has already sold its power and keeps that money. Most are also paid for the subsidy they lose by stopping, while some on fixed-price contracts pay instead. A plant beyond the full line is paid to run in its place, usually on gas.</p></div>
+    <div id="pricebars"></div>
+  </div>
+  <div class="receipt" id="receipt"></div>
+</section>
+
+<section id="bottlenecks" class="band tint">
+  <h2>What removing each limit would have saved</h2>
+  <div class="two">
+    <div class="prose"><p class="lede" id="queuetext"></p><div id="lostwhere"></div></div>
+    <div id="queue" class="hbars"></div>
+  </div>
+</section>
+
+<section id="fixes" class="band">
+  <div><h3 id="fixhead">Lines, storage or flexible demand</h3>
+  <p class="lede" id="fixlede">Each curve replays the chosen period with one thing added, and shows how much lower the cost would have been.</p></div>
+  <div class="fix">
+    <figure><figcaption>Saved over the period, by size of the fix</figcaption><div id="fixchart"></div></figure>
+    <div class="fixside">
+      <label for="hours">Hours the storage can run for <output id="hoursout">8</output></label>
+      <input type="range" id="hours" min="0" max="7" step="1" value="3">
+      <div id="fixnotes"></div>
+    </div>
+  </div>
+</section>
+
+<section id="supply" class="band tint">
+  <h2 id="supplyhead">Supply and demand</h2>
+  <div id="supplystats" class="stats"></div>
+  <figure><figcaption>Scottish generation by source, with demand</figcaption><div id="supplychart"></div></figure>
+  <figure><figcaption id="exportcap">Power sent to England and Wales</figcaption><div id="exportchart"></div></figure>
+</section>
+
+<section id="farms" class="band">
+  <h2>Wind farms</h2>
+  <p class="lede" id="farmlede"></p>
+  <p class="search"><label for="find">Find a wind farm</label><input id="find" type="search" autocomplete="off"></p>
+  <div class="scroll"><table class="stack" id="farmtable"></table></div>
+  <button type="button" id="more" hidden>Show all</button>
+</section>
+</div>
+<p class="next"><a href="#sources">Next: sources, and what is estimated</a></p>
+</div>
+
+<div class="view" id="sources" hidden>
+<section class="band">
+  <h1>Sources, and what is estimated</h1>
+  <div class="two">
+    <div class="prose">
+      <h3>Measured</h3>
+      <p>Payments to wind farms, the energy switched off and each station's metered output come from Elexon, which settles the electricity market. Demand, flows to England, line limits and official bottleneck costs come from NESO, which runs the grid. The unit price comes from Ofgem’s price cap models. Household savings from upgrades are Ofgem’s estimates, checked by the National Audit Office. Network returns come from Ofgem.</p>
+      <p>Projects and their stages come from the UK Government’s planning database, <span data-edition="projects"></span>. Connection dates come from NESO’s connection register, <span data-edition="register"></span>. Scoping dates come from the Scottish Government’s consents register.</p>
+      <h3>Estimated</h3>
+      <p><b>What each bottleneck cost.</b> NESO publishes how much power wants to cross each limit and how much fits. When several are full at once, each layer of the excess is shared equally between the limits that hold it back. NESO’s own cost for each limit is lower, because it books only part of its total that way.</p>
+      <p><b>What upgrades would save.</b> The last 12 months replayed half hour by half hour, with the new line’s capacity added. It assumes the same weather, wind farms and prices. More wind farms are coming, which will use up part of the room. Savings are counted against what was paid out, before taking off what some farms paid back, so they can come out slightly above the net cost.</p>
+      <p id="throughmethod"></p>
+      <p><b>Planning and building times.</b> The middle project of all those in the planning database that finished a stage since 2015. Adding the stages gives a rough total, because different projects are counted in each. Scoping requests were matched to applications by name, so some were missed.</p>
+      <p><b>Replacement power.</b> The largest part of the bottleneck cost, and the least certain. Nobody records which plant replaced which wind farm. For each half hour, the energy switched off in Scotland is matched to energy bought elsewhere in Great Britain, at that half hour's average price, and never more than was bought.</p>
+      <p><b>A Scottish price.</b> The last 12 months replayed with a separate wholesale price for Scotland. It matches Britain’s until more power wants to go south than fits, then drops. The smaller drop is to 4p a unit when the border is full. The bigger one is to nothing when the border or the north of England is full. Half the wind switched off cost more than 1.4p a unit to stop, so it would have run for free. The drop is applied to the energy part of the price cap. Weather, wind farms and demand stay the same.</p>
+      <p><b>What wind costs.</b> Nobody publishes what each farm costs to run. This uses the prices new wind farms accepted in the 2026 government auction, 7.2p a unit on land and 8.9p at sea in 2024 money, raised 6% for inflation. Older farms at sea cost more than that to build.</p>
+      <p><b>Public ownership.</b> The network saving is shareholders’ 2024–25 return across Britain’s electricity networks, less what the same money would cost at 2.3% above inflation. The supplier saving is the profit Ofgem allows in the price cap. None of it counts the cost of the changeover, or whether a public owner would run things better or worse.</p>
+      <p><b>Output now.</b> Meter readings take about a week. The map uses each station's declared plan, adjusted for the grid operator's instructions.</p>
+      <p><b>Scottish demand now.</b> Published a day or more late, so the live figure is Great Britain's demand multiplied by Scotland's usual share at this time of day.</p>
+      <p><b>Reports by companies and campaign groups</b> are listed as further reading only. Their figures are not used here.</p>
+      <h3>Not included</h3>
+      <p>Small wind and solar connected to local networks shows up as lower demand, not as generation. Over the past year the stations counted here made about a tenth less than demand and exports imply, so total generation is a little understated. A few payments to wind farms are for balancing the whole system, not a bottleneck. Positions of power stations are approximate, and undersea cables are drawn as sketches.</p>
+    </div>
+    <div>
+      <h3>Where the numbers come from</h3>
+      <ul id="sourcelist" class="points gap"></ul>
+      <h3 class="gap">Data held, and when it was checked</h3>
+      <div class="scroll"><table id="feeds"></table></div>
+      <p class="small" id="feednote"></p>
+      <p class="small">Contains BMRS data © Elexon Limited copyright and database right 2026. Supported by National Energy SO Open Data. Coastline contains OS data © Crown copyright and database right. Power lines © OpenStreetMap contributors, under the ODbL, via Overture Maps.</p>
+    </div>
+  </div>
+</section>
+<section class="band tint" id="project-sources">
+  <h2>Sources for the projects map</h2>
+  <div class="bounds">
+    <div class="bound"><h3>Planning database</h3><p>Every Scottish project of 150 kW or more, from application to closure, with its size, dates and developer. Before 2021 the threshold was 1 MW, so some small older schemes are missing. <a href="https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract" target="_blank" rel="noopener">UK Government, <span data-edition="projects"></span></a></p></div>
+    <div class="bound"><h3>Heat Map supply points</h3><p>Electricity and heat sources mapped for the national heat map. It gives a size band, not a capacity. Its 11 fossil fuel and nuclear sites are left out here. <a href="https://www.spatialdata.gov.scot/geonetwork/srv/api/records/755cf8f1-6425-4de3-8799-5d6e6099d3c8" target="_blank" rel="noopener">Scottish Government, November 2023</a></p></div>
+    <div class="bound"><h3>Onshore wind farm sites</h3><p>Approximate site outlines, and the only set with schemes at scoping, before an application is made. It has no capacities and leaves out refused and withdrawn schemes. Some farms appear more than once. <a href="https://www.spatialdata.gov.scot/geonetwork/srv/api/records/b57cabf0-0551-4c57-ae39-d32720e22ab6" target="_blank" rel="noopener">NatureScot</a></p></div>
+    <div class="bound"><h3>Turbine positions</h3><p><a href="https://www.spatialdata.gov.scot/geonetwork/srv/api/records/1ab6d829-9f6d-4fee-bd4a-f267d01bb292" target="_blank" rel="noopener">Highland Council</a>, scoping to built, to 31 December 2025, less 15 old layouts with unknown positions. <a href="https://maps-north-ayrshire.opendata.arcgis.com/datasets/38a6767372514e9a9362abb5dbabbe8a_0" target="_blank" rel="noopener">North Ayrshire Council</a>, approved turbines only. For farms decided by Scottish Ministers, positions were read automatically from the <a href="https://energyconsents.scot/ApplicationSearch.aspx" target="_blank" rel="noopener">case files</a>, so check them against the document named beside each layout.</p></div>
+    <div class="bound"><h3>Links to the grid</h3><p>Connection years come from <a href="https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register" target="_blank" rel="noopener">NESO’s connection register</a>, for wind farms of 10 MW or more that are not yet running. Output and payments are Elexon’s, for the last 12 months. Projects were matched to power stations by name and distance.</p></div>
+    <div class="bound"><h3>Not on the map</h3><p>Two sets of turbine positions can’t be republished: <a href="https://data.spatialhub.scot/dataset/wind_turbines-is" target="_blank" rel="noopener">Spatial Hub</a> and <a href="https://data-moray.opendata.arcgis.com/datasets/3af52ce7fed049c79ba57f80c66fc1bc_9" target="_blank" rel="noopener">Moray Council</a>. Spatial Hub also has <a href="https://data.spatialhub.scot/dataset/renewable_energy_sites-is" target="_blank" rel="noopener">renewable sites from council records</a>, behind a sign-in. If you have access, add the file on the map’s Filters tab.</p></div>
+  </div>
+  <p class="small">Contains public sector information licensed under the Open Government Licence v3.0. © Scottish Government © Crown copyright and database rights 2026 OS AC0000849451. Contains NatureScot, Highland Council and North Ayrshire Council information. Terrain: Mapzen terrain tiles, including Copernicus EU-DEM and SRTM data.</p>
+</section>
+</div>
+</main>
+<div id="tip" class="tip" role="status" hidden></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/util.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/map.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{
+ "times": {
+  "since": 2015,
+  "scoped": {
+   "n": 29,
+   "matched": 46,
+   "years": 3.8,
+   "least": 1.4,
+   "most": 6.4
+  },
+  "kinds": [
+   {
+    "name": "Onshore, 50 MW or more",
+    "years": {
+     "scoping": 1.0,
+     "decision": 2.8,
+     "start": 2.9,
+     "build": 2.1
+    },
+    "n": {
+     "scoping": 29,
+     "decision": 80,
+     "start": 35,
+     "build": 28
+    }
+   },
+   {
+    "name": "Onshore, 5 to 50 MW",
+    "years": {
+     "decision": 2.0,
+     "start": 2.8,
+     "build": 1.3
+    },
+    "n": {
+     "decision": 145,
+     "start": 75,
+     "build": 78
+    }
+   },
+   {
+    "name": "Offshore",
+    "years": {
+     "decision": 1.6,
+     "start": 4.0,
+     "build": 2.6
+    },
+    "n": {
+     "decision": 11,
+     "start": 7,
+     "build": 6
+    }
+   }
+  ]
+ },
+ "waiting": {
+  "n": 23,
+  "years": 3,
+  "checked": "26 December 2026"
+ },
+ "decided": {
+  "year": "2025–26",
+  "all": 61,
+  "approved": 57,
+  "referred": 6,
+  "days": {
+   "plain": {
+    "check": 24,
+    "consult": 316,
+    "inquiry": null,
+    "decide": 212,
+    "all": 567
+   },
+   "referred": {
+    "check": 12,
+    "consult": 411,
+    "inquiry": 524,
+    "decide": 340,
+    "all": 1427
+   }
+  },
+  "council_days": 161,
+  "other_days": 119,
+  "developer_days": 181,
+  "lines": 68,
+  "lines_days": 268,
+  "target_new": 46
+ },
+ "cost": {
+  "before": 81,
+  "all": 1588,
+  "low": [
+   36,
+   1241
+  ],
+  "high": [
+   199,
+   2205
+  ],
+  "years": 8,
+  "years_low": 5,
+  "years_high": 13,
+  "build_years": 2
+ },
+ "applications": {
+  "first": 90,
+  "first_year": "2021–22",
+  "last": 171,
+  "last_year": "2024–25",
+  "latest": 139,
+  "latest_year": "2025–26",
+  "staff_first": 24,
+  "staff_now": 70
+ },
+ "report": {
+  "source": "Scottish Government, Energy Consents Unit annual report 2025–26",
+  "url": "https://www.gov.scot/publications/energy-consents-unit-annual-report-2025-26/pages/4/"
+ },
+ "report_before": {
+  "source": "the same report",
+  "url": "https://www.gov.scot/publications/energy-consents-unit-annual-report-2025-26/pages/3/"
+ },
+ "register": {
+  "source": "Scottish Government consents register",
+  "url": "https://energyconsents.scot/"
+ },
+ "consultation": {
+  "source": "UK Government consultation, 2024",
+  "url": "https://assets.publishing.service.gov.uk/media/672107c587df31a87d8c482f/electricity-infrastructure-consenting-scotland-consultation-document.pdf"
+ },
+ "impact": {
+  "source": "UK Government impact assessment, 2025",
+  "url": "https://assets.publishing.service.gov.uk/media/6819dafaa8cdfb0ccdb8e082/Annex_3_Planning_and_Infrastructure_Bill_Impact_Assessment_-_Scottish_Consenting_Reforms.pdf"
+ },
+ "arup": {
+  "source": "Arup for the UK Government, 2025",
+  "url": "https://assets.publishing.service.gov.uk/media/68ba91f411b4ded2da19fe92/onshore-wind-and-solar-pv-cost-electricity-report-update-2024.pdf"
+ },
+ "taskforce": {
+  "source": "Onshore Wind Taskforce, 2025",
+  "url": "https://assets.publishing.service.gov.uk/media/68678b6bd520affe4e581cc1/onshore-wind-taskforce-strategy.pdf"
+ },
+ "letter": {
+  "source": "Scottish Government letter, January 2026",
+  "url": "https://www.gov.scot/publications/planning-and-infrastructure-act-2025-objections-to-energy-consent-applications-ministerial-letter/"
+ }
+}

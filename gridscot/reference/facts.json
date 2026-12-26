@@ -1,0 +1,496 @@
+{
+ "tnuos_avg": {
+  "text": "£ per kW a year for a wind farm to use the transmission network, 2026/27",
+  "average": 12.12,
+  "north": 27.14,
+  "south_west": 15.52,
+  "borders": 8.9,
+  "south_west_england": -8.46,
+  "source": "NESO, final transmission charges 2026/27",
+  "url": "https://www.neso.energy/document/376336/download"
+ },
+ "boundaries": [
+  {
+   "id": "SSEN-S",
+   "code": "B2",
+   "name": "Highlands to Perthshire",
+   "short": "Highlands",
+   "gw": 2.6,
+   "where": "on the way out of the Highlands",
+   "weak": "Killin to Errochty",
+   "weak_kv": 132,
+   "line": [
+    [
+     55.98,
+     -7.322
+    ],
+    [
+     56.028,
+     -6.737
+    ],
+    [
+     56.131,
+     -6.211
+    ],
+    [
+     56.358,
+     -5.665
+    ],
+    [
+     56.566,
+     -5.372
+    ],
+    [
+     56.929,
+     -3.93
+    ],
+    [
+     56.93,
+     -3.362
+    ],
+    [
+     56.834,
+     -2.073
+    ],
+    [
+     56.87,
+     -0.912
+    ]
+   ],
+   "what": "Power from the far north and Moray squeezes past here to reach the rest of Scotland. The weakest link is a 132kV line, a third of the voltage of the main routes.",
+   "source": "NESO Electricity Ten Year Statement 2025",
+   "url": "https://www.neso.energy/publications/electricity-ten-year-statement-etys",
+   "label": [
+    57.0,
+    -1.55
+   ],
+   "span": [
+    -6.4,
+    -1.6
+   ]
+  },
+  {
+   "id": "SSE-SP",
+   "code": "B4",
+   "name": "North of Scotland to central belt",
+   "short": "Central belt",
+   "gw": 4.0,
+   "where": "between the north and the central belt",
+   "weak": "Tealing to Westfield",
+   "weak_kv": 275,
+   "line": [
+    [
+     55.218,
+     -6.413
+    ],
+    [
+     55.242,
+     -5.795
+    ],
+    [
+     55.337,
+     -5.536
+    ],
+    [
+     55.474,
+     -5.448
+    ],
+    [
+     55.699,
+     -5.397
+    ],
+    [
+     55.77,
+     -5.336
+    ],
+    [
+     55.867,
+     -5.31
+    ],
+    [
+     56.004,
+     -5.193
+    ],
+    [
+     56.139,
+     -5.023
+    ],
+    [
+     56.237,
+     -4.675
+    ],
+    [
+     56.302,
+     -4.712
+    ],
+    [
+     56.353,
+     -4.822
+    ],
+    [
+     56.38,
+     -5.108
+    ],
+    [
+     56.401,
+     -5.132
+    ],
+    [
+     56.447,
+     -5.094
+    ],
+    [
+     56.374,
+     -4.659
+    ],
+    [
+     56.151,
+     -4.312
+    ],
+    [
+     56.11,
+     -4.183
+    ],
+    [
+     56.185,
+     -3.944
+    ],
+    [
+     56.201,
+     -3.359
+    ],
+    [
+     56.267,
+     -3.377
+    ],
+    [
+     56.368,
+     -3.243
+    ],
+    [
+     56.46,
+     -2.935
+    ],
+    [
+     56.455,
+     -2.732
+    ],
+    [
+     56.62,
+     -1.671
+    ]
+   ],
+   "what": "Everything the north makes and does not use has to cross here to reach Edinburgh, Glasgow and England. The tightest point is near Dundee.",
+   "source": "NESO Electricity Ten Year Statement 2025",
+   "url": "https://www.neso.energy/publications/electricity-ten-year-statement-etys",
+   "label": [
+    56.52,
+    -1.55
+   ],
+   "span": [
+    -5.75,
+    -1.6
+   ]
+  },
+  {
+   "id": "SCOTEX",
+   "code": "B6",
+   "name": "Scotland to England",
+   "short": "The border",
+   "gw": 6.7,
+   "where": "at the border with England",
+   "weak": "Moffat to Harker",
+   "weak_kv": 400,
+   "line": [
+    [
+     54.484,
+     -5.625
+    ],
+    [
+     54.558,
+     -5.168
+    ],
+    [
+     54.652,
+     -4.099
+    ],
+    [
+     54.718,
+     -3.844
+    ],
+    [
+     54.82,
+     -3.58
+    ],
+    [
+     54.946,
+     -3.368
+    ],
+    [
+     54.998,
+     -3.034
+    ],
+    [
+     55.137,
+     -2.83
+    ],
+    [
+     55.169,
+     -2.709
+    ],
+    [
+     55.249,
+     -2.615
+    ],
+    [
+     55.259,
+     -2.647
+    ],
+    [
+     55.318,
+     -2.554
+    ],
+    [
+     55.358,
+     -2.464
+    ],
+    [
+     55.348,
+     -2.382
+    ],
+    [
+     55.364,
+     -2.342
+    ],
+    [
+     55.409,
+     -2.332
+    ],
+    [
+     55.439,
+     -2.2
+    ],
+    [
+     55.47,
+     -2.169
+    ],
+    [
+     55.632,
+     -2.328
+    ],
+    [
+     55.644,
+     -2.232
+    ],
+    [
+     55.759,
+     -2.112
+    ],
+    [
+     55.881,
+     -1.543
+    ],
+    [
+     56.17,
+     -0.58
+    ]
+   ],
+   "what": "Two sets of pylons and one undersea cable carry nearly all of Scotland’s exports to England.",
+   "source": "NESO Electricity Ten Year Statement 2025",
+   "url": "https://www.neso.energy/publications/electricity-ten-year-statement-etys",
+   "label": [
+    55.86,
+    -1.3
+   ],
+   "span": [
+    -5.0,
+    -1.35
+   ]
+  },
+  {
+   "id": "SSHARN",
+   "code": "B7a",
+   "name": "North of England to Lancashire and Yorkshire",
+   "short": "North of England",
+   "gw": 9.4,
+   "where": "in the north of England",
+   "weak": "Penwortham to Washway Farm",
+   "weak_kv": 275,
+   "line": [
+    [
+     53.758,
+     -4.982
+    ],
+    [
+     53.819,
+     -4.376
+    ],
+    [
+     53.829,
+     -3.62
+    ],
+    [
+     53.788,
+     -3.232
+    ],
+    [
+     53.679,
+     -2.803
+    ],
+    [
+     53.779,
+     -2.53
+    ],
+    [
+     53.881,
+     -2.388
+    ],
+    [
+     54.033,
+     -1.722
+    ],
+    [
+     54.168,
+     -0.279
+    ],
+    [
+     54.333,
+     0.602
+    ],
+    [
+     54.387,
+     1.063
+    ]
+   ],
+   "what": "Scottish wind that gets over the border then meets wind and nuclear power from the north of England here, and they compete for the same lines.",
+   "source": "NESO Electricity Ten Year Statement 2025",
+   "url": "https://www.neso.energy/publications/electricity-ten-year-statement-etys",
+   "label": [
+    54.22,
+    0.12
+   ],
+   "span": [
+    -3.9,
+    0.1
+   ]
+  }
+ ],
+ "links": [
+  {
+   "name": "Western Link",
+   "gw": 2.2,
+   "state": "running",
+   "text": "Hunterston to north Wales. Lifts the England border limit from about 4.5 GW to about 6.7 GW.",
+   "line": [
+    [
+     55.72,
+     -4.89
+    ],
+    [
+     55.2,
+     -5.35
+    ],
+    [
+     54.5,
+     -5.05
+    ],
+    [
+     53.9,
+     -4.3
+    ],
+    [
+     53.45,
+     -3.5
+    ],
+    [
+     53.23,
+     -3.05
+    ]
+   ],
+   "source": "UKERC",
+   "url": "https://ukerc.ac.uk/news/transmission-network-unavailability-the-quiet-driving-force-behind-rising-curtailment-costs-in-great-britain/"
+  },
+  {
+   "name": "Moyle",
+   "gw": 0.5,
+   "state": "running",
+   "text": "Ayrshire to Northern Ireland.",
+   "line": [
+    [
+     55.07,
+     -4.98
+    ],
+    [
+     54.95,
+     -5.4
+    ],
+    [
+     54.84,
+     -5.77
+    ]
+   ],
+   "source": "Elexon",
+   "url": "https://data.elexon.co.uk"
+  },
+  {
+   "name": "Eastern Green Link 1",
+   "gw": 2.0,
+   "state": "planned",
+   "text": "Torness to County Durham. Funding approved by Ofgem in November 2024.",
+   "line": [
+    [
+     55.97,
+     -2.41
+    ],
+    [
+     55.85,
+     -1.5
+    ],
+    [
+     55.2,
+     -1.1
+    ],
+    [
+     54.81,
+     -1.3
+    ]
+   ],
+   "source": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/sites/default/files/2024-11/EGL1%20Project%20Assessment%20Decision%20Final.pdf"
+  },
+  {
+   "name": "Eastern Green Link 2",
+   "gw": 2.0,
+   "state": "planned",
+   "text": "Peterhead to Drax in Yorkshire. About £4.3bn, due in 2029 when approved.",
+   "line": [
+    [
+     57.48,
+     -1.79
+    ],
+    [
+     57.0,
+     -0.9
+    ],
+    [
+     55.8,
+     -0.5
+    ],
+    [
+     54.4,
+     0.0
+    ],
+    [
+     53.95,
+     -0.15
+    ],
+    [
+     53.74,
+     -0.99
+    ]
+   ],
+   "source": "Ofgem and SSEN Transmission",
+   "url": "https://ssen-transmission.co.uk/news/news--views/2024/3/eastern-green-link-2-receives-provisional-regulatory-approval"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "quarter": "January 2027 - March 2027",
+ "kwh": 2500,
+ "regions": [
+  {
+   "id": "north",
+   "name": "North of Scotland",
+   "rate": 32.4,
+   "parts": {
+    "energy": 18.36,
+    "standby": 1.42,
+    "wires": 3.7,
+    "balancing": 1.34,
+    "policy": 3.0,
+    "supplier": 2.37,
+    "debt": 1.01,
+    "profit": 1.21
+   },
+   "was": 26.35,
+   "was_energy": 12.31,
+   "pylons_year": 81.24
+  },
+  {
+   "id": "south",
+   "name": "South of Scotland",
+   "rate": 32.57,
+   "parts": {
+    "energy": 19.58,
+    "standby": 1.58,
+    "wires": 2.33,
+    "balancing": 1.43,
+    "policy": 3.05,
+    "supplier": 2.37,
+    "debt": 1.01,
+    "profit": 1.22
+   },
+   "was": 26.11,
+   "was_energy": 13.12,
+   "pylons_year": 81.24
+  },
+  {
+   "id": "gb",
+   "name": "Great Britain",
+   "rate": 32.69,
+   "parts": {
+    "energy": 19.3,
+    "standby": 1.54,
+    "wires": 2.79,
+    "balancing": 1.41,
+    "policy": 3.04,
+    "supplier": 2.37,
+    "debt": 1.01,
+    "profit": 1.23
+   },
+   "was": 26.32,
+   "was_energy": 12.94,
+   "pylons_year": 81.24
+  }
+ ],
+ "label": "January to March 2027",
+ "before_label": "October to December 2026",
+ "order": [
+  "energy",
+  "wires",
+  "policy",
+  "supplier",
+  "standby",
+  "balancing",
+  "profit",
+  "debt"
+ ],
+ "parts": {
+  "energy": [
+   "Buying the electricity",
+   "The wholesale price. Gas usually sets it, for every unit from every source."
+  ],
+  "wires": [
+   "Local wires",
+   "The poles, cables and substations in your area."
+  ],
+  "policy": [
+   "Government schemes",
+   "Older wind and solar subsidies, help with bills, and new nuclear."
+  ],
+  "supplier": [
+   "Running the supplier",
+   "Billing, call centres and meters."
+  ],
+  "standby": [
+   "Power stations on standby",
+   "Paid to be ready on cold, still days."
+  ],
+  "balancing": [
+   "Balancing the grid",
+   "This is where the bottleneck payments land."
+  ],
+  "profit": [
+   "Supplier profit and margin",
+   ""
+  ],
+  "debt": [
+   "Unpaid bills",
+   "The cost of other customers’ debts."
+  ]
+ },
+ "source": "Ofgem price cap models",
+ "url": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap/energy-price-cap-default-tariff-levels"
+}

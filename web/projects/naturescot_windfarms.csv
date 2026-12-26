@@ -1,0 +1,728 @@
+id,name,type,tech,hectares,phase,status,council,lat,lon
+0,Beinneun wind farm,onshore,Onshore Wind,1643.3,consented,Approved,Highland,57.12695,-4.93488
+1,Pearie Law,onshore,Onshore Wind,305.4,consented,Approved,West Lothian,55.81151,-3.57932
+2,Underheugh,onshore,Onshore Wind,6.1,planning,Application,Inverclyde,55.93805,-4.87377
+3,Brabster,onshore,Onshore Wind,291.9,scoping,Scoping,Highland,58.59882,-3.20057
+4,Ark Hill,onshore,Onshore Wind,89.9,operational,Installed,Angus,56.57194,-3.04883
+5,"Land at Bonerbo, Balmonth and Drumrack Farms, Fife",onshore,Onshore Wind,31.7,planning,Application,Fife,56.25972,-2.74553
+6,Bhlaraidh (fka Balmacaan),onshore,Onshore Wind,10753.8,consented,Approved,Highland,57.26179,-4.63782
+7,Ulzieside,onshore,Onshore Wind,1259.2,planning,Application,Dumfries and Galloway,55.34081,-3.96779
+8,Harestanes/ Forest of Ae,onshore,Onshore Wind,5370.9,consented,Approved,Dumfries and Galloway,55.24264,-3.57298
+9,Hadyard Hill Wind Farm,onshore,Onshore Wind,1826.5,operational,Installed,South Ayrshire,55.23158,-4.74619
+10,Ben Aketil (Community Share),onshore,Onshore Wind,1241.9,operational,Installed,Highland,57.4402,-6.47957
+11,St Johns Wells (three turbines),onshore,Onshore Wind,43.4,operational,Installed,Aberdeenshire,57.42635,-2.33006
+12,Aberarder Wind Farm,onshore,Onshore Wind,82.0,scoping,Scoping,Highland,57.2829,-4.2655
+13,Drone Hill (Coldingham Moor),onshore,Onshore Wind,281.0,operational,Installed,Scottish Borders,55.9028,-2.25525
+14,Hill of Towie 2 (Hill of Towie Extension aka Drummuir wind farm),onshore,Onshore Wind,372.2,consented,Approved,Moray,57.48937,-3.087
+15,Bankend Rig,onshore,Onshore Wind,746.3,operational,Installed,South Lanarkshire,55.58019,-4.17967
+16,Hammars Hill Wind Energy Project,onshore,Onshore Wind,205.8,operational,Installed,Orkney Islands,59.08737,-3.08638
+17,Earlsburn Community Share (Inc. Fintry FREE Turbine),onshore,Onshore Wind,740.8,operational,Installed,Stirling,56.07108,-4.1043
+18,Muaitheabhal (Eishken or Beinn Mhor windfarm),onshore,Onshore Wind,7727.1,consented,Approved,Eilean Siar,58.01898,-6.62222
+19,"Spittal Fm, Cardenden, Fife",onshore,Onshore Wind,4.7,planning,Application,Fife,56.13309,-3.27516
+20,Beinn Tharsuinn,onshore,Onshore Wind,630.8,operational,Installed,Highland,57.81944,-4.31375
+21,Griffin (68 turbine application),onshore,Onshore Wind,2905.4,operational,Installed,Perth and Kinross,56.57995,-3.74513
+22,Forthbank,onshore,Onshore Wind,39.0,planning,Application,Clackmannanshire,56.09959,-3.78429
+23,Foula - South Ness,onshore,Onshore Wind,1.9,operational,Installed,Shetland Islands,60.11607,-2.06139
+24,A'Chruach,onshore,Onshore Wind,567.0,operational,Installed,Argyll and Bute,56.12939,-5.3431
+25,Andershaw,onshore,Onshore Wind,326.0,consented,Approved,South Lanarkshire,55.51394,-3.8313
+26,Michelin Tyre Factory (Dundee),onshore,Onshore Wind,29.7,operational,Installed,Dundee City,56.48389,-2.89646
+27,Heathpool,onshore,Onshore Wind,67.6,scoping,Scoping,Scottish Borders,55.69146,-3.17411
+28,Bracco,onshore,Onshore Wind,150.1,planning,Application,North Lanarkshire,55.87354,-3.87137
+29,Coire na Cloiche,onshore,Onshore Wind,337.0,operational,Installed,Highland,57.79545,-4.36922
+30,Heathlands Wind Farm,onshore,Onshore Wind,760.4,planning,Application,South Lanarkshire,55.79666,-3.6475
+31,Auchadaduie wind farm,onshore,Onshore Wind,4.2,scoping,Scoping,Argyll and Bute,55.55841,-5.65555
+32,Clentrie Wind Cluster,onshore,Onshore Wind,322.5,planning,Application,Fife,56.11596,-3.26016
+33,South Cassingray,onshore,Onshore Wind,3.4,planning,Application,Fife,56.253,-2.83688
+34,Garraron,onshore,Onshore Wind,131.1,scoping,Scoping,Argyll and Bute,56.22586,-5.529
+35,Hesta Head,onshore,Onshore Wind,126.9,consented,Approved,Orkney Islands,58.77724,-2.93873
+36,Kilgallioch (Arecleoch Phase 2),onshore,Onshore Wind,5596.2,consented,Approved,Dumfries and Galloway,55.01698,-4.78526
+37,Enyas Hill Wind Energy Project,onshore,Onshore Wind,9.9,scoping,Scoping,Orkney Islands,59.06706,-3.03425
+38,Carron Valley Windfarm,onshore,Onshore Wind,638.0,scoping,Scoping,Stirling,56.04317,-4.09379
+39,Bandirran,onshore,Onshore Wind,858.6,planning,Application,Perth and Kinross,56.4521,-3.30092
+40,Hill of Gibblestone,onshore,Onshore Wind,24.7,scoping,Scoping,Shetland Islands,60.15061,-1.24128
+41,Chapman's Howe,onshore,Onshore Wind,1.8,planning,Application,Dumfries and Galloway,54.85072,-3.9991
+42,Wathegar,onshore,Onshore Wind,325.1,operational,Installed,Highland,58.44239,-3.23203
+43,Feiriosbhal,onshore,Onshore Wind,1848.4,consented,Approved,Eilean Siar,58.04181,-6.56406
+44,Glen Lonan,onshore,Onshore Wind,481.6,planning,Application,Argyll and Bute,56.38383,-5.37282
+45,Fearn Airfield,onshore,Onshore Wind,118.1,scoping,Scoping,Highland,57.75592,-3.94817
+46,Wathegar 2,onshore,Onshore Wind,378.8,operational,Installed,Highland,58.4461,-3.23241
+47,Skea Brae Wind Energy Project,onshore,Onshore Wind,5.6,planning,Application,Orkney Islands,59.06302,-3.26969
+48,West Clyth 2,onshore,Onshore Wind,6.1,operational,Installed,Highland,58.31248,-3.24506
+49,Glen App,onshore,Onshore Wind,1297.1,operational,Installed,South Ayrshire,55.02102,-5.00285
+50,Stevenson Hill,onshore,Onshore Wind,2647.9,scoping,Scoping,Scottish Borders,55.68886,-3.31617
+51,Leffinwyne Farm Windfarm,onshore,Onshore Wind,0.5,planning,Application,South Ayrshire,55.33013,-4.72975
+52,Poniel Wind Farm,onshore,Onshore Wind,23.4,planning,Application,South Lanarkshire,55.58033,-3.83779
+53,Blairadam,onshore,Onshore Wind,498.7,planning,Application,Fife,56.13708,-3.46491
+54,Aikengall IIa Wind Farm,onshore,Onshore Wind,876.3,consented,Approved,East Lothian,55.89267,-2.45814
+55,Mindork,onshore,Onshore Wind,502.5,scoping,Scoping,Dumfries and Galloway,54.89083,-4.6205
+56,A'Chruach Extension,onshore,Onshore Wind,1060.2,consented,Approved,Argyll and Bute,56.12978,-5.31959
+57,Euchanhead,onshore,Onshore Wind,824.0,scoping,Scoping,Dumfries and Galloway,55.29419,-4.0777
+58,Tom nan Clach Repowering,onshore,Onshore Wind,815.2,planning,Application,Highland,57.40202,-3.86862
+59,"Knowes Farm Wind Farm, Dunning",onshore,Onshore Wind,124.3,planning,Application,Perth and Kinross,56.28378,-3.59345
+60,Airies,onshore,Onshore Wind,268.9,consented,Approved,Dumfries and Galloway,54.97294,-4.70772
+61,"Cnoc Ceislein, Novar",onshore,Onshore Wind,270.0,scoping,Scoping,Highland,57.70664,-4.38287
+62,Low Ugadale,onshore,Onshore Wind,0.5,planning,Application,Argyll and Bute,55.50406,-5.5307
+63,Tangy 3,onshore,Onshore Wind,533.3,consented,Approved,Argyll and Bute,55.49974,-5.67344
+64,"Chesterbank, Lamberton",onshore,Onshore Wind,1.3,planning,Application,Scottish Borders,55.82425,-2.07817
+65,Hill of Eastertown (Mackies),onshore,Onshore Wind,15.5,operational,Installed,South Lanarkshire,55.62551,-3.80345
+66,Soame Wind Farm (Moorhouse Farmers 2),onshore,Onshore Wind,333.2,planning,Application,East Renfrewshire,55.71769,-4.3682
+67,Green Knowes Extension,onshore,Onshore Wind,138.0,planning,Application,Perth and Kinross,56.23977,-3.64703
+68,Barmolloch Wind Farm,onshore,Onshore Wind,730.6,scoping,Scoping,Argyll and Bute,56.14457,-5.43746
+69,"Beaw Field, South Yell",onshore,Onshore Wind,370.8,consented,Approved,Shetland Islands,60.52171,-1.06337
+70,Blackcraig,onshore,Onshore Wind,1182.2,operational,Installed,Dumfries and Galloway,55.11767,-4.04072
+71,Auld Clay Wind Farm,onshore,Onshore Wind,146.0,planning,Application,North Ayrshire,55.67591,-4.75064
+72,Burnfoot Extension,onshore,Onshore Wind,16.2,consented,Approved,Perth and Kinross,56.21569,-3.77105
+73,Fasque and Glendye Wind Farm Proposal,onshore,Onshore Wind,1937.5,planning,Application,Aberdeenshire,56.91347,-2.65689
+74,"Clash Gour wind farm, Altyre, Dunphail and Dallas Forest estates, Moray",onshore,Onshore Wind,1068.9,consented,Approved,Moray,57.46732,-3.56802
+75,West Freugh,onshore,Onshore Wind,1.0,planning,Application,Dumfries and Galloway,54.83921,-4.93011
+76,Armadale,onshore,Onshore Wind,397.1,planning,Application,Highland,58.53445,-4.08269
+77,Lairg II wind farm,onshore,Onshore Wind,343.9,consented,Approved,Highland,57.99226,-4.34674
+78,Mount Main / Greystone Knowe,onshore,Onshore Wind,564.3,scoping,Scoping,Scottish Borders,55.7362,-2.95939
+79,Camster 2,onshore,Onshore Wind,795.6,consented,Approved,Highland,58.41679,-3.22197
+80,Stroanshalloch,onshore,Onshore Wind,246.2,scoping,Scoping,Dumfries and Galloway,55.19418,-4.0378
+81,Muirhall South,onshore,Onshore Wind,31.7,planning,Application,South Lanarkshire,55.74768,-3.56868
+82,"Paul's Hill II wind farm extension, Moray",onshore,Onshore Wind,176.3,consented,Approved,Moray,57.45211,-3.44583
+83,North Kyle Wind Farm,onshore,Onshore Wind,2596.3,consented,Approved,East Ayrshire,55.38032,-4.3075
+84,Heathlands Wind Farm,onshore,Onshore Wind,187.3,planning,Application,South Lanarkshire,55.79798,-3.61214
+85,Whiteneuk (was Auchenhay),onshore,Onshore Wind,2042.3,scoping,Scoping,Dumfries and Galloway,55.1202,-3.92932
+86,Toftingall Wind Farm,onshore,Onshore Wind,453.4,scoping,Scoping,Highland,58.45202,-3.39309
+87,Achany Extension Wind Farm (previously Glencassley 2 Wind Farm),onshore,Onshore Wind,835.0,planning,Application,Highland,58.04251,-4.60801
+88,Teviot,onshore,Onshore Wind,3725.3,planning,Application,Scottish Borders,55.31833,-2.88145
+89,Douglas West Wind Farm,onshore,Onshore Wind,324.0,scoping,Scoping,South Lanarkshire,55.56725,-3.87129
+90,Campbeltown Waste Water Treatment Works.,onshore,Onshore Wind,1.8,planning,Application,Argyll and Bute,55.42848,-5.57112
+91,Twentyshilling Hill,onshore,Onshore Wind,1167.1,consented,Approved,Dumfries and Galloway,55.32762,-3.9014
+92,Artfield Forest Wind Farm (previously Gass),onshore,Onshore Wind,1059.3,consented,Approved,Dumfries and Galloway,54.95944,-4.7355
+93,Pearie Law II,onshore,Onshore Wind,134.8,planning,Application,West Lothian,55.80489,-3.58212
+94,Chrathaich Wind Farm,onshore,Onshore Wind,967.1,scoping,Scoping,Highland,57.26892,-4.72889
+95,"Gearach, Islay Wind turbine",onshore,Onshore Wind,163.8,scoping,Scoping,Argyll and Bute,55.74531,-6.42453
+96,Blackburn 2023,onshore,Onshore Wind,24.3,planning,Application,Scottish Borders,55.87944,-2.35904
+97,Acheilidh Wind Farm (aka Lairg III),onshore,Onshore Wind,1878.7,planning,Application,Highland,57.98951,-4.27948
+98,"Installation of wind turbine, Land 190M SE Of 203 Clashmore, Stoer, Lochinver",onshore,Onshore Wind,0.0,planning,Application,Highland,58.22592,-5.35543
+99,Kellas Drum wind farm 2021 onwards,onshore,Onshore Wind,728.5,scoping,Scoping,Moray,57.56009,-3.37936
+100,Liddesdale,onshore,Onshore Wind,6204.0,scoping,Scoping,Scottish Borders,55.31204,-2.60655
+101,Ouglassey,onshore,Onshore Wind,172.4,scoping,Scoping,Highland,58.49022,-3.39142
+102,Balmore Wind Farm,onshore,Onshore Wind,515.5,scoping,Scoping,Highland,57.4613,-3.80899
+103,"Ceislein Wind Farm, Novar",onshore,Onshore Wind,1738.8,scoping,Scoping,Highland,57.69931,-4.38242
+104,Blackhills Wind Farm,onshore,Onshore Wind,337.4,scoping,Scoping,Moray,57.58077,-3.22024
+105,Lairg I (aka Lairg Estate),onshore,Onshore Wind,178.7,operational,Installed,Highland,57.99859,-4.36551
+106,Poll Lochaig,onshore,Onshore Wind,184.7,scoping,Scoping,Highland,57.39103,-3.93593
+107,West Benhar Wind Farm,onshore,Onshore Wind,175.3,consented,Approved,North Lanarkshire,55.83645,-3.75689
+108,Stranoch,onshore,Onshore Wind,2158.0,planning,Application,Dumfries and Galloway,55.00935,-4.88522
+109,Camster,onshore,Onshore Wind,468.6,operational,Installed,Highland,58.4101,-3.26798
+110,Meikle Carewe (revised application),onshore,Onshore Wind,620.2,consented,Approved,Aberdeenshire,57.01104,-2.25932
+111,Bowbeat Hill,onshore,Onshore Wind,217.7,operational,Installed,Scottish Borders,55.71327,-3.14071
+112,Tangy Wind Farm,onshore,Onshore Wind,91.4,operational,Installed,Argyll and Bute,55.4948,-5.6813
+113,Aberarder Wind Farm,onshore,Onshore Wind,341.7,scoping,Scoping,Highland,57.25745,-4.23924
+114,Green Knowes,onshore,Onshore Wind,172.9,operational,Installed,Perth and Kinross,56.24069,-3.63518
+115,Muir of Pert (four turbines),onshore,Onshore Wind,85.1,scoping,Scoping,Angus,56.77276,-2.56731
+116,Clashindarroch,onshore,Onshore Wind,349.3,consented,Approved,Aberdeenshire,57.36315,-2.96409
+117,Wardlaw Wood (Dalry Windfarm),onshore,Onshore Wind,102.9,operational,Installed,North Ayrshire,55.72054,-4.78296
+118,Scotston,onshore,Onshore Wind,136.7,scoping,Scoping,Aberdeenshire,57.56068,-1.81717
+119,Cathkin Braes,onshore,Onshore Wind,77.8,operational,Installed,Glasgow City,55.79231,-4.22722
+120,Clachan Flats (Ardkinglass),onshore,Onshore Wind,141.4,operational,Installed,Argyll and Bute,56.28724,-4.94833
+121,Glentaggart Wind Farm,onshore,Onshore Wind,125.9,scoping,Scoping,South Lanarkshire,55.51675,-3.84891
+122,Hill of Fiddes,onshore,Onshore Wind,165.3,operational,Installed,Aberdeenshire,57.31542,-2.11406
+123,St John's Hill,onshore,Onshore Wind,496.0,operational,Installed,Aberdeenshire,56.88533,-2.2804
+124,North Tolsta,onshore,Onshore Wind,0.8,scoping,Scoping,Eilean Siar,58.33409,-6.23225
+125,Beinn Ghlas II,onshore,Onshore Wind,228.7,scoping,Scoping,Argyll and Bute,56.391,-5.25588
+126,Kilgallioch Windfarm (Arecleoch Phase 2) (DO NOT USE Duplicate),onshore,Onshore Wind,5516.9,consented,Approved,Dumfries and Galloway,55.0171,-4.78432
+127,Braemore,onshore,Onshore Wind,475.4,consented,Approved,Highland,57.96921,-4.43816
+128,Limekiln Wind Farm Extension,onshore,Onshore Wind,418.6,consented,Approved,Highland,58.52687,-3.71215
+129,Bowbeat extension,onshore,Onshore Wind,125.5,scoping,Scoping,Midlothian,55.71773,-3.11854
+130,West Browncastle,onshore,Onshore Wind,226.6,consented,Approved,South Lanarkshire,55.65829,-4.20822
+131,Doon Hill,onshore,Onshore Wind,34.3,planning,Application,Dumfries and Galloway,54.97543,-3.79408
+132,Beinn an Tuirc,onshore,Onshore Wind,272.6,operational,Installed,Argyll and Bute,55.56795,-5.58205
+133,Lochend,onshore,Onshore Wind,7.4,operational,Installed,Highland,58.60263,-3.24492
+134,Bu Farm,onshore,Onshore Wind,5.6,operational,Installed,Orkney Islands,59.08081,-2.6593
+135,Evie Wind Energy Project,onshore,Onshore Wind,70.4,planning,Application,Orkney Islands,59.10874,-3.13429
+136,Barlay Hill,onshore,Onshore Wind,386.9,scoping,Scoping,Dumfries and Galloway,55.07416,-4.03707
+137,Lion Hill,onshore,Onshore Wind,72.3,consented,Approved,South Lanarkshire,55.37876,-3.6141
+138,Gordonbush,onshore,Onshore Wind,992.7,operational,Installed,Highland,58.09741,-3.93611
+139,Thusater Farm,onshore,Onshore Wind,135.7,scoping,Scoping,Highland,58.60839,-3.60335
+140,Blary Hill,onshore,Onshore Wind,324.8,scoping,Scoping,Argyll and Bute,55.56699,-5.64158
+141,Windy Standard III,onshore,Onshore Wind,473.9,planning,Application,Dumfries and Galloway,55.28815,-4.23266
+142,Blary Hill,onshore,Onshore Wind,151.6,scoping,Scoping,Argyll and Bute,55.56445,-5.61361
+143,Chirmorie Wind Farm,onshore,Onshore Wind,957.6,consented,Approved,South Ayrshire,55.05339,-4.82014
+144,Vale of Leven Wind Farm,onshore,Onshore Wind,339.1,scoping,Scoping,West Dunbartonshire,55.97878,-4.50945
+145,"Mossy Hill, Lerwick",onshore,Onshore Wind,404.0,planning,Application,Shetland Islands,60.15692,-1.22215
+146,Pencloe Wind Farm,onshore,Onshore Wind,543.1,planning,Application,East Ayrshire,55.33225,-4.19719
+147,Viking wind farm,onshore,Onshore Wind,1140.6,consented,Approved,Shetland Islands,60.29977,-1.18835
+148,Monashee Wind Turbines,onshore,Onshore Wind,143.3,scoping,Scoping,Scottish Borders,55.84363,-2.31358
+149,"Moor House Farm, Berwickshire",onshore,Onshore Wind,1.6,consented,Approved,Scottish Borders,55.90691,-2.26036
+150,Linburn Farm Wind Farm,onshore,Onshore Wind,3.3,planning,Application,East Ayrshire,55.54457,-4.07425
+151,Blantyre Muir Extension,onshore,Onshore Wind,2.7,operational,Installed,South Lanarkshire,55.76188,-4.10961
+152,Ourack Wind Farm,onshore,Onshore Wind,2605.5,planning,Application,Highland,57.41795,-3.60156
+153,Dalquhandy wind Farm,onshore,Onshore Wind,394.2,planning,Application,South Lanarkshire,55.58165,-3.9144
+154,Mid Clyth (Red Moss) Wind Farm,onshore,Onshore Wind,158.5,scoping,Scoping,Highland,58.33724,-3.2336
+155,West Clyth 2,onshore,Onshore Wind,6.1,operational,Installed,Highland,58.31249,-3.24505
+156,Cairn Duhie,onshore,Onshore Wind,669.3,planning,Application,Highland,57.46331,-3.70553
+157,Cowal & Trossachs Forest District Windfarm - Bachan Burn,onshore,Onshore Wind,613.1,scoping,Scoping,Argyll and Bute,55.92073,-4.98966
+158,Herscha Hill (3 wind turbines),onshore,Onshore Wind,0.1,planning,Application,Aberdeenshire,56.91639,-2.43746
+159,3 x 2.3MW Wind Turbines Scoping Opinion Jericho Forest Aberdeenshire,onshore,Onshore Wind,0.7,scoping,Scoping,Aberdeenshire,57.39261,-2.61656
+160,Mosses Wind Farm,onshore,Onshore Wind,105.8,scoping,Scoping,South Lanarkshire,55.71592,-3.65575
+161,"Woodend Farm, Portree, Isle of Skye",onshore,Onshore Wind,2.0,scoping,Scoping,Highland,57.41717,-6.22265
+162,Croick estate,onshore,Onshore Wind,6.1,planning,Application,Highland,57.93491,-4.69773
+163,Cumberhead,onshore,Onshore Wind,907.1,scoping,Scoping,South Lanarkshire,55.57145,-3.97193
+164,"Work Farm, St Ola",onshore,Onshore Wind,0.8,consented,Approved,Orkney Islands,58.99874,-2.91179
+165,Wauchope Forest Wind Farm,onshore,Onshore Wind,8090.6,scoping,Scoping,Scottish Borders,55.31139,-2.73199
+166,Lochluichart Extention Phase 2,onshore,Onshore Wind,1318.4,planning,Application,Highland,57.66833,-4.80944
+167,Afton,onshore,Onshore Wind,283.5,consented,Approved,East Ayrshire,55.31073,-4.16605
+168,"Binn Eco Park wind farm, Glenfarg",onshore,Onshore Wind,114.0,consented,Approved,Perth and Kinross,56.30815,-3.32817
+169,Cogle Moss repowering & extension,onshore,Onshore Wind,151.9,scoping,Scoping,Highland,58.48555,-3.23907
+170,High Constellation (Cour North),onshore,Onshore Wind,1270.6,consented,Approved,Argyll and Bute,55.69277,-5.49434
+171,Callisterhall Wind Farm,onshore,Onshore Wind,2069.0,scoping,Scoping,Dumfries and Galloway,55.14132,-3.1452
+172,Knockaughlie Hill,onshore,Onshore Wind,10.8,scoping,Scoping,Dumfries and Galloway,55.19259,-4.01676
+173,Enoch Hill 2 Wind Farm,onshore,Onshore Wind,196.1,scoping,Scoping,East Ayrshire,55.34508,-4.19437
+174,West Auchenlongford,onshore,Onshore Wind,65.6,planning,Application,East Ayrshire,55.52606,-4.24423
+175,Leithenwater,onshore,Onshore Wind,1056.6,planning,Application,Scottish Borders,55.68085,-3.11385
+176,Balunton - 2020,onshore,Onshore Wind,250.2,scoping,Scoping,Dumfries and Galloway,55.08915,-4.59418
+177,Nisthill WF (aka Hundland Hill WF),onshore,Onshore Wind,110.0,scoping,Scoping,Orkney Islands,59.12496,-3.21727
+178,Bloch (formerly Solwaybank Extension),onshore,Onshore Wind,1119.5,planning,Application,Dumfries and Galloway,55.11923,-3.05547
+179,Rivox,onshore,Onshore Wind,224.7,planning,Application,Dumfries and Galloway,55.35511,-3.49754
+180,Glen Lednock,onshore,Onshore Wind,1016.5,scoping,Scoping,Perth and Kinross,56.43572,-4.1165
+181,Torfichen,onshore,Onshore Wind,1557.9,planning,Application,Midlothian,55.77605,-3.07151
+182,Edinbane repowered and extended,onshore,Onshore Wind,1339.4,scoping,Scoping,Highland,57.44098,-6.41177
+183,Clune wind farm,onshore,Onshore Wind,3173.7,scoping,Scoping,Highland,57.28359,-4.01133
+184,Carscreugh,onshore,Onshore Wind,461.8,operational,Installed,Dumfries and Galloway,54.90246,-4.77401
+185,Achlachan,onshore,Onshore Wind,215.7,operational,Installed,Highland,58.44923,-3.45022
+186,Tofts of Tain Castletown 3 turbines,onshore,Onshore Wind,48.7,scoping,Scoping,Highland,58.5701,-3.30484
+187,Whiteside Hill,onshore,Onshore Wind,442.7,consented,Approved,Dumfries and Galloway,55.32821,-4.02565
+188,Mid Hill 2 (Extension),onshore,Onshore Wind,235.9,consented,Approved,Aberdeenshire,56.96663,-2.47341
+189,Black Law Extension,onshore,Onshore Wind,382.0,consented,Approved,North Lanarkshire,55.78615,-3.76454
+190,Minsca,onshore,Onshore Wind,544.7,operational,Installed,Dumfries and Galloway,55.11676,-3.22108
+191,Windy Standard Extension (Brockloch Rigg Windfarm Limited),onshore,Onshore Wind,650.9,consented,Approved,Dumfries and Galloway,55.29475,-4.20475
+192,An Suidhe,onshore,Onshore Wind,303.8,operational,Installed,Argyll and Bute,56.21949,-5.21791
+193,Blantyre Muir,onshore,Onshore Wind,2.6,operational,Installed,South Lanarkshire,55.76189,-4.10951
+194,Burradale Phase 2,onshore,Onshore Wind,3.4,operational,Installed,Shetland Islands,60.16402,-1.24234
+195,Earl's Cairn,onshore,Onshore Wind,215.2,scoping,Scoping,Highland,58.6147,-3.2505
+196,Balmurrie Fell (Artfield Fell Extension),onshore,Onshore Wind,70.4,operational,Installed,Dumfries and Galloway,54.96713,-4.78101
+197,Hagshaw Hill Extension,onshore,Onshore Wind,447.8,operational,Installed,South Lanarkshire,55.55721,-3.89712
+198,Dorenell consented in 2011 - rotor increase application in 2017,onshore,Onshore Wind,1551.3,operational,Installed,Moray,57.3523,-3.12708
+199,Whitelee Wind Farm (Eaglesham Moor),onshore,Onshore Wind,6479.5,operational,Installed,East Renfrewshire,55.68404,-4.2753
+200,East Skichen (three turbines),onshore,Onshore Wind,39.7,planning,Application,Angus,56.55226,-2.80984
+201,Hill of Towie (formerly Drummuir),onshore,Onshore Wind,562.3,operational,Installed,Moray,57.50673,-3.06393
+202,Clochnahill (four turbines),onshore,Onshore Wind,15.0,operational,Installed,Aberdeenshire,56.9365,-2.30272
+203,Longmuir Rig,onshore,Onshore Wind,508.6,scoping,Scoping,Scottish Borders,55.74248,-2.85063
+204,Rothes (Cairn Uish),onshore,Onshore Wind,415.4,operational,Installed,Moray,57.54199,-3.3637
+205,Aultmore,onshore,Onshore Wind,913.3,consented,Approved,Moray,57.61577,-2.88705
+206,Carraig Gheal,onshore,Onshore Wind,927.0,operational,Installed,Argyll and Bute,56.3437,-5.26574
+207,Hill of Stroupster,onshore,Onshore Wind,606.5,operational,Installed,Highland,58.57771,-3.13629
+208,Skelmonae,onshore,Onshore Wind,54.0,operational,Installed,Aberdeenshire,57.44609,-2.18446
+209,"Thorneydykes, Westruther",onshore,Onshore Wind,2.2,planning,Application,Scottish Borders,55.72664,-2.61255
+210,Beinn an Tuirc Extension,onshore,Onshore Wind,650.7,consented,Approved,Argyll and Bute,55.55171,-5.59365
+211,Lochluichart Extension,onshore,Onshore Wind,665.4,consented,Approved,Highland,57.65254,-4.80517
+212,Mid Yell - Hill of Lusetter,onshore,Onshore Wind,8.4,scoping,Scoping,Shetland Islands,60.59018,-1.0493
+213,Cour,onshore,Onshore Wind,878.9,operational,Installed,Argyll and Bute,55.67258,-5.48703
+214,Carn Fearna,onshore,Onshore Wind,1194.5,scoping,Scoping,Highland,57.62637,-4.64045
+215,Solwaybank,onshore,Onshore Wind,760.2,consented,Approved,Dumfries and Galloway,55.10992,-3.1227
+216,Millenium (Glen Moriston),onshore,Onshore Wind,175.1,operational,Installed,Highland,57.12255,-4.84806
+217,Devon Wood Wind Farm,onshore,Onshore Wind,210.4,planning,Application,Fife,56.23752,-3.05782
+218,Neilston Community Wind Farm,onshore,Onshore Wind,108.4,operational,Installed,East Renfrewshire,55.75442,-4.46462
+219,Earlseat,onshore,Onshore Wind,184.8,consented,Approved,Fife,56.16577,-3.09867
+220,Barnbackle,onshore,Onshore Wind,39.4,planning,Application,Dumfries and Galloway,55.0391,-3.76326
+221,Welton of Creuchies,onshore,Onshore Wind,239.2,consented,Approved,Perth and Kinross,56.63489,-3.28856
+222,Lochhead Farm 2,onshore,Onshore Wind,5.2,consented,Approved,South Lanarkshire,55.70041,-3.94169
+223,Hoprigshiels,onshore,Onshore Wind,32.1,consented,Approved,Scottish Borders,55.90951,-2.41029
+224,Burgar Hill,onshore,Onshore Wind,19.1,operational,Installed,Orkney Islands,59.11503,-3.14579
+225,Spurness Windfarm,onshore,Onshore Wind,108.7,operational,Installed,Orkney Islands,59.19559,-2.69662
+226,Callendar Estate,onshore,Onshore Wind,313.8,scoping,Scoping,Falkirk,55.96808,-3.8432
+227,Assel Valley Windfarm,onshore,Onshore Wind,516.3,planning,Application,South Ayrshire,55.21133,-4.81458
+228,Blary Hill,onshore,Onshore Wind,193.7,scoping,Scoping,Argyll and Bute,55.56919,-5.62139
+229,Tod Hill Windfarm,onshore,Onshore Wind,117.3,scoping,Scoping,Falkirk,56.03041,-3.86809
+230,Pogbie extension,onshore,Onshore Wind,102.0,planning,Application,East Lothian,55.82511,-2.84091
+231,Linfairn Wind Farm,onshore,Onshore Wind,1619.2,planning,Application,South Ayrshire,55.28266,-4.58805
+232,Craobh Haven,onshore,Onshore Wind,27.0,scoping,Scoping,Argyll and Bute,56.2057,-5.54281
+233,Clachan,onshore,Onshore Wind,622.5,scoping,Scoping,Argyll and Bute,55.75059,-5.46054
+234,Ascog,onshore,Onshore Wind,7.8,scoping,Scoping,Argyll and Bute,55.82658,-5.03551
+235,Stemster,onshore,Onshore Wind,1560.9,scoping,Scoping,Highland,58.36965,-3.37501
+236,Black Rig - Berwickshire,onshore,Onshore Wind,402.4,scoping,Scoping,Scottish Borders,55.76831,-2.43887
+237,Barlockhart Moor Wind Farm Extension,onshore,Onshore Wind,90.8,planning,Application,Dumfries and Galloway,54.87509,-4.76349
+238,Culter Field (Cunningsburgh),onshore,Onshore Wind,3.1,consented,Approved,Shetland Islands,60.04998,-1.24849
+239,"Hill of Tagdale, Shetland",onshore,Onshore Wind,138.7,scoping,Scoping,Shetland Islands,60.17592,-1.19177
+240,Tay Forest,onshore,Onshore Wind,1487.8,scoping,Scoping,Perth and Kinross,56.58893,-3.66557
+241,Benbrack,onshore,Onshore Wind,1248.1,planning,Application,Dumfries and Galloway,55.26949,-4.31847
+242,Srondoire,onshore,Onshore Wind,165.3,operational,Installed,Argyll and Bute,55.94583,-5.47921
+243,Cornharrow,onshore,Onshore Wind,665.8,consented,Approved,Dumfries and Galloway,55.21919,-4.07994
+244,Corwar Windfarm Barrhill,onshore,Onshore Wind,190.5,planning,Application,South Ayrshire,55.08593,-4.68357
+245,Gigha Community,onshore,Onshore Wind,1.5,operational,Installed,Argyll and Bute,55.65974,-5.75789
+246,Barrandaimh Single Turbine,onshore,Onshore Wind,0.0,consented,Approved,Argyll and Bute,56.06923,-5.54011
+247,Marnhoul Wind Farm,onshore,Onshore Wind,227.6,scoping,Scoping,Dumfries and Galloway,55.07177,-4.01214
+248,"Beinn Mheadhonach, Struan, Isle of Skye",onshore,Onshore Wind,200.6,consented,Approved,Highland,57.34955,-6.33322
+249,Beinn an Tuirc Phase 3,onshore,Onshore Wind,169.4,consented,Approved,Argyll and Bute,55.53164,-5.58868
+250,Forrestfield Windfarm,onshore,Onshore Wind,188.4,planning,Application,North Lanarkshire,55.874,-3.81988
+251,Crossdykes,onshore,Onshore Wind,607.4,operational,Installed,Dumfries and Galloway,55.18146,-3.17105
+252,"Hunda, Burray - wind farm",onshore,Onshore Wind,19.3,scoping,Scoping,Orkney Islands,58.85397,-2.98241
+253,"Powdykes, Westray",onshore,Onshore Wind,19.4,scoping,Scoping,Orkney Islands,59.28395,-3.00512
+254,Edintore,onshore,Onshore Wind,143.3,consented,Approved,Moray,57.50275,-2.96196
+255,Ward of Virdaskule,onshore,Onshore Wind,17.0,scoping,Scoping,Shetland Islands,60.27367,-1.3962
+256,Kirkan wind farm,onshore,Onshore Wind,338.2,planning,Application,Highland,57.68865,-4.73225
+257,Whitelaw Brae Wind Farm,onshore,Onshore Wind,1220.0,consented,Approved,Scottish Borders,55.46896,-3.47238
+258,Glenouther Moor Wind Farm,onshore,Onshore Wind,383.1,planning,Application,East Ayrshire,55.71135,-4.42105
+259,Achlachan 2,onshore,Onshore Wind,68.3,consented,Approved,Highland,58.44346,-3.45328
+260,Achork Wind farm,onshore,Onshore Wind,495.3,planning,Application,Highland,58.01448,-4.08493
+261,Druim Ba 2,onshore,Onshore Wind,162.9,scoping,Scoping,Highland,57.38658,-4.4673
+262,Little Hartfell,onshore,Onshore Wind,561.9,consented,Approved,Dumfries and Galloway,55.1775,-3.2254
+263,Blackhill to Magheuchan (AKASanquhar) Wind Farm,onshore,Onshore Wind,455.2,consented,Approved,Dumfries and Galloway,55.35067,-4.04292
+264,Knochnaha wind farm,onshore,Onshore Wind,19.0,scoping,Scoping,Argyll and Bute,55.39388,-5.60888
+265,Little Loch Byre Wind Project,onshore,Onshore Wind,52.8,scoping,Scoping,East Renfrewshire,55.74011,-4.3903
+266,Scoop Hill,onshore,Onshore Wind,5524.0,planning,Application,Dumfries and Galloway,55.27318,-3.3377
+267,tormywheel extension,onshore,Onshore Wind,48.5,planning,Application,West Lothian,55.79969,-3.68138
+268,Sallachy 2 Wind Farm,onshore,Onshore Wind,704.1,consented,Approved,Highland,58.1438,-4.70364
+269,Costa Head,onshore,Onshore Wind,160.0,consented,Approved,Orkney Islands,59.14654,-3.23559
+270,Tormsdale Wind Farm,onshore,Onshore Wind,519.4,planning,Application,Highland,58.42463,-3.484
+271,shelloch wind farm,onshore,Onshore Wind,303.4,scoping,Scoping,Stirling,56.06459,-4.14235
+272,Allt an Tuir Wind Farm (aka Glenrossal),onshore,Onshore Wind,795.3,scoping,Scoping,Highland,58.00432,-4.63525
+273,Ditcher Law,onshore,Onshore Wind,977.3,planning,Application,Scottish Borders,55.79761,-2.80375
+274,"Craig Watch wind farm - Edinglassie, Moray",onshore,Onshore Wind,1328.6,planning,Application,Moray,57.3916,-3.03716
+275,Bodinglee,onshore,Onshore Wind,922.7,planning,Application,South Lanarkshire,55.5317,-3.83311
+276,Over Hill Wind Farm (2020 Revision),onshore,Onshore Wind,651.3,planning,Application,East Ayrshire,55.37411,-4.34049
+277,Melvich Wind Energy Hub,onshore,Onshore Wind,501.8,planning,Application,Highland,58.54542,-3.93973
+278,Rowancraig,onshore,Onshore Wind,246.6,scoping,Scoping,Dumfries and Galloway,55.34854,-3.99214
+279,Tarvie wind farm,onshore,Onshore Wind,174.8,scoping,Scoping,Highland,57.58449,-4.65414
+280,Glenvernoch,onshore,Onshore Wind,978.3,scoping,Scoping,Dumfries and Galloway,55.03056,-4.59251
+281,Sandy Knowe Wind Farm Extension,onshore,Onshore Wind,554.3,planning,Application,Dumfries and Galloway,55.37349,-4.05673
+282,Blackcraig,onshore,Onshore Wind,1181.5,operational,Installed,Dumfries and Galloway,55.11768,-4.04071
+283,Tralorg Wind Farm,onshore,Onshore Wind,76.9,consented,Approved,South Ayrshire,55.24311,-4.79294
+284,Dersalloch,onshore,Onshore Wind,930.4,operational,Installed,South Ayrshire,55.30916,-4.49348
+285,Strathy,onshore,Onshore Wind,1654.2,consented,Approved,Highland,58.43562,-4.09021
+286,Buchan (Mintlaw),onshore,Onshore Wind,482.6,scoping,Scoping,Aberdeenshire,57.50725,-2.0056
+287,Causeymire,onshore,Onshore Wind,275.2,operational,Installed,Highland,58.43159,-3.45338
+288,Dorenell Extension and Biodiversity Enhancement Plan,onshore,Onshore Wind,5987.2,scoping,Scoping,Moray,57.31948,-3.11136
+289,Windy Standard,onshore,Onshore Wind,184.1,operational,Installed,Dumfries and Galloway,55.29468,-4.20462
+290,Achany Estate,onshore,Onshore Wind,410.5,operational,Installed,Highland,58.0045,-4.52488
+291,beinn an tuirc II,onshore,Onshore Wind,143.4,operational,Installed,Argyll and Bute,55.6359,-5.55899
+292,Shewalton Moss/ Glaxo,onshore,Onshore Wind,50.1,scoping,Scoping,North Ayrshire,55.59358,-4.61681
+293,Calliachar (14 turbine application),onshore,Onshore Wind,660.3,operational,Installed,Perth and Kinross,56.56139,-3.8644
+294,Boyndie (7 turbines + 1 extension),onshore,Onshore Wind,170.8,operational,Installed,Aberdeenshire,57.66485,-2.63329
+295,Kingsburn,onshore,Onshore Wind,440.1,scoping,Scoping,Stirling,56.06804,-4.16827
+296,Kildrummy (revised application),onshore,Onshore Wind,273.7,operational,Installed,Aberdeenshire,57.27163,-2.95982
+297,Corrimony (Glenurquhart and Strathglass Wind Energy Project),onshore,Onshore Wind,55.0,operational,Installed,Highland,57.28416,-4.74616
+298,Cowans Law,onshore,Onshore Wind,465.6,planning,Application,East Ayrshire,55.64867,-4.35405
+299,Nutberry,onshore,Onshore Wind,528.3,consented,Approved,South Lanarkshire,55.57006,-3.97382
+300,Kaim Hill Windfarm 2,onshore,Onshore Wind,442.1,planning,Application,North Ayrshire,55.73508,-4.823
+301,Barns of Ayre,onshore,Onshore Wind,73.2,operational,Installed,Orkney Islands,58.92535,-2.71819
+302,Bodinfinnoch (four turbines),onshore,Onshore Wind,113.7,scoping,Scoping,Moray,57.52224,-3.03652
+303,Druim Fada,onshore,Onshore Wind,51.9,consented,Approved,Highland,56.85745,-5.15051
+304,Kenly Wind Farm,onshore,Onshore Wind,298.8,consented,Approved,Fife,56.29975,-2.70844
+305,Charleston Energy Park,onshore,Onshore Wind,250.4,scoping,Scoping,Highland,58.6193,-3.24226
+306,Whitelee Phase 1 and 2 Extension,onshore,Onshore Wind,1895.4,operational,Installed,East Ayrshire,55.66258,-4.29523
+307,Ballygroggan Mark II,onshore,Onshore Wind,133.3,scoping,Scoping,Argyll and Bute,55.40206,-5.75363
+308,Cairnmore Farm Extension,onshore,Onshore Wind,45.6,planning,Application,Aberdeenshire,57.30681,-2.82523
+309,Duncow Common,onshore,Onshore Wind,259.1,scoping,Scoping,Dumfries and Galloway,55.16512,-3.61413
+310,North Rhins,onshore,Onshore Wind,274.2,operational,Installed,Dumfries and Galloway,54.86625,-5.08767
+311,Margree,onshore,Onshore Wind,392.2,planning,Application,Dumfries and Galloway,55.15823,-4.06084
+312,Torrance Farm Extension (Netherton Farm),onshore,Onshore Wind,156.3,consented,Approved,North Lanarkshire,55.87048,-3.74266
+313,"2 x 18 m turbines Sponish, Lochmaddy, North Uist",onshore,Onshore Wind,0.0,scoping,Scoping,Eilean Siar,57.61035,-7.15902
+314,Weydale - single turbine,onshore,Onshore Wind,55.9,operational,Installed,Highland,58.57099,-3.47609
+315,Broken Cross Wind Farm,onshore,Onshore Wind,167.2,scoping,Scoping,South Lanarkshire,55.61033,-3.83143
+316,"Thornyhill, Fife",onshore,Onshore Wind,90.9,scoping,Scoping,Fife,56.12418,-3.64134
+317,Calder Water Windfarm,onshore,Onshore Wind,7.6,consented,Approved,South Lanarkshire,55.63402,-4.20055
+318,Rumbletonrig,onshore,Onshore Wind,184.1,scoping,Scoping,Scottish Borders,55.71529,-2.50859
+319,Kinegar Quarry Wind Energy Scheme (2T @ 110m),onshore,Onshore Wind,117.0,consented,Approved,Scottish Borders,55.92374,-2.37201
+320,Blair Farm Fenwick Wind Farm,onshore,Onshore Wind,33.2,scoping,Scoping,East Ayrshire,55.69948,-4.41408
+321,Lethans,onshore,Onshore Wind,860.9,planning,Application,East Ayrshire,55.42486,-4.07127
+322,Muirhall,onshore,Onshore Wind,297.4,operational,Installed,South Lanarkshire,55.76376,-3.58658
+323,Selkirk Regeneration Group,onshore,Onshore Wind,383.0,scoping,Scoping,Scottish Borders,55.56508,-2.87622
+324,Eascairt wind farm - Kintyre,onshore,Onshore Wind,949.6,consented,Approved,Argyll and Bute,55.73908,-5.44622
+325,"Outdoor centre, Lochmaddy, North Uist",onshore,Onshore Wind,0.1,scoping,Scoping,Eilean Siar,57.60748,-7.16245
+326,West Mains Farm (domestic),onshore,Onshore Wind,1.5,scoping,Scoping,Angus,56.52157,-3.10236
+327,Bughtknowes,onshore,Onshore Wind,0.9,planning,Application,South Lanarkshire,55.78073,-3.64113
+328,"Watsonhead Farm, Allanton",onshore,Onshore Wind,132.0,scoping,Scoping,North Lanarkshire,55.77011,-3.83132
+329,Torphin,onshore,Onshore Wind,18.0,planning,Application,West Lothian,55.82471,-3.54738
+330,Gordonbush extension,onshore,Onshore Wind,665.6,consented,Approved,Highland,58.08941,-3.95728
+331,Cloich Forest Wind Farm,onshore,Onshore Wind,4.0,consented,Approved,Scottish Borders,55.73205,-3.21933
+332,Freasdail,onshore,Onshore Wind,510.5,operational,Installed,Argyll and Bute,55.77691,-5.47172
+333,Buolfruich,onshore,Onshore Wind,54.5,operational,Installed,Highland,58.30073,-3.4386
+334,"Langass Lodge, Isle of North Uist",onshore,Onshore Wind,0.1,scoping,Scoping,Eilean Siar,57.56448,-7.29037
+335,Devilla,onshore,Onshore Wind,781.1,scoping,Scoping,Fife,56.08122,-3.67593
+336,Beinneun Extension,onshore,Onshore Wind,1642.0,planning,Application,Highland,57.12642,-4.93522
+337,Chapman's Howe,onshore,Onshore Wind,1.9,planning,Application,Dumfries and Galloway,54.85072,-3.99909
+338,Ardchonnell,onshore,Onshore Wind,1305.5,planning,Application,Argyll and Bute,56.24842,-5.20693
+339,Keith Hill (revised proposal),onshore,Onshore Wind,37.3,consented,Approved,East Lothian,55.82669,-2.82857
+340,Euchanhead,onshore,Onshore Wind,646.6,scoping,Scoping,Dumfries and Galloway,55.36843,-4.01751
+341,Culachy,onshore,Onshore Wind,3123.1,scoping,Scoping,Highland,57.08465,-4.6769
+342,Over Hill Wind Farm,onshore,Onshore Wind,653.6,consented,Approved,East Ayrshire,55.37231,-4.34082
+343,Loganhead,onshore,Onshore Wind,348.2,consented,Approved,Dumfries and Galloway,55.16515,-3.07947
+344,Burnhead Wind Farm,onshore,Onshore Wind,154.6,planning,Application,East Ayrshire,55.34412,-4.41486
+345,Lochhead Farm,onshore,Onshore Wind,10.3,operational,Installed,South Lanarkshire,55.70192,-3.94357
+346,Lochhead Windfarm Extension,onshore,Onshore Wind,4.7,planning,Application,South Lanarkshire,55.6966,-3.93955
+347,Dulater Wind Farm,onshore,Onshore Wind,446.7,planning,Application,Perth and Kinross,56.6194,-3.48043
+348,Ferneylea 2,onshore,Onshore Wind,81.3,scoping,Scoping,East Lothian,55.91198,-2.42459
+349,Red Moss Hotel & Truck Stop,onshore,Onshore Wind,2.6,planning,Application,South Lanarkshire,55.52333,-3.78417
+350,Strathy Wood,onshore,Onshore Wind,291.6,consented,Approved,Highland,58.47124,-4.01655
+351,Penbreck/Carmacoup Forest Wind Farm,onshore,Onshore Wind,1119.9,consented,Approved,South Lanarkshire,55.49225,-3.9996
+352,Bargrennan Wind Farm,onshore,Onshore Wind,550.9,scoping,Scoping,Dumfries and Galloway,55.04757,-4.61154
+353,"Clash Gour wind farm, Altyre, Dunphail and Dallas Forest estates, Moray",onshore,Onshore Wind,593.9,consented,Approved,Moray,57.50851,-3.54816
+354,Howpark Wind Farm,onshore,Onshore Wind,129.7,consented,Approved,Scottish Borders,55.89659,-2.27494
+355,Airigh wind farm,onshore,Onshore Wind,1610.1,consented,Approved,Argyll and Bute,55.87516,-5.57533
+356,Cloiche Wind Farm,onshore,Onshore Wind,1245.4,planning,Application,Highland,57.09191,-4.51442
+357,Stranoch 2,onshore,Onshore Wind,2152.7,planning,Application,Dumfries and Galloway,55.00763,-4.8878
+358,Fasnakyle Wind Farm,onshore,Onshore Wind,1816.7,scoping,Scoping,Highland,57.27288,-4.79986
+359,Harestanes South,onshore,Onshore Wind,1688.5,planning,Application,Dumfries and Galloway,55.20755,-3.5485
+360,Manquhill Wind farm,onshore,Onshore Wind,677.4,scoping,Scoping,Dumfries and Galloway,55.23296,-4.09504
+361,Coille Beith (Oykel) Wind Farm,onshore,Onshore Wind,1400.4,scoping,Scoping,Highland,57.94851,-4.67936
+362,Huxton Bogbank Wind Farm,onshore,Onshore Wind,107.0,scoping,Scoping,Scottish Borders,55.88139,-2.22674
+363,Mid Moile,onshore,Onshore Wind,1154.2,scoping,Scoping,Dumfries and Galloway,54.99258,-4.97631
+364,Hollandmey Wind Farm,onshore,Onshore Wind,1189.4,consented,Approved,Highland,58.61157,-3.21775
+365,Glen Ullinish II,onshore,Onshore Wind,4933.5,scoping,Scoping,Highland,57.41985,-6.37088
+366,Strathrory,onshore,Onshore Wind,816.0,consented,Approved,Highland,57.77033,-4.29356
+367,Shinness Wind Farm,onshore,Onshore Wind,1433.5,planning,Application,Highland,58.13114,-4.51224
+368,Cloich Forest wind farm (updated application),onshore,Onshore Wind,1152.4,planning,Application,Scottish Borders,55.71601,-3.26383
+369,Forsinain Forest Wind Farm,onshore,Onshore Wind,1482.3,scoping,Scoping,Highland,58.382,-3.86539
+370,Tomchrasky revised 2020,onshore,Onshore Wind,2939.3,planning,Application,Highland,57.1743,-4.93308
+371,Highland Wind Farm nr Tomatin,onshore,Onshore Wind,2425.8,scoping,Scoping,Highland,57.17779,-4.01432
+372,Balnespick,onshore,Onshore Wind,1028.4,scoping,Scoping,Highland,57.34371,-3.87635
+373,"Hill of Fare near Banchory, Aberdeenshire",onshore,Onshore Wind,1319.0,planning,Application,Aberdeenshire,57.11364,-2.50547
+374,Broubster2,onshore,Onshore Wind,166.6,scoping,Scoping,Highland,58.50016,-3.68929
+375,Camilty,onshore,Onshore Wind,171.3,planning,Application,West Lothian,55.81749,-3.50483
+376,Dun Law Proposed 3 Turbine Extension,onshore,Onshore Wind,431.4,scoping,Scoping,Scottish Borders,55.78609,-2.84413
+377,Forss Extension (2),onshore,Onshore Wind,43.0,operational,Installed,Highland,58.60311,-3.68976
+378,Blackwood,onshore,Onshore Wind,304.2,planning,Application,Dumfries and Galloway,55.17285,-3.69138
+379,Bilbster (Flex Hill / Watten),onshore,Onshore Wind,148.3,operational,Installed,Highland,58.45234,-3.24216
+380,Hunters Well,onshore,Onshore Wind,626.6,scoping,Scoping,West Lothian,55.78783,-3.49903
+381,Pates Hill,onshore,Onshore Wind,114.7,operational,Installed,West Lothian,55.81095,-3.60192
+382,Craigengelt,onshore,Onshore Wind,148.8,operational,Installed,Stirling,56.05287,-4.05279
+383,Leithope,onshore,Onshore Wind,1587.8,scoping,Scoping,Scottish Borders,55.37175,-2.43826
+384,Nether Kelly (six turbines),onshore,Onshore Wind,199.7,scoping,Scoping,Angus,56.53057,-2.65196
+385,Tullo,onshore,Onshore Wind,82.2,operational,Installed,Aberdeenshire,56.83455,-2.40854
+386,Novar (Meall an Tuirc) Extension,onshore,Onshore Wind,144.2,operational,Installed,Highland,57.70946,-4.44407
+387,Tom nan Clach,onshore,Onshore Wind,1282.5,consented,Approved,Highland,57.37677,-3.87691
+388,Toddleburn,onshore,Onshore Wind,262.1,operational,Installed,Scottish Borders,55.76883,-2.87582
+389,Berry Burn,onshore,Onshore Wind,1807.8,operational,Installed,Moray,57.48402,-3.54017
+390,Crystal Rig Phase III,onshore,Onshore Wind,581.3,operational,Installed,East Lothian,55.91999,-2.53974
+391,Tillymorgan (three turbines),onshore,Onshore Wind,5.7,planning,Application,Aberdeenshire,57.39892,-2.57689
+392,Brockholes,onshore,Onshore Wind,15.4,operational,Installed,Scottish Borders,55.86224,-2.29708
+393,Hill of Auquhirie,onshore,Onshore Wind,2.7,operational,Installed,Aberdeenshire,56.94013,-2.29256
+394,Middle Muir Wind Farm,onshore,Onshore Wind,695.4,operational,Installed,South Lanarkshire,55.50838,-3.80057
+395,Viking wind farm,onshore,Onshore Wind,1548.9,consented,Approved,Shetland Islands,60.30299,-1.30235
+396,Lochluichart Windfarm,onshore,Onshore Wind,1233.8,consented,Approved,Highland,57.66799,-4.80829
+397,Middleton (James' Hill),onshore,Onshore Wind,159.6,operational,Installed,East Renfrewshire,55.7496,-4.40916
+398,Creggan,onshore,Onshore Wind,418.6,planning,Application,Argyll and Bute,55.5854,-5.64707
+399,Blackshaw Wind Farm,onshore,Onshore Wind,112.5,planning,Application,North Ayrshire,55.69855,-4.81907
+400,South Kyle 11,onshore,Onshore Wind,3486.3,planning,Application,East Ayrshire,55.31125,-4.29257
+401,Droop Hill (three turbines),onshore,Onshore Wind,9.5,planning,Application,Aberdeenshire,56.92457,-2.40022
+402,Newbie Wind Turbines,onshore,Onshore Wind,64.4,scoping,Scoping,Dumfries and Galloway,54.96975,-3.27805
+403,Cloich Forest Wind Farm,onshore,Onshore Wind,1093.9,consented,Approved,Scottish Borders,55.72084,-3.25943
+404,Hartwood Wind Farm,onshore,Onshore Wind,203.2,planning,Application,North Lanarkshire,55.82133,-3.85347
+405,Corriegarth Wind Farm,onshore,Onshore Wind,608.7,operational,Installed,Highland,57.20435,-4.41539
+406,Creag Riabhach,onshore,Onshore Wind,359.1,consented,Approved,Highland,58.21921,-4.51082
+407,"3 x turbines at Minish WTW, Isle of North Uist",onshore,Onshore Wind,0.2,planning,Application,Eilean Siar,57.62347,-7.20585
+408,Hill of Nigg Wind Farm,onshore,Onshore Wind,300.7,planning,Application,Highland,57.73108,-3.95253
+409,East Gormack,onshore,Onshore Wind,3.4,planning,Application,Perth and Kinross,56.59859,-3.34766
+410,Troywood,onshore,Onshore Wind,146.7,planning,Application,Fife,56.26433,-2.71387
+411,Rumster,onshore,Onshore Wind,7.9,consented,Approved,Highland,58.34819,-3.35557
+412,Allt Dearg Community Wind Farm,onshore,Onshore Wind,182.4,operational,Installed,Argyll and Bute,55.94351,-5.48082
+413,Ewe Hill Wind Farm,onshore,Onshore Wind,813.1,operational,Installed,Dumfries and Galloway,55.1521,-3.15855
+414,Blacklaw Windfarm Extension,onshore,Onshore Wind,682.6,planning,Application,North Lanarkshire,55.78637,-3.77971
+415,Moy Wind Farm,onshore,Onshore Wind,1259.3,consented,Approved,Highland,57.40704,-4.01243
+416,Stony Hill (formerly Skirts of Foudland) wind farm near Huntly - 5 x 115m turbines,onshore,Onshore Wind,191.9,planning,Application,Aberdeenshire,57.38401,-2.6795
+417,Newmiln Wind Farm - Tibbermore - Perth and Kinross,onshore,Onshore Wind,65.3,scoping,Scoping,Perth and Kinross,56.38482,-3.61069
+418,Clyde Wind Farm (Extension),onshore,Onshore Wind,4412.4,consented,Approved,South Lanarkshire,55.47483,-3.53544
+419,Kennoxhead,onshore,Onshore Wind,2106.5,consented,Approved,South Lanarkshire,55.5042,-3.93432
+420,Calder Water Windfarm,onshore,Onshore Wind,192.0,consented,Approved,South Lanarkshire,55.64607,-4.20676
+421,Torphin,onshore,Onshore Wind,2.9,planning,Application,West Lothian,55.82085,-3.55212
+422,Collieston Hill,onshore,Onshore Wind,578.8,scoping,Scoping,Dumfries and Galloway,55.12503,-3.88184
+423,"Quixwood Moor, Berwickshire",onshore,Onshore Wind,411.4,operational,Installed,Scottish Borders,55.86923,-2.35412
+424,Torphin,onshore,Onshore Wind,1.9,planning,Application,West Lothian,55.82143,-3.54592
+425,Airriequhillart,onshore,Onshore Wind,464.7,scoping,Scoping,Dumfries and Galloway,54.83531,-4.55837
+426,Benshinnie,onshore,Onshore Wind,441.0,scoping,Scoping,Dumfries and Galloway,55.02735,-4.03727
+427,Arnsheen,onshore,Onshore Wind,912.7,scoping,Scoping,Dumfries and Galloway,55.03882,-4.70121
+428,Kissock and Breconside,onshore,Onshore Wind,552.6,scoping,Scoping,Dumfries and Galloway,54.98505,-3.7227
+429,Glenkerie Extension Wind Farm,onshore,Onshore Wind,184.9,planning,Application,Scottish Borders,55.53993,-3.45955
+430,Green Burn (Drumfork),onshore,Onshore Wind,271.6,planning,Application,Perth and Kinross,56.68407,-3.37099
+431,Crossburns,onshore,Onshore Wind,1522.7,planning,Application,Perth and Kinross,56.575,-3.92091
+432,Knockower,onshore,Onshore Wind,1213.6,scoping,Scoping,Dumfries and Galloway,55.23784,-4.34314
+433,Newcastleton Forest Wind Farm,onshore,Onshore Wind,2747.8,scoping,Scoping,Scottish Borders,55.18039,-2.7377
+434,Hammars Hill = Phase 2,onshore,Onshore Wind,35.9,scoping,Scoping,Orkney Islands,59.08382,-3.09078
+435,Balliemeanoch Wind Farm,onshore,Onshore Wind,2626.3,scoping,Scoping,Argyll and Bute,56.30909,-5.16182
+436,Weetfoot Bog,onshore,Onshore Wind,436.3,scoping,Scoping,Scottish Borders,55.7612,-2.51378
+437,Proposed Wind farm at Binn Farm by Glenfarg,onshore,Onshore Wind,215.3,planning,Application,Perth and Kinross,56.31161,-3.3289
+438,Auchenlongford Wind Farm,onshore,Onshore Wind,219.6,scoping,Scoping,East Ayrshire,55.52908,-4.2082
+439,Loch Hill Windfarm,onshore,Onshore Wind,363.8,scoping,Scoping,Dumfries and Galloway,55.13325,-4.09236
+440,Hopsrig,onshore,Onshore Wind,525.3,consented,Approved,Dumfries and Galloway,55.18648,-3.11988
+441,Pines Burn,onshore,Onshore Wind,1514.6,consented,Approved,Scottish Borders,55.34733,-2.73042
+442,Windy Rig,onshore,Onshore Wind,605.5,planning,Application,Dumfries and Galloway,55.2586,-4.13592
+443,Slickly Wind Farm,onshore,Onshore Wind,325.9,consented,Approved,Highland,58.57673,-3.17609
+444,Scawd Law Wind Farm,onshore,Onshore Wind,1566.0,planning,Application,Scottish Borders,55.6518,-3.00347
+445,Arecleoch Extension Wind Farm,onshore,Onshore Wind,4241.8,planning,Application,South Ayrshire,55.07796,-4.84289
+446,Douglas West Extension Wind Farm,onshore,Onshore Wind,372.3,planning,Application,South Lanarkshire,55.56634,-3.89907
+447,"Clashindarroch Extension - Cabrach Estate, Moray",onshore,Onshore Wind,941.3,planning,Application,Moray,57.35519,-2.98932
+448,Windy Standard I Repower,onshore,Onshore Wind,602.9,planning,Application,Dumfries and Galloway,55.30031,-4.19031
+449,Dunside Wind Farm - Scottish Borders,onshore,Onshore Wind,1913.0,planning,Application,Scottish Borders,55.79914,-2.60051
+450,Beinneun 2 Wind Farm,onshore,Onshore Wind,1619.5,scoping,Scoping,Highland,57.12579,-4.9542
+451,Grimshader Wind Farm,onshore,Onshore Wind,1776.5,scoping,Scoping,Eilean Siar,58.16064,-6.46433
+452,Millennium East,onshore,Onshore Wind,1867.6,scoping,Scoping,Highland,57.14332,-4.81723
+453,"Creachan Wind Farm, Glen Calvie",onshore,Onshore Wind,817.7,scoping,Scoping,Highland,57.80038,-4.47779
+454,Mid Hill Wind Farm - Scottish Borders,onshore,Onshore Wind,1904.9,scoping,Scoping,Scottish Borders,55.37648,-2.93702
+455,Blantyre Muir,onshore,Onshore Wind,9.9,operational,Installed,South Lanarkshire,55.75758,-4.10757
+456,Drumderg,onshore,Onshore Wind,505.3,operational,Installed,Perth and Kinross,56.67788,-3.34399
+457,Crystal Rig 1a,onshore,Onshore Wind,1662.7,operational,Installed,East Lothian,55.91585,-2.55203
+458,Crystal Rig 2 (extension),onshore,Onshore Wind,1662.7,operational,Installed,East Lothian,55.91585,-2.55203
+459,Forss (1),onshore,Onshore Wind,5.7,operational,Installed,Highland,58.60351,-3.68585
+460,Burradale Phase 1,onshore,Onshore Wind,6.9,operational,Installed,Shetland Islands,60.16269,-1.23604
+461,"Meikle Hill wind farm, Dallas Estate - Moray",onshore,Onshore Wind,1156.4,planning,Application,Moray,57.54417,-3.43118
+462,Longhill Burn,onshore,Onshore Wind,299.9,planning,Application,West Lothian,55.81166,-3.62438
+463,Dalswinton (Pennyland Moor),onshore,Onshore Wind,460.5,operational,Installed,Dumfries and Galloway,55.16941,-3.63678
+464,Farr,onshore,Onshore Wind,787.7,operational,Installed,Highland,57.34385,-4.12084
+465,Edinbane,onshore,Onshore Wind,833.3,operational,Installed,Highland,57.43614,-6.42017
+466,Lochelbank,onshore,Onshore Wind,187.2,operational,Installed,Perth and Kinross,56.30447,-3.42801
+467,"Clyde Wind Farm (North, Central and South)",onshore,Onshore Wind,1576.4,operational,Installed,South Lanarkshire,55.40172,-3.60199
+468,"Clyde Wind Farm (North, Central and South)",onshore,Onshore Wind,3153.9,operational,Installed,South Lanarkshire,55.47153,-3.59091
+469,Rora Moss,onshore,Onshore Wind,91.4,scoping,Scoping,Aberdeenshire,57.55634,-1.93175
+470,Langhope Rig,onshore,Onshore Wind,331.3,operational,Installed,Scottish Borders,55.47056,-2.93059
+471,Penmanshiel,onshore,Onshore Wind,371.8,operational,Installed,Scottish Borders,55.90244,-2.29785
+472,Strathy North,onshore,Onshore Wind,919.0,operational,Installed,Highland,58.49246,-4.03799
+473,Clauchrie Wind Farm - S36 Application,onshore,Onshore Wind,1862.5,planning,Application,South Ayrshire,55.15934,-4.66681
+474,Stroanschalloch - Moniaive - Dumfries and Galloway,onshore,Onshore Wind,259.1,scoping,Scoping,Dumfries and Galloway,55.19316,-4.0374
+475,Burnfoot Hill,onshore,Onshore Wind,247.4,operational,Installed,Clackmannanshire,56.20547,-3.76893
+476,Burn of Whilk,onshore,Onshore Wind,355.3,operational,Installed,Highland,58.35237,-3.20811
+477,Earlsburn (North Extension),onshore,Onshore Wind,627.4,consented,Approved,Stirling,56.08389,-4.12598
+478,Corskie (four turbines),onshore,Onshore Wind,49.4,planning,Application,Aberdeenshire,57.38085,-2.76259
+479,Black Law Extension 2,onshore,Onshore Wind,628.7,consented,Approved,North Lanarkshire,55.7845,-3.7713
+480,"Campbeltown, Water Treatment Works. 3 5kW wind turbines",onshore,Onshore Wind,1.2,planning,Application,Argyll and Bute,55.43658,-5.61128
+481,Denny Water Treatment Works,onshore,Onshore Wind,2.6,planning,Application,Falkirk,56.02691,-3.97661
+482,Dungavel Hill,onshore,Onshore Wind,1342.8,consented,Approved,South Lanarkshire,55.59838,-4.09604
+483,Durness,onshore,Onshore Wind,37.8,scoping,Scoping,Highland,58.55058,-4.74068
+484,Fairburn,onshore,Onshore Wind,118.1,operational,Installed,Highland,57.53331,-4.65663
+485,Loaninghead,onshore,Onshore Wind,86.1,scoping,Scoping,Stirling,56.08112,-4.38693
+486,Clachaig Glen,onshore,Onshore Wind,1236.9,consented,Approved,Argyll and Bute,55.6153,-5.62552
+487,Dummuie,onshore,Onshore Wind,2.8,operational,Installed,Aberdeenshire,57.41172,-2.72286
+488,Strath of Brydock,onshore,Onshore Wind,2.6,operational,Installed,Aberdeenshire,57.62736,-2.57799
+489,Pogbie,onshore,Onshore Wind,100.2,consented,Approved,East Lothian,55.82502,-2.841
+490,Camaloun,onshore,Onshore Wind,33.5,scoping,Scoping,Aberdeenshire,57.45362,-2.41891
+491,Cushnie (seven turbines),onshore,Onshore Wind,702.8,planning,Application,Aberdeenshire,57.18304,-2.84835
+492,Govals,onshore,Onshore Wind,221.6,consented,Approved,Angus,56.58271,-2.94368
+493,Craigton and Spittalhill wind farm,onshore,Onshore Wind,257.4,consented,Approved,Stirling,56.0711,-4.15369
+494,"3 x Evance 18 m turbines, Stoneybridge WTW, South Uist",onshore,Onshore Wind,0.1,planning,Application,Eilean Siar,57.26559,-7.35629
+495,Glenkerie,onshore,Onshore Wind,390.8,operational,Installed,Scottish Borders,55.53621,-3.44269
+496,East Gormack,onshore,Onshore Wind,143.9,planning,Application,Perth and Kinross,56.60206,-3.35959
+497,Banniskirk Mains,onshore,Onshore Wind,303.5,scoping,Scoping,Highland,58.48988,-3.42422
+498,St Fergus Moss,onshore,Onshore Wind,63.9,operational,Installed,Aberdeenshire,57.57175,-1.90782
+499,Auchencairn,onshore,Onshore Wind,1165.6,planning,Application,Dumfries and Galloway,55.21336,-3.67257
+500,Priestgill,onshore,Onshore Wind,135.1,planning,Application,South Lanarkshire,55.51012,-3.65431
+501,Auchadaduie wind farm,onshore,Onshore Wind,33.4,planning,Application,Argyll and Bute,55.5643,-5.6598
+502,Greenock Wind Farm,onshore,Onshore Wind,252.7,consented,Approved,Inverclyde,55.91938,-4.72681
+503,Kilmichael Wind Farm,onshore,Onshore Wind,1742.3,scoping,Scoping,Argyll and Bute,56.10851,-5.33867
+504,Bettyhill,onshore,Onshore Wind,40.5,operational,Installed,Highland,58.51914,-4.16949
+505,Blaewearie,onshore,Onshore Wind,238.9,scoping,Scoping,Scottish Borders,55.64224,-2.92847
+506,Harburnhead,onshore,Onshore Wind,283.1,consented,Approved,West Lothian,55.81262,-3.54006
+507,"Blair Farm, North of Fenwick, Kilmarnock - 8 wind turbines, 99.5m to blade tip - Jane Little EAC",onshore,Onshore Wind,34.7,scoping,Scoping,East Ayrshire,55.69943,-4.41427
+508,Flex 2,onshore,Onshore Wind,7.1,scoping,Scoping,Highland,58.44099,-3.2663
+509,Kyllachy Windfarm,onshore,Onshore Wind,815.8,consented,Approved,Highland,57.31852,-4.06973
+510,Drynie Windfarm,onshore,Onshore Wind,61.7,scoping,Scoping,Highland,57.63245,-4.44167
+511,"Highview, Drone Moss",onshore,Onshore Wind,28.6,planning,Application,Scottish Borders,55.89308,-2.25162
+512,Westfield Wind Farm (Fife),onshore,Onshore Wind,53.2,operational,Installed,Fife,56.17185,-3.2682
+513,Auchencrosh Windfarm,onshore,Onshore Wind,0.3,planning,Application,South Ayrshire,55.07518,-4.97679
+514,East Whitelee single turbine,onshore,Onshore Wind,17.3,scoping,Scoping,East Ayrshire,55.71486,-4.45682
+515,Tarbert - Jura,onshore,Onshore Wind,10.5,planning,Application,Argyll and Bute,55.97985,-5.83191
+516,Enoch Hill Wind Farm - Variation,onshore,Onshore Wind,1453.9,planning,Application,East Ayrshire,55.35083,-4.25497
+517,Blackmains (Reston),onshore,Onshore Wind,507.3,scoping,Scoping,Scottish Borders,55.86061,-2.15638
+518,Auchleand,onshore,Onshore Wind,341.6,planning,Application,Dumfries and Galloway,54.89653,-4.48983
+519,Tullo II Windfarm,onshore,Onshore Wind,90.6,consented,Approved,Aberdeenshire,56.8403,-2.40067
+520,Linfairn Wind Farm,onshore,Onshore Wind,259.0,planning,Application,South Ayrshire,55.27945,-4.5612
+521,Harting Rig/Kype Muir Extension,onshore,Onshore Wind,1044.7,planning,Application,South Lanarkshire,55.61185,-4.06707
+522,"Meall Mor, South Knapdale, Wind Energy Development",onshore,Onshore Wind,120.9,scoping,Scoping,Argyll and Bute,55.9124,-5.44989
+523,"Littlequoy, Burray",onshore,Onshore Wind,1.2,scoping,Scoping,Orkney Islands,58.84819,-2.95346
+524,Bunloinn wind farm,onshore,Onshore Wind,2141.5,consented,Approved,Highland,57.12227,-5.03623
+525,Cruach Brenfield,onshore,Onshore Wind,893.2,scoping,Scoping,Argyll and Bute,55.99679,-5.48514
+526,Croick estate,onshore,Onshore Wind,14.4,planning,Application,Highland,57.93976,-4.72989
+527,2014 - Frawney 4 x 92.5 m to tip 14/00442/EIAL,onshore,Onshore Wind,139.4,planning,Application,Angus,56.56491,-2.95147
+528,Tangy Farm (Extension),onshore,Onshore Wind,57.6,operational,Installed,Argyll and Bute,55.49343,-5.68457
+529,"Braco Wind Cluster (3 x 76m to blade tip turbines), at Braco farm near Uplawmoor",onshore,Onshore Wind,8.3,scoping,Scoping,East Renfrewshire,55.77198,-4.52815
+530,"Huntershall, Soutra",onshore,Onshore Wind,0.4,planning,Application,Scottish Borders,55.81579,-2.84154
+531,West Scales,onshore,Onshore Wind,90.1,scoping,Scoping,Dumfries and Galloway,54.99795,-3.14177
+532,Navidale Community turbines,onshore,Onshore Wind,0.2,consented,Approved,Highland,58.14325,-3.64628
+533,Cliffhope Wind Farm,onshore,Onshore Wind,2721.0,scoping,Scoping,Scottish Borders,55.29554,-2.66331
+534,Forss Extension (3),onshore,Onshore Wind,70.9,planning,Application,Highland,58.60062,-3.68509
+535,Fell,onshore,Onshore Wind,965.8,consented,Approved,Dumfries and Galloway,55.13238,-3.97819
+536,Carn Fearna,onshore,Onshore Wind,806.2,scoping,Scoping,Highland,57.629,-4.64926
+537,Newlands Wind Energy Hub,onshore,Onshore Wind,507.3,planning,Application,East Lothian,55.87485,-2.65973
+538,Bodinglee,onshore,Onshore Wind,1498.3,planning,Application,South Lanarkshire,55.55733,-3.77204
+539,Bettyhill 2 Wind Farm (aka Bettyhill Extension),onshore,Onshore Wind,333.0,planning,Application,Highland,58.51036,-4.16658
+540,Crystal Rig Phase IV,onshore,Onshore Wind,1142.6,consented,Approved,Scottish Borders,55.90708,-2.52215
+541,Corsback Hill Wind Farm,onshore,Onshore Wind,148.6,scoping,Scoping,Highland,58.53815,-3.3576
+542,"Drum Wind Farm, Cumnock",onshore,Onshore Wind,195.6,scoping,Scoping,East Ayrshire,55.47246,-4.15731
+543,Fairburn Wind Farm Extension (2022),onshore,Onshore Wind,1298.4,scoping,Scoping,Highland,57.50966,-4.64814
+544,Rivox,onshore,Onshore Wind,3386.1,planning,Application,Dumfries and Galloway,55.33535,-3.55353
+545,Harestanes West,onshore,Onshore Wind,984.7,scoping,Scoping,Dumfries and Galloway,55.21142,-3.64082
+546,Longcroft,onshore,Onshore Wind,1275.3,scoping,Scoping,Scottish Borders,55.79878,-2.72309
+547,Limekiln WInd Farm variation (2021),onshore,Onshore Wind,1130.0,planning,Application,Highland,58.52611,-3.75009
+548,Pairc Estate,onshore,Onshore Wind,5017.5,planning,Application,Eilean Siar,58.04499,-6.49908
+549,Arecleoch,onshore,Onshore Wind,3609.5,operational,Installed,South Ayrshire,55.07792,-4.85506
+550,"Blair Hill, D&G",onshore,Onshore Wind,1260.8,scoping,Scoping,Dumfries and Galloway,55.01591,-4.48832
+551,Kyllachy wind farm extension,onshore,Onshore Wind,723.1,scoping,Scoping,Highland,57.31442,-4.04134
+552,Abhainn Dubh,onshore,Onshore Wind,1075.0,planning,Application,Highland,57.65297,-4.45729
+553,Artfield Fell,onshore,Onshore Wind,325.1,operational,Installed,Dumfries and Galloway,54.96585,-4.76395
+554,Stronelairg,onshore,Onshore Wind,3585.7,consented,Approved,Highland,57.09634,-4.43966
+555,"10 x 50kW Windbank turbines at Tambowie Farm, Milngavie",onshore,Onshore Wind,3.0,planning,Application,East Dunbartonshire,55.94839,-4.36599
+556,Crystal Rig,onshore,Onshore Wind,1662.7,operational,Installed,East Lothian,55.91585,-2.55203
+557,Pentland Road (incorporating Beinn Mholach),onshore,Onshore Wind,87.6,operational,Installed,Eilean Siar,58.22545,-6.48379
+558,Aikengall,onshore,Onshore Wind,592.4,operational,Installed,East Lothian,55.92211,-2.48144
+559,Housebyres Community Wind Co-operative,onshore,Onshore Wind,480.3,scoping,Scoping,Scottish Borders,55.62512,-2.7351
+560,Hare Hill,onshore,Onshore Wind,379.7,operational,Installed,East Ayrshire,55.36678,-4.11664
+561,Blantyre Muir,onshore,Onshore Wind,112.6,operational,Installed,South Lanarkshire,55.75302,-4.11514
+562,Knowside,onshore,Onshore Wind,310.9,planning,Application,South Ayrshire,55.37863,-4.72854
+563,Gordonstown,onshore,Onshore Wind,77.8,operational,Installed,Aberdeenshire,57.44841,-2.47561
+564,Corriemoillie,onshore,Onshore Wind,488.1,consented,Approved,Highland,57.66449,-4.77991
+565,Black Law,onshore,Onshore Wind,1869.3,operational,Installed,South Lanarkshire,55.77086,-3.73966
+566,Rosehall,onshore,Onshore Wind,246.2,operational,Installed,Highland,58.00201,-4.55247
+567,Little Raith Windfarm,onshore,Onshore Wind,145.8,operational,Installed,Fife,56.10913,-3.30434
+568,Blackcraig,onshore,Onshore Wind,320.9,operational,Installed,Argyll and Bute,55.93129,-5.02615
+569,Longpark,onshore,Onshore Wind,251.3,operational,Installed,Scottish Borders,55.67093,-2.83422
+570,Arnish Moor,onshore,Onshore Wind,31.3,operational,Installed,Eilean Siar,58.17772,-6.43796
+571,Crystal Rig Phase III,onshore,Onshore Wind,576.6,operational,Installed,East Lothian,55.92015,-2.53976
+572,Fallago Rig,onshore,Onshore Wind,1086.4,operational,Installed,Scottish Borders,55.7963,-2.56487
+573,Lochluichart Extension,onshore,Onshore Wind,466.5,consented,Approved,Highland,57.68738,-4.79471
+574,Achagour Wind farm,onshore,Onshore Wind,95.8,scoping,Scoping,Highland,57.49632,-3.78344
+575,Cruach Mhor,onshore,Onshore Wind,580.5,operational,Installed,Argyll and Bute,56.03421,-5.15851
+576,Kilbraur Community Share (Strathbrora),onshore,Onshore Wind,932.4,operational,Installed,Highland,58.04255,-4.04018
+577,Tormywheel,onshore,Onshore Wind,199.1,consented,Approved,West Lothian,55.80425,-3.6728
+578,Dusty Drum (three turbines),onshore,Onshore Wind,29.1,planning,Application,Angus,56.5567,-2.7277
+579,Findhorn extension (three turbines),onshore,Onshore Wind,19.9,operational,Installed,Moray,57.65695,-3.57933
+580,Gelston,onshore,Onshore Wind,242.5,scoping,Scoping,Dumfries and Galloway,54.89712,-3.89202
+581,Glenchamber,onshore,Onshore Wind,524.5,consented,Approved,Dumfries and Galloway,54.93759,-4.76593
+582,"FMC Technologies (Pitreavie Business Park, Dunfermline)",onshore,Onshore Wind,5.6,operational,Installed,Fife,56.05362,-3.44472
+583,East Gormack,onshore,Onshore Wind,15.6,planning,Application,Perth and Kinross,56.59912,-3.34321
+584,Binga Fea Wind Energy Project,onshore,Onshore Wind,3.0,consented,Approved,Orkney Islands,58.82044,-3.21675
+585,Millenium (Glen Moriston),onshore,Onshore Wind,484.0,operational,Installed,Highland,57.12464,-4.85888
+586,Auchrobert,onshore,Onshore Wind,658.6,consented,Approved,South Lanarkshire,55.63335,-3.99555
+587,Grantsmuir Farm wind energy development,onshore,Onshore Wind,0.6,planning,Application,Fife,56.14477,-3.16272
+588,Bad a Cheo,onshore,Onshore Wind,359.2,operational,Installed,Highland,58.42,-3.42614
+589,Glen Ullinish,onshore,Onshore Wind,704.6,planning,Application,Highland,57.3876,-6.43593
+590,Kilmichael Wind Farm,onshore,Onshore Wind,1.7,scoping,Scoping,Argyll and Bute,56.1375,-5.43459
+591,Dalchork - FCS wind lots,onshore,Onshore Wind,4873.8,scoping,Scoping,Highland,58.14421,-4.41903
+592,Ferindonald wind turbines,onshore,Onshore Wind,12.1,planning,Application,Highland,57.1019,-5.86841
+593,North Calliachar (7 Turbines),onshore,Onshore Wind,197.5,consented,Approved,Perth and Kinross,56.57774,-3.86883
+594,Limekilns,onshore,Onshore Wind,1126.5,consented,Approved,Highland,58.52315,-3.74884
+595,Kype Muir,onshore,Onshore Wind,214.1,consented,Approved,East Ayrshire,55.32942,-4.23653
+596,"Bayhead Water Treatment Works, Isle of North Uist",onshore,Onshore Wind,0.1,planning,Application,Eilean Siar,57.6044,-7.40996
+597,Kype Muir,onshore,Onshore Wind,2072.4,consented,Approved,South Lanarkshire,55.62221,-4.05433
+598,Viking wind farm,onshore,Onshore Wind,269.5,consented,Approved,Shetland Islands,60.31317,-1.26359
+599,Lingo Farm,onshore,Onshore Wind,213.3,planning,Application,Fife,56.2734,-2.79988
+600,Mochrum Fell,onshore,Onshore Wind,398.0,planning,Application,Dumfries and Galloway,55.05238,-4.00594
+601,Cloich Forest Wind Farm,onshore,Onshore Wind,7.7,consented,Approved,Scottish Borders,55.73386,-3.238
+602,"Garbet Hill, Edinglassie Estate near Auchindoun",onshore,Onshore Wind,941.1,consented,Approved,Moray,57.41725,-3.02691
+603,"Paul's Hill II wind farm extension, Moray",onshore,Onshore Wind,2008.7,consented,Approved,Moray,57.44412,-3.43671
+604,Kirk Hill Wind Farm,onshore,Onshore Wind,330.1,planning,Application,South Ayrshire,55.31043,-4.74127
+605,Musdale Wind Farm,onshore,Onshore Wind,1551.6,planning,Application,Argyll and Bute,56.34949,-5.31687
+606,Blarghour Wind Farm,onshore,Onshore Wind,630.2,scoping,Scoping,Argyll and Bute,56.27167,-5.16338
+607,Haltree Farm,onshore,Onshore Wind,7.8,planning,Application,Scottish Borders,55.75474,-2.94573
+608,Dun Law Extension,onshore,Onshore Wind,624.3,operational,Installed,Scottish Borders,55.80681,-2.84421
+609,Mark Hill Extension Windfarm,onshore,Onshore Wind,1164.1,scoping,Scoping,South Ayrshire,55.115,-4.67915
+610,Windy Edge (Scottish Borders) (s36),onshore,Onshore Wind,689.4,scoping,Scoping,Scottish Borders,55.28068,-2.82303
+611,Euchanhead,onshore,Onshore Wind,680.5,scoping,Scoping,Dumfries and Galloway,55.32607,-4.08735
+612,Euchanhead,onshore,Onshore Wind,839.6,scoping,Scoping,Dumfries and Galloway,55.27566,-4.02968
+613,Strath Tirry,onshore,Onshore Wind,77.2,consented,Approved,Highland,58.09741,-4.41406
+614,Rhodders,onshore,Onshore Wind,191.1,consented,Approved,Clackmannanshire,56.20152,-3.79047
+615,Sunnyside - Sanquhar - Dumfries and Galloway,onshore,Onshore Wind,2.3,consented,Approved,Dumfries and Galloway,55.39002,-3.94749
+616,Carn Dearg,onshore,Onshore Wind,184.8,scoping,Scoping,Argyll and Bute,56.22546,-5.50598
+617,Glenmuckloch,onshore,Onshore Wind,180.8,consented,Approved,Dumfries and Galloway,55.41827,-4.05243
+618,Oliver Forest Wind Farm,onshore,Onshore Wind,389.4,scoping,Scoping,Scottish Borders,55.50478,-3.44929
+619,Shepherds' Rig,onshore,Onshore Wind,759.0,consented,Approved,Dumfries and Galloway,55.21932,-4.16156
+620,Chalmerston (Burnhead) Windfarm,onshore,Onshore Wind,149.9,planning,Application,East Ayrshire,55.34399,-4.41449
+621,"Harelaw, Chrinside",onshore,Onshore Wind,0.9,planning,Application,Scottish Borders,55.81266,-2.20545
+622,Windy Edge (Scottish Borders) (T&CP Act),onshore,Onshore Wind,775.0,consented,Approved,Scottish Borders,55.28424,-2.81211
+623,Whitfield Farm,onshore,Onshore Wind,0.5,planning,Application,Scottish Borders,55.77358,-3.32423
+624,Watten Wind Farm,onshore,Onshore Wind,321.8,planning,Application,Highland,58.4496,-3.35742
+625,Hartwood Hill,onshore,Onshore Wind,114.9,scoping,Scoping,Dumfries and Galloway,55.0836,-3.45663
+626,Rothes III wind farm (extension to Rothes I & II) - Moray,onshore,Onshore Wind,1808.5,consented,Approved,Moray,57.52718,-3.33927
+627,Dewshill Farm,onshore,Onshore Wind,132.5,scoping,Scoping,North Lanarkshire,55.85792,-3.8355
+628,Milldown Wood,onshore,Onshore Wind,184.1,scoping,Scoping,Dumfries and Galloway,55.08131,-3.84978
+629,Old Townhead,onshore,Onshore Wind,5.4,scoping,Scoping,Scottish Borders,55.90995,-2.32135
+630,Energy Isles - North-west Yell,onshore,Onshore Wind,1279.9,planning,Application,Shetland Islands,60.69328,-1.08685
+631,Altercannoch Wind Farm,onshore,Onshore Wind,303.1,planning,Application,South Ayrshire,55.08336,-4.75158
+632,Golticlay Wind Farm,onshore,Onshore Wind,737.6,scoping,Scoping,Highland,58.34756,-3.32844
+633,Garvary Wind Farm (aka Achinduich/Garvary Moor),onshore,Onshore Wind,1601.8,planning,Application,Highland,57.96629,-4.33793
+634,Tangy IV,onshore,Onshore Wind,697.8,consented,Approved,Argyll and Bute,55.50109,-5.67262
+635,Harryburn,onshore,Onshore Wind,988.5,planning,Application,South Lanarkshire,55.43089,-3.64739
+636,Meall Buidhe,onshore,Onshore Wind,2800.9,planning,Application,Highland,57.91234,-4.64267
+637,Cloiche Wind Farm,onshore,Onshore Wind,709.3,planning,Application,Highland,57.09345,-4.36849
+638,Lees Hill Energy Park,onshore,Onshore Wind,466.6,planning,Application,Scottish Borders,55.77057,-2.43916
+639,Earraghail Wind Farm,onshore,Onshore Wind,2571.7,scoping,Scoping,Argyll and Bute,55.82022,-5.38631
+640,Brown Rig,onshore,Onshore Wind,1204.5,scoping,Scoping,Scottish Borders,55.45979,-3.1133
+641,Waternish (Ben Diubaig),onshore,Onshore Wind,2268.9,scoping,Scoping,Highland,57.51285,-6.49877
+642,Liddesdale,onshore,Onshore Wind,2739.5,scoping,Scoping,Scottish Borders,55.18024,-2.73792
+643,Ackron Wind Farm (2023),onshore,Onshore Wind,615.7,scoping,Scoping,Highland,58.53486,-3.87455
+644,Heastabhal Wind Farm,onshore,Onshore Wind,2383.5,scoping,Scoping,Eilean Siar,58.08043,-6.70331
+645,Herds Hill Wind Farm,onshore,Onshore Wind,282.9,planning,Application,Dumfries and Galloway,55.35966,-4.00139
+646,Dunmaglass Estate,onshore,Onshore Wind,3389.7,consented,Approved,Highland,57.23948,-4.28042
+647,Millenderdale Wind Farm,onshore,Onshore Wind,206.1,planning,Application,South Ayrshire,55.19832,-4.85892
+648,St Mary's Well,onshore,Onshore Wind,126.4,scoping,Scoping,Angus,56.67842,-2.84422
+649,Halsary,onshore,Onshore Wind,835.7,consented,Approved,Highland,58.42718,-3.39911
+650,Kirkton Energy Park (Melvich),onshore,Onshore Wind,424.4,planning,Application,Highland,58.51303,-3.92097
+651,"Greenscares (sometimes referred to as Greenacres), Braco (Perth & Kinross)",onshore,Onshore Wind,53.7,planning,Application,Perth and Kinross,56.29962,-3.92293
+652,Dell,onshore,Onshore Wind,1577.6,consented,Approved,Highland,57.15836,-4.49801
+653,Baillie Wind farm - Bardnaheigh Farm,onshore,Onshore Wind,564.5,operational,Installed,Highland,58.56448,-3.67267
+654,Wether Hill,onshore,Onshore Wind,286.2,operational,Installed,Dumfries and Galloway,55.21273,-4.05082
+655,Lambdoughty,onshore,Onshore Wind,975.1,scoping,Scoping,South Ayrshire,55.17325,-4.73771
+656,Dun Law,onshore,Onshore Wind,618.9,operational,Installed,Scottish Borders,55.80681,-2.84476
+657,Carcant,onshore,Onshore Wind,296.1,operational,Installed,Scottish Borders,55.767,-3.02265
+658,Braes of Doune,onshore,Onshore Wind,665.6,operational,Installed,Stirling,56.25595,-4.06888
+659,Kelburn Estate,onshore,Onshore Wind,873.5,operational,Installed,North Ayrshire,55.75582,-4.79424
+660,Ardrossan,onshore,Onshore Wind,136.1,operational,Installed,North Ayrshire,55.68448,-4.81125
+661,Mark Hill Wind Farm,onshore,Onshore Wind,1184.5,operational,Installed,South Ayrshire,55.12564,-4.74977
+662,Novar (Meall an Tuirc),onshore,Onshore Wind,170.1,operational,Installed,Highland,57.71459,-4.43653
+663,Paul's Hill,onshore,Onshore Wind,1997.4,operational,Installed,Moray,57.44399,-3.43566
+664,Minnygap,onshore,Onshore Wind,462.6,operational,Installed,Dumfries and Galloway,55.24723,-3.52894
+665,Mid Hill (Section 36 application).,onshore,Onshore Wind,458.6,consented,Approved,Aberdeenshire,56.96811,-2.47095
+666,Black Hill,onshore,Onshore Wind,312.5,operational,Installed,Scottish Borders,55.79914,-2.4313
+667,Garth (North Yell),onshore,Onshore Wind,8.9,operational,Installed,Shetland Islands,60.68271,-1.0153
+668,Greengairs,onshore,Onshore Wind,273.8,consented,Approved,North Lanarkshire,55.90466,-3.93761
+669,Droop Hill (three turbines),onshore,Onshore Wind,9.5,planning,Application,Aberdeenshire,56.92453,-2.40029
+670,Cairnbrogie,onshore,Onshore Wind,66.4,planning,Application,Aberdeenshire,57.35328,-2.24922
+671,Hare Hill Extension,onshore,Onshore Wind,567.2,planning,Application,East Ayrshire,55.36673,-4.11057
+672,Beinn Tharsuinn Windfarm extension,onshore,Onshore Wind,381.5,operational,Installed,Highland,57.80458,-4.32855
+673,Beinn Ghlas,onshore,Onshore Wind,123.5,operational,Installed,Argyll and Bute,56.38199,-5.27698
+674,Achnaba,onshore,Onshore Wind,585.5,scoping,Scoping,Argyll and Bute,56.48496,-5.32923
+675,Mains of Hatton (three turbines),onshore,Onshore Wind,15.1,operational,Installed,Aberdeenshire,57.46766,-2.50945
+676,Lochluichart Extension,onshore,Onshore Wind,181.5,consented,Approved,Highland,57.67376,-4.80804
+677,Cnoc an Fheidh Windfarm,onshore,Onshore Wind,371.6,scoping,Scoping,North Ayrshire,55.49558,-5.1138
+678,Barlockhart Moor Wind Farm,onshore,Onshore Wind,75.6,operational,Installed,Dumfries and Galloway,54.87483,-4.77612
+679,Linton Hill,onshore,Onshore Wind,288.2,scoping,Scoping,Scottish Borders,55.54752,-2.34371
+680,Tullymurdoch,onshore,Onshore Wind,500.5,consented,Approved,Perth and Kinross,56.66386,-3.29604
+681,Torrance Farm,onshore,Onshore Wind,12.3,consented,Approved,North Lanarkshire,55.8763,-3.74246
+682,Cogle Moss,onshore,Onshore Wind,215.9,consented,Approved,Highland,58.48754,-3.24282
+683,Penbreck/Carmacoup Forest Wind Farm,onshore,Onshore Wind,155.5,consented,Approved,South Lanarkshire,55.47694,-4.00412
+684,Cnoc an Eas,onshore,Onshore Wind,665.8,scoping,Scoping,Highland,57.35558,-4.61909
+685,Aikengall II - also known as Wester Dod Community Windfarm,onshore,Onshore Wind,858.0,operational,Installed,East Lothian,55.89779,-2.462
+686,Sheens of Breitoe,onshore,Onshore Wind,43.1,scoping,Scoping,Shetland Islands,60.08665,-1.25085
+687,Tealing - Airfield,onshore,Onshore Wind,0.2,operational,Installed,Angus,56.52201,-2.96609
+688,Galawhistle Wind Farm,onshore,Onshore Wind,594.4,operational,Installed,South Lanarkshire,55.5499,-3.95089
+689,"Lochmaddy Hotel, North Uist",onshore,Onshore Wind,0.1,scoping,Scoping,Eilean Siar,57.59743,-7.16
+690,Breaker Hill Windfarm (2),onshore,Onshore Wind,358.3,planning,Application,South Ayrshire,55.15728,-4.86485
+691,Dundee Port,onshore,Onshore Wind,59.9,scoping,Scoping,Dundee City,56.46519,-2.941
+692,Clatto Farm,onshore,Onshore Wind,182.9,planning,Application,Fife,56.25096,-3.04996
+693,Beinn an Tuirc Phase 3,onshore,Onshore Wind,892.3,consented,Approved,Argyll and Bute,55.51013,-5.57829
+694,Muirhall wind Farm Extension,onshore,Onshore Wind,147.4,operational,Installed,South Lanarkshire,55.75026,-3.57186
+695,Viking wind farm,onshore,Onshore Wind,498.7,consented,Approved,Shetland Islands,60.33368,-1.22131
+696,Rigghill Wind Farm,onshore,Onshore Wind,879.7,planning,Application,North Ayrshire,55.87324,-4.83956
+697,Blantyre Muir Extension,onshore,Onshore Wind,113.2,operational,Installed,South Lanarkshire,55.75308,-4.11525
+698,Wull Muir (Hunt Law)(Carcant Extension),onshore,Onshore Wind,1775.2,planning,Application,Midlothian,55.78358,-3.02861
+699,Ladehead Farm Wind Cluster,onshore,Onshore Wind,24.1,planning,Application,South Lanarkshire,55.64721,-3.9274
+700,Luggies Knowe (Gremista),onshore,Onshore Wind,27.9,consented,Approved,Shetland Islands,60.19084,-1.16894
+701,Achairn Farm,onshore,Onshore Wind,10.8,operational,Installed,Highland,58.43695,-3.19792
+702,Crookedstane,onshore,Onshore Wind,205.0,planning,Application,South Lanarkshire,55.4082,-3.64011
+703,Beld Hill,onshore,Onshore Wind,210.5,scoping,Scoping,Perth and Kinross,56.28241,-3.64495
+704,Cruach Chaorainn Wind Farm,onshore,Onshore Wind,2052.4,scoping,Scoping,Argyll and Bute,55.89469,-5.44765
+705,Magheuchan Rig,onshore,Onshore Wind,73.5,planning,Application,Dumfries and Galloway,55.33613,-4.08649
+706,"Clash Gour wind farm, Altyre, Dunphail and Dallas Forest estates, Moray",onshore,Onshore Wind,975.3,consented,Approved,Moray,57.49262,-3.47996
+707,Troston Loch,onshore,Onshore Wind,425.7,consented,Approved,Dumfries and Galloway,55.18299,-4.05806
+708,Fetteresso,onshore,Onshore Wind,346.3,planning,Application,Aberdeenshire,56.96294,-2.45343
+709,Glasvaar Wind Farm,onshore,Onshore Wind,1670.5,planning,Application,Argyll and Bute,56.13185,-5.39349
+710,Garvilland Wind Farm,onshore,Onshore Wind,491.0,scoping,Scoping,Dumfries and Galloway,54.92477,-4.79161
+711,Pencloe Wind Farm - Variation,onshore,Onshore Wind,844.9,planning,Application,East Ayrshire,55.34081,-4.19601
+712,Westerkirk Wind Farm,onshore,Onshore Wind,937.1,scoping,Scoping,Dumfries and Galloway,55.23271,-3.0972
+713,Airies II wind farm,onshore,Onshore Wind,190.9,scoping,Scoping,Dumfries and Galloway,54.97165,-4.72269
+714,Cairnmore Hill wind farm (prev. Hill of Forss/Taldale),onshore,Onshore Wind,359.8,planning,Application,Highland,58.59059,-3.61241
+715,Bodinglee,onshore,Onshore Wind,1318.0,planning,Application,South Lanarkshire,55.54728,-3.71988
+716,Millmoor Rig,onshore,Onshore Wind,856.3,planning,Application,Scottish Borders,55.35476,-2.59746
+717,Sanquhar II Wind Farm,onshore,Onshore Wind,2712.9,planning,Application,East Ayrshire,55.31887,-4.13722
+718,Lorg,onshore,Onshore Wind,1095.3,consented,Approved,Dumfries and Galloway,55.28383,-4.09297
+719,Chleansaid,onshore,Onshore Wind,471.3,consented,Approved,Highland,58.12452,-4.35358
+720,Glen Ullinish II,onshore,Onshore Wind,500.7,scoping,Scoping,Highland,57.36353,-6.35561
+721,Strath Oykel,onshore,Onshore Wind,568.7,planning,Application,Highland,57.95735,-4.62265
+722,Sclenteuch Wind Farm,onshore,Onshore Wind,874.9,planning,Application,East Ayrshire,55.33226,-4.49971
+723,Drummond Wind Farm,onshore,Onshore Wind,1840.0,scoping,Scoping,Perth and Kinross,56.42281,-4.16473
+724,Waternish (Ben Diubaig),onshore,Onshore Wind,1184.6,scoping,Scoping,Highland,57.48747,-6.49356
+725,Windburn Wind Farm,onshore,Onshore Wind,1428.6,scoping,Scoping,Perth and Kinross,56.22112,-3.79564
+726,Balblair Wind Farm,onshore,Onshore Wind,695.8,scoping,Scoping,Highland,57.9309,-4.35796

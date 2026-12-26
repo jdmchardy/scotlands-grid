@@ -1,0 +1,204 @@
+{
+ "wind_cost": {
+  "wind_onshore": 72.24,
+  "wind_offshore": 89.49,
+  "prices_of": 2024,
+  "raise": 1.06,
+  "source": "2026 government auction",
+  "url": "https://assets.publishing.service.gov.uk/media/698a0dc06da2dee8230a9c3a/contracts-for-difference-AR7a.pdf",
+  "source2": "offshore results",
+  "url2": "https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results/contracts-for-difference-allocation-round-7-results-accessible-webpage"
+ },
+ "build_cost": {
+  "onshore": 58,
+  "offshore": 103,
+  "gas": 111,
+  "prices_of": 2024,
+  "source": "DESNZ generation costs 2025",
+  "url": "https://www.gov.uk/government/publications/electricity-generation-costs-2025"
+ },
+ "supplier_profit": 0.81,
+ "networks": {
+  "note": "Shareholders' total return (RoRE, notional gearing) in 2024-25 across Britain's electricity transmission and local network companies: £766m in 2018/19 prices on £10.3bn of equity, and £861m in 2020/21 prices on £11.7bn. Raised to 2024-25 prices with the index in the same Ofgem file (x1.286 and x1.322).",
+  "return_bn": 2.12,
+  "equity_bn": 28.8,
+  "public_rate": 0.023,
+  "source": "Ofgem network returns 2024–25",
+  "url": "https://www.ofgem.gov.uk/data/riio-2-regulatory-performance-data-2025",
+  "source2": "Ofgem",
+  "url2": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-Finance-Annex.pdf"
+ },
+ "study": {
+  "year": 2023,
+  "now": 72.6,
+  "scotland": 47.4,
+  "england": 79.3,
+  "home_scotland": 27,
+  "home_least": 1.7,
+  "for_year": 2035,
+  "source": "study for Ofgem",
+  "url": "https://www.ofgem.gov.uk/publications/assessment-locational-wholesale-pricing-great-britain"
+ },
+ "decision": {
+  "years": 7,
+  "when": "July 2025",
+  "source": "the government’s decision",
+  "url": "https://www.gov.uk/government/publications/review-of-electricity-market-arrangements-rema-summer-update-2025/review-of-electricity-market-arrangements-rema-summer-update-2025-accessible-webpage",
+  "source2": "the plan that replaced it",
+  "url2": "https://www.gov.uk/government/publications/reformed-national-pricing-rnp-delivery-plan/reformed-national-pricing-rnp-delivery-plan-accessible-webpage"
+ },
+ "owners": {
+  "source": "Scottish Government list, January 2026",
+  "url": "https://www.gov.scot/publications/update-2020-offshore-wind-policy-statement-scotlands-offshore-wind-ambition-2/pages/4/",
+  "farms": [
+   {
+    "name": "Seagreen",
+    "mw": 1075,
+    "who": "SSE Renewables and TotalEnergies"
+   },
+   {
+    "name": "Moray East",
+    "mw": 950,
+    "who": "Ocean Winds, Diamond Generating and Equitix"
+   },
+   {
+    "name": "Moray West",
+    "mw": 882,
+    "who": "Ocean Winds"
+   },
+   {
+    "name": "Beatrice",
+    "mw": 588,
+    "who": "SSE and Red Rock Power"
+   },
+   {
+    "name": "Neart na Gaoithe",
+    "mw": 450,
+    "who": "EDF and ESB"
+   },
+   {
+    "name": "Robin Rigg",
+    "mw": 174,
+    "who": "RWE Renewables"
+   },
+   {
+    "name": "Aberdeen Bay",
+    "mw": 93,
+    "who": "Vattenfall"
+   }
+  ]
+ },
+ "abroad": [
+  {
+   "name": "Norway",
+   "did": "State, county and municipal bodies own about 80% of generating capacity. Power sells at market prices, which can differ between five areas when lines are full.",
+   "home": "Since October 2025 homes have been able to choose a fixed price per unit, funded by the government.",
+   "source": "Energy Facts Norway on ownership",
+   "url": "https://energifaktanorge.no/en/om-energisektoren/eierskap-i-kraftsektoren/",
+   "source2": "on prices",
+   "url2": "https://energifaktanorge.no/en/norsk-energiforsyning/kraftmarkedet/"
+  },
+  {
+   "name": "Quebec",
+   "did": "Hydro-Québec generates, transmits and distributes electricity. The Quebec government is its only shareholder.",
+   "home": "Its generating arm supplies up to 165 TWh a year for customers in Quebec, at what the company calls a competitive price that keeps rates low.",
+   "source": "Hydro-Québec annual report 2025",
+   "url": "https://www.hydroquebec.com/data/documents-donnees/pdf/M1029-22024G415-rapport-annuel-2025-03-en.pdf",
+   "source2": "Rate D",
+   "url2": "https://www.hydroquebec.com/residential/customer-space/rates/rate-d.html"
+  },
+  {
+   "name": "France",
+   "did": "The state owns all of EDF, which runs the nuclear stations. Until the end of 2025 EDF had to sell up to 100 TWh a year, about a quarter of their output, to rivals at €42 a MWh.",
+   "home": "Suppliers now buy at market prices or make their own power. If EDF earns more than a set level from nuclear power, some of it comes off customers’ bills.",
+   "source": "EDF",
+   "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/investors/regulated-information/capital-structure",
+   "source2": "French energy regulator",
+   "url2": "https://www.cre.fr/electricite/marche-de-gros-de-lelectricite/acces-regule-a-lelectricite-nucleaire-historique-arenh.html",
+   "source3": "on 2026",
+   "url3": "https://www.cre.fr/electricite/marche-de-detail-de-lelectricite/vnu-estimation-des-revenus-nucleaires-dedf.html"
+  }
+ ],
+ "sides": {
+  "for": [
+   {
+    "text": "Profits would go to the public instead of shareholders. They could be used to lower bills or paid into public funds."
+   },
+   {
+    "text": "Government borrowing usually costs less. Ofgem lets shareholders in the large power lines earn about 5.7% a year above inflation, and puts the safest government borrowing at about 2.3%.",
+    "source": "Ofgem",
+    "url": "https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-Finance-Annex.pdf"
+   },
+   {
+    "text": "A public owner could put public aims, such as lower bills or local jobs, ahead of returns."
+   }
+  ],
+  "against": [
+   {
+    "text": "The state would have to pay for the companies, and pay interest on what it borrowed. That could use up much of the saving."
+   },
+   {
+    "text": "Taxpayers would carry the losses as well as the profits, including the risk of projects running late or over budget."
+   },
+   {
+    "text": "Private owners compete to cut costs. Critics say the regulator could limit profits without the state buying anything."
+   }
+  ]
+ },
+ "gbe": {
+  "bn": 8.3,
+  "source": "GB Energy",
+  "url": "https://www.gov.uk/government/publications/great-british-energy-annual-report-and-accounts-2025-to-2026/gbe-annual-report-and-accounts-2025-to-2026-html"
+ },
+ "powers": {
+  "source": "Scottish Parliament",
+  "url": "https://parliament.scot/about/how-parliament-works/devolved-and-reserved-powers"
+ },
+ "reading": [
+  {
+   "title": "Assessment of locational wholesale pricing for Great Britain",
+   "url": "https://www.ofgem.gov.uk/publications/assessment-locational-wholesale-pricing-great-britain",
+   "about": "Ofgem, 2023, with the full study by FTI Consulting."
+  },
+  {
+   "title": "Review of electricity market arrangements, summer update 2025",
+   "url": "https://www.gov.uk/government/publications/review-of-electricity-market-arrangements-rema-summer-update-2025/review-of-electricity-market-arrangements-rema-summer-update-2025-accessible-webpage",
+   "about": "The UK Government’s decision and its reasons."
+  },
+  {
+   "title": "Reformed National Pricing delivery plan",
+   "url": "https://www.gov.uk/government/publications/reformed-national-pricing-rnp-delivery-plan/reformed-national-pricing-rnp-delivery-plan-accessible-webpage",
+   "about": "What the UK Government is doing instead."
+  },
+  {
+   "title": "REMA, one year on",
+   "url": "https://a.storyblok.com/f/275131/x/686859d679/fti-report-for-octopus-rema-one-year-on-10-july-2026-executive-summary.pdf",
+   "about": "FTI Consulting, 2026. Paid for by Octopus Energy, which supported separate prices."
+  },
+  {
+   "title": "Impacts of network plans on zonal pricing",
+   "url": "https://insights.lcp.com/rs/032-PAO-331/images/LCP-Delta-SSE-Impacts-of-Beyond-2030-network-plans-on-zonal-pricing-October-2024.pdf",
+   "about": "LCP Delta, 2024. Paid for by SSE, which opposed separate prices."
+  },
+  {
+   "title": "Estimating the cost of nationalisation",
+   "url": "https://www.cbi.org.uk/media/3622/estimating-the-cost-of-labours-renationalisation-agenda.pdf",
+   "about": "CBI, a business group, 2019. Argues against public ownership."
+  },
+  {
+   "title": "Why renationalising the energy networks is a bad idea",
+   "url": "https://www.jbs.cam.ac.uk/insight/2019/labour-plan-to-renationalise-the-uk-energy-networks-is-a-bad-idea",
+   "about": "Michael Pollitt, Cambridge Judge Business School, 2019."
+  },
+  {
+   "title": "UK households could save with a single public buyer",
+   "url": "https://www.easterneye.biz/uk-households-could-save-185-a-year-common-wealth/",
+   "about": "Eastern Eye, on a report by Common Wealth, a think tank that supports public ownership."
+  },
+  {
+   "title": "Great British Energy annual report",
+   "url": "https://www.gov.uk/government/publications/great-british-energy-annual-report-and-accounts-2025-to-2026/gbe-annual-report-and-accounts-2025-to-2026-html",
+   "about": "What the UK’s public energy company does and owns."
+  }
+ ]
+}

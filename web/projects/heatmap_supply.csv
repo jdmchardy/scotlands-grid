@@ -1,0 +1,813 @@
+name,type,tech,size,phase,status,council,lat,lon
+North Clyde Recycling Centre (resubmission),bio,Anaerobic Digestion,Large (1MW+),consented,Awaiting Construction,West Dunbartonshire,55.89261,-4.39398
+Morayhill AD,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Highland,57.51818,-4.08886
+Glenfiddich Distillery AD (Extension),bio,Anaerobic Digestion,Large (1MW+),consented,Awaiting Construction,Moray,57.45487,-3.12299
+Inchdairnie,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Fife,56.17824,-3.21155
+Glenfiddich Distillery,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Moray,57.45487,-3.12299
+Energen biogas cumbernauld,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,North Lanarkshire,55.96968,-3.95805
+Binn Farm AD (extension),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Perth and Kinross,56.30872,-3.33603
+Glasgow Renewable Energy and Recycling Centre (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Glasgow City,55.83401,-4.24473
+Millerhill AD (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Midlothian,55.9255,-3.08338
+Barkip Anaerobic Digestor (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,North Ayrshire,55.71805,-4.71857
+GlaxoSmithKline (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,North Ayrshire,55.59446,-4.63018
+West Roucan Farm,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Dumfries and Galloway,55.09509,-3.53363
+Pure Malt Products AD,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,East Lothian,55.95661,-2.7707
+Lochhead Landfill CHP,bio,Anaerobic Digestion,Large (1MW+),operational,Operational,Fife,56.0969,-3.46944
+Deerdykes Composting and Organics Recycling Facility (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,North Lanarkshire,55.97041,-3.95752
+Cumbernauld BioPlant (Waste AD),bio,Anaerobic Digestion,Large (1MW+),operational,Operational,North Lanarkshire,55.97041,-3.95752
+Gleneagles Hotel Biomass Boiler Plant Room,bio,Biomass,Large (1MW+),planning,Application Submitted,Perth and Kinross,56.28337,-3.75209
+Acharn Forest Killin Biomass Plant,bio,Biomass,Large (1MW+),operational,Operational,Stirling,56.45285,-4.33423
+Liberty Steel Dalzell,bio,Biomass,Large (1MW+),operational,Operational,North Lanarkshire,55.78841,-3.98224
+Markinch Biomass CHP Plant,bio,Biomass,Large (1MW+),operational,Operational,Fife,56.20118,-3.16225
+Harbour Road,bio,Biomass,Large (1MW+),operational,Operational,South Ayrshire,55.54714,-4.68143
+Rothes Bio-Plant,bio,Biomass,Large (1MW+),operational,Operational,Moray,57.52641,-3.2078
+Sustainable Power and Research Campus,bio,Biomass,Large (1MW+),operational,Operational,Fife,56.36465,-2.89127
+Speyside Biomass CHP Plant,bio,Biomass,Large (1MW+),operational,Operational,Moray,57.49468,-3.20885
+Pulteney Distillery,bio,Biomass,Large (1MW+),operational,Operational,Highland,58.43474,-3.08553
+Diageo Biomass Energy Project,bio,Biomass,Large (1MW+),operational,Operational,Fife,56.1897,-3.0559
+Stevens Croft,bio,Biomass,Large (1MW+),operational,Operational,Dumfries and Galloway,55.1524,-3.38089
+Macphie of Glenbervie,bio,Biomass,Large (1MW+),operational,Operational,Aberdeenshire,56.91522,-2.38758
+Caledonian Papermill,bio,Biomass,Large (1MW+),operational,Operational,North Ayrshire,55.57964,-4.63954
+Westfield Biomass Power Station,bio,Biomass,Large (1MW+),operational,Operational,Fife,56.1417,-3.30511
+Invergordon Pellet Mill,bio,Biomass,Large (1MW+),operational,Operational,Highland,57.70539,-4.15993
+Cowie Biomass Facility,bio,Biomass,Large (1MW+),operational,Operational,Stirling,56.07689,-3.86392
+Binn Farm,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.30214,-3.34434
+Thainstone Energy Park Project ERF,bio,Energy From Waste,Large (1MW+),planning,Application Submitted,Aberdeenshire,57.2571,-2.36529
+South Clyde Energy Centre,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,Glasgow City,55.86186,-4.35651
+Levenseat Waste Management Facility,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,West Lothian,55.79997,-3.69438
+Killoch Depot,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.45696,-4.39501
+Pond Green Energy Park,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,West Lothian,55.8868,-3.65705
+Binn Eco Park,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.30482,-3.33923
+Dunbar EfW (previously Oxwellmains EfW),bio,Energy From Waste,Large (1MW+),operational,Operational,East Lothian,55.97218,-2.4654
+Glasgow Renewable Energy and Recycling Centre (ACT),bio,Energy From Waste,Large (1MW+),operational,Operational,Glasgow City,55.83401,-4.24473
+Baldovie Industrial Estate (Forties Road),bio,Energy From Waste,Large (1MW+),construction,Under Construction,Dundee City,56.48465,-2.90174
+Coatbridge Material Recovery and Renewable Energy Facility,bio,Energy From Waste,Large (1MW+),construction,Under Construction,North Lanarkshire,55.84038,-4.00803
+Oldhall Industrial Estate,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.5942,-4.64048
+East Tullos,bio,Energy From Waste,Large (1MW+),construction,Under Construction,Aberdeen City,57.12681,-2.07682
+Achnabreck,bio,Energy From Waste,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,56.06172,-5.33605
+Charlesfield Biomass CHP Plant,bio,Energy From Waste,Large (1MW+),operational,Operational,Scottish Borders,55.56049,-2.65329
+Millerhill EfW (resubmission),bio,Energy From Waste,Large (1MW+),operational,Operational,Midlothian,55.92352,-3.08409
+CalaChem Fine Chemicals (Grangemouth),bio,Energy From Waste,Large (1MW+),construction,Under Construction,Falkirk,56.01157,-3.73653
+Avondale Quarry (Pilot),bio,Energy From Waste,Large (1MW+),operational,Operational,Falkirk,55.99026,-3.67887
+Levenseat EfW,bio,Energy From Waste,Large (1MW+),operational,Operational,South Lanarkshire,55.77896,-3.67795
+Baldovie,bio,Energy From Waste,Large (1MW+),operational,Operational,Dundee City,56.48671,-2.90283
+"Barr River, Loch Teacuis",hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,56.63482,-5.88645
+Allt Charnan,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,56.59102,-5.02474
+Glen Etive Estate Phase I (Allt na Chaorainn),hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,56.61658,-4.94103
+Glen Etive Estate Phase II (Allt Mheuran),hydro,Hydro,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Highland,56.56915,-5.03699
+Cruachan,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.41115,-5.11345
+Duror 2 Hydro Scheme,hydro,Hydro,Small to medium (>=45kW and <1MW),construction,Under Construction,Highland,56.64268,-5.25408
+Birkhall Estate,hydro,Hydro,Large (1MW+),operational,Operational,Aberdeenshire,57.00447,-3.08141
+Loch Doon Dam Compensation Set,hydro,Hydro,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,East Ayrshire,55.2848,-4.39881
+Allt Garaidh Ghualaich Hydro Scheme Powerhouse,hydro,Hydro,Large (1MW+),construction,Under Construction,Highland,57.04313,-5.04072
+Allt Easach Hydro,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,56.50798,-5.13804
+Craig Farm,hydro,Hydro,Small to medium (>=45kW and <1MW),construction,Under Construction,Argyll and Bute,56.40939,-4.97606
+Allt an t-Sidhein Hydro Scheme,hydro,Hydro,Small to medium (>=45kW and <1MW),construction,Under Construction,Highland,57.03587,-4.80814
+Garvie Burn,hydro,Hydro,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Argyll and Bute,56.06333,-5.12647
+Glen Kinglass,hydro,Hydro,Large (1MW+),construction,Under Construction,Argyll and Bute,56.49417,-5.00189
+Blackwater Dam,hydro,Hydro,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Highland,56.70096,-4.86463
+Lochaber Hydro Development (Scheme 2),hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,56.83737,-5.00161
+Lochaber Hydro Development (Scheme 3),hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,56.84057,-4.91145
+Blackbarn Farm,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.77591,-4.68728
+Allt Eilidh,hydro,Hydro,Small to medium (>=45kW and <1MW),construction,Under Construction,Highland,56.62702,-5.1532
+Gaineamhach Hydro Scheme Powerhouse (resubmission),hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,57.65761,-5.6593
+Allt na Moine,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,57.51791,-5.85463
+Glen Noe River,hydro,Hydro,Large (1MW+),construction,Under Construction,Argyll and Bute,56.45857,-5.1683
+Killail Farm,hydro,Hydro,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Argyll and Bute,56.00725,-5.31471
+Luichart Power Station,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,57.57454,-4.68699
+Coire Glas - Phase I,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,57.01349,-4.91862
+Glenmuckloch,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.38747,-4.0016
+Glasa Hydropower Cascade/Kildermorie Estate,hydro,Hydro,Large (1MW+),consented,Awaiting Construction,Highland,57.76668,-4.488
+Coire Glas - Phase II,hydro,Hydro,Large (1MW+),planning,Application Submitted,Highland,57.02933,-4.85716
+Red John Pumped Storage,hydro,Hydro,Large (1MW+),planning,Application Submitted,Highland,57.36907,-4.30496
+Ghuilbinn Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.88781,-4.57647
+Foyers,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.25436,-4.49382
+Great Glen Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.20163,-4.72133
+River Coiltie Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.31672,-4.50475
+Bruach Caorainn Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Stirling,56.17441,-4.54735
+Lochaber,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.82906,-5.07259
+Kinlochleven Hydro Power Station,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.71457,-4.96341
+Loch Eilde Mor Hydro (Kinlochleven extension),hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.72976,-4.91725
+Grudie,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.6499,-5.41268
+Loch An Laoigh Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.40357,-5.30398
+Uisge Dubh Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.37424,-5.32705
+River Pattack (resubmission),hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.91664,-4.38546
+Ardtalnaig Hydro Scheme (resubmission),hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.52558,-4.13347
+Allt Garbh hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.25585,-5.01855
+Abhainn Gleann Nam Fiadh,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.78386,-4.7711
+River Taodail Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.42312,-5.42155
+Nevis Range,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.84701,-4.9453
+Derrydarroch,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.83216,-5.08014
+Allt Ladaidh Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.06037,-4.92253
+Chaorach Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Stirling,56.39442,-4.49247
+Ceannacroc,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.15821,-4.93166
+Badachro hydro scheme - resubmission,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.67776,-5.7076
+Leacann Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.17253,-5.18828
+Langwell Estate hydro scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.96953,-5.06319
+Garbhaig Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.6813,-5.51961
+Beinn Eagagach Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.64393,-3.82181
+Ben Glas,hydro,Hydro,Large (1MW+),operational,Operational,Stirling,56.32993,-4.71718
+Donich Water Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.17261,-4.87684
+River Lochy Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.40489,-4.92256
+Cia Aig Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.95375,-5.00759
+Allt Cheanna Mhuir Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.9748,-5.11996
+Bruar Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.83148,-3.92986
+Dalchonzie,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.37338,-4.04112
+Eas a Ghaill,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.40444,-4.92501
+Glen Fyne 'Merk' Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.238,-5.06814
+Ederline Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.17778,-5.34017
+Inver Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,55.86812,-6.09086
+Allt Fionn - resubmission,hydro,Hydro,Large (1MW+),operational,Operational,Stirling,56.34916,-4.70074
+Black Rock,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.6692,-4.35044
+Innerwick Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.60026,-4.30518
+Keltneyburn Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.61393,-4.00267
+Innerhadden Burn Hydro,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.63024,-4.18679
+Turret water treatment works,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.37303,-3.83925
+Striven,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.00931,-5.11989
+Glendoe Hydro Scheme,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.14365,-4.6592
+Cassley,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.97683,-4.58325
+Cashlie,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.54312,-4.46514
+Achanalt,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.61082,-4.91604
+Gaur,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.67845,-4.50851
+Pitlochry,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.69911,-3.74056
+Ceannacroc,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.15276,-4.93197
+Foyers Falls,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.24606,-4.49011
+Invergarry,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.07214,-4.77404
+Livishie,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.22025,-4.6474
+Lednock,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.37454,-3.99754
+Lubreoch,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.54194,-4.51745
+Loch Ericht,hydro,Hydro,Large (1MW+),operational,Operational,Perth and Kinross,56.82397,-4.37196
+Mucomir,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.91071,-4.98517
+Lairg,hydro,Hydro,Large (1MW+),operational,Operational,Highland,58.02867,-4.41456
+Cuaich,hydro,Hydro,Large (1MW+),operational,Operational,Highland,56.95624,-4.21095
+Loch Gair,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.06959,-5.32935
+Sron Mor,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.0569,-4.22997
+Aigas,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.45744,-4.54532
+Kilmorack,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.46323,-4.51212
+Orrin,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.52942,-4.55852
+Tor Achilty,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.554,-4.59836
+Kilmelfort,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.27266,-5.48967
+Lussa,hydro,Hydro,Large (1MW+),operational,Operational,Argyll and Bute,56.03277,-5.78698
+Mullardoch Tunnel,hydro,Hydro,Large (1MW+),operational,Operational,Highland,57.33873,-4.94487
+Black Dog,bio,Landfill Gas,Large (1MW+),operational,Operational,Aberdeenshire,57.22053,-2.06042
+Dunbar Power Plant,bio,Landfill Gas,Large (1MW+),operational,Operational,East Lothian,55.97474,-2.4604
+Dunbar,bio,Landfill Gas,Large (1MW+),operational,Operational,East Lothian,55.97255,-2.45661
+Lower Melville Wood,bio,Landfill Gas,Large (1MW+),operational,Operational,Fife,56.29256,-3.13252
+Greengairs Landfill Scheme Phase III,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Greengairs Landfill Scheme Phase IV,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Greengairs Landfill Scheme Phase I,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.81523,-3.94053
+Greengairs Landfill Scheme Phase II,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Summerston Landfill,bio,Landfill Gas,Large (1MW+),operational,Operational,Glasgow City,55.91737,-4.2737
+Lochhead,bio,Landfill Gas,Large (1MW+),operational,Operational,Fife,56.09849,-3.47245
+South Cathkin Landfill Site,bio,Landfill Gas,Large (1MW+),operational,Operational,South Lanarkshire,55.79118,-4.19455
+Garlaff Landfill (Extension),bio,Landfill Gas,Large (1MW+),operational,Operational,East Ayrshire,55.42966,-4.30406
+Garlaff Landfill,bio,Landfill Gas,Large (1MW+),operational,Operational,East Ayrshire,55.42966,-4.30406
+Binn Landfill,bio,Landfill Gas,Large (1MW+),operational,Operational,Perth and Kinross,56.31032,-3.33349
+Tarbothill Landfill Site,bio,Landfill Gas,Large (1MW+),operational,Operational,Aberdeen City,57.21224,-2.07448
+Avondale,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Oatslie Landfill Gas,bio,Landfill Gas,Large (1MW+),operational,Operational,Midlothian,55.85557,-3.1645
+Auchencarroch Landfill,bio,Landfill Gas,Large (1MW+),operational,Operational,West Dunbartonshire,55.99678,-4.53336
+Auchinlea Landfill Site,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.80956,-3.90035
+Barkip Landfill Site,bio,Landfill Gas,Large (1MW+),operational,Operational,North Ayrshire,55.71805,-4.71857
+Greenoakhill,bio,Landfill Gas,Large (1MW+),operational,Operational,Glasgow City,55.83902,-4.13177
+Greengairs Landfill Scheme Phase VI,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Greengairs Landfill Scheme Phase V,bio,Landfill Gas,Large (1MW+),operational,Operational,North Lanarkshire,55.90502,-3.94501
+Dunlop Landfill Gas Scheme,bio,Landfill Gas,Large (1MW+),operational,Operational,East Ayrshire,55.7319,-4.47634
+Kaimes Landfill Site,bio,Landfill Gas,Large (1MW+),operational,Operational,City of Edinburgh,55.88372,-3.39556
+Stracathro Hospital Solar,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Angus,56.77494,-2.61372
+Cupar Wastewater Treatment Works Solar Farm,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Fife,56.32258,-2.99189
+East Ballochy (Resubmission),solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Angus,56.74689,-2.5406
+Perth Wastewater Treatment Works (Extension),solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Perth and Kinross,56.38265,-3.38831
+City of Edinburgh Council Buildings,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,City of Edinburgh,55.95175,-3.18393
+Land North of Balbeggie Avenue,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Fife,56.1561,-3.15125
+Finmont Service Reservoir,solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,Fife,56.18224,-3.23877
+Perth Wastewater Treatment Works,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Perth and Kinross,56.38313,-3.38539
+Easter Bush,solar,Photovoltaic,Large (1MW+),construction,Under Construction,Midlothian,55.86852,-3.19562
+Tesco Extra Dumfries,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Dumfries and Galloway,55.07517,-3.62695
+Tesco Superstore Annan,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Dumfries and Galloway,54.98523,-3.24959
+Hutchesons Grammar School,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Glasgow City,55.83648,-4.28185
+Carey Solar Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.33613,-3.33837
+Milltown Airfield (Speyslaw),solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Moray,57.67332,-3.2353
+Speyslaw Solar Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Moray,57.6824,-3.1996
+Cordon Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.34624,-3.32285
+Iron Mountain Building,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,West Lothian,55.91428,-3.51843
+Iron Mountain Howe Moss Drive,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Aberdeen City,57.20133,-2.22136
+Montreathmont Moor Forest,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Angus,56.66749,-2.69385
+Field 730M West Of Queen Street,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Angus,56.68193,-2.82504
+Bilbo Solar Farm,solar,Photovoltaic,Large (1MW+),construction,Under Construction,Aberdeenshire,57.58943,-1.91256
+South of Greenwellheads,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.58096,-1.89514
+Berryhill Farm Solar Array,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.99547,-4.03512
+Glenhead Farm Lower Solar Array,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.98167,-4.01732
+Glenhead Farm (Upper),solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.99667,-4.02585
+Carsebank Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Angus,56.6785,-2.84712
+Aviva Headquarters,solar,Photovoltaic,Large (1MW+),construction,Under Construction,Perth and Kinross,56.38357,-3.46207
+Eden Campus,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Fife,56.36552,-2.88993
+Inverness Royal Academy,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Highland,57.44938,-4.22421
+Howden Farm,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,East Lothian,55.89511,-2.80733
+Claylands Road,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,City of Edinburgh,55.93073,-3.40903
+Patrickston Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Stirling,56.13738,-4.10675
+Banbeath Industrial Estate,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Fife,56.20178,-3.01524
+St Margarets Bay,solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,Fife,56.01946,-3.40887
+Alness Academy,solar,Photovoltaic,Small to medium (>=45kW and <1MW),construction,Under Construction,Highland,57.69357,-4.25161
+Lochaber High School (Resubmission),solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,Highland,56.83682,-5.07756
+Invergordon Academy,solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.6929,-4.16734
+Parkhill Solar Farm,solar,Photovoltaic,Large (1MW+),operational,Operational,Angus,56.60376,-2.58595
+Kilgallioch Windfarm (Extension - Solar),solar,Photovoltaic,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,54.99374,-4.7371
+Dunfermline EDI4,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Fife,56.06385,-3.39072
+Glaxosmithkline Shewalton Road,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.59635,-4.62826
+Lochhead Steading Concrete Block Manufacturing Plant,solar,Photovoltaic,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Angus,56.64732,-2.85769
+Sheirdrim Renewable Energy Development - Solar,solar,Photovoltaic,Large (1MW+),planning,Application Submitted,Argyll and Bute,55.76332,-5.48521
+West Grange Solar Farm (Resubmission),solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Fife,56.09046,-3.63536
+Henry Colbeck Office,solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,North Lanarkshire,55.85375,-4.01382
+Skelmonae Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.44617,-2.19009
+Bruxiehall Farm,solar,Photovoltaic,Large (1MW+),construction,Under Construction,Aberdeenshire,57.55029,-1.85429
+Ballochmartin,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.76913,-4.91936
+Hill of Blairfowl Solar Farm,solar,Photovoltaic,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.42918,-2.34237
+Balhearty Solar,solar,Photovoltaic,Large (1MW+),operational,Operational,Clackmannanshire,56.14302,-3.71199
+Middle Balbeggie,solar,Photovoltaic,Large (1MW+),operational,Operational,Fife,56.14794,-3.14669
+Pressock Farm,solar,Photovoltaic,Large (1MW+),operational,Operational,Angus,56.635,-2.70434
+West Strathore Solar Limited,solar,Photovoltaic,Large (1MW+),operational,Operational,Fife,56.16483,-3.151
+New Mains Of Guynd Farm,solar,Photovoltaic,Large (1MW+),operational,Operational,Angus,56.57404,-2.70914
+Wormit Solar Farm,solar,Photovoltaic,Large (1MW+),operational,Operational,Fife,56.41572,-2.96269
+House O’Hill Solar Farm,solar,Photovoltaic,Large (1MW+),operational,Operational,Aberdeenshire,57.62141,-2.04284
+Errol Estate,solar,Photovoltaic,Large (1MW+),operational,Operational,Perth and Kinross,56.36772,-3.27708
+Cairnmore Solar Park,solar,Photovoltaic,Large (1MW+),operational,Operational,Aberdeenshire,57.30861,-2.82716
+Cairnmore Solar Park (extension),solar,Photovoltaic,Large (1MW+),operational,Operational,Aberdeenshire,57.30807,-2.82382
+Cairnhill Farm solar park,solar,Photovoltaic,Large (1MW+),operational,Operational,Aberdeenshire,57.56035,-2.37229
+Aldi Distribution Centre,solar,Photovoltaic,Large (1MW+),operational,Operational,West Lothian,55.87872,-3.64824
+Mackies Dairy PV,solar,Photovoltaic,Large (1MW+),operational,Operational,Aberdeenshire,57.37794,-2.38913
+Mull of Kintyre,marine,Tidal Stream,Large (1MW+),consented,Awaiting Construction,Offshore,55.26425,-5.82275
+Sound of Islay,marine,Tidal Stream,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.83407,-6.09243
+Inner Sound Phase 1B/1C (MeyGen),marine,Tidal Stream,Large (1MW+),consented,Awaiting Construction,Offshore,58.74184,-3.11601
+Shetland Tidal Array,marine,Tidal Stream,Small to medium (>=45kW and <1MW),operational,Operational,Offshore,60.52966,-1.26594
+Shetland Tidal Array (extension),marine,Tidal Stream,Large (1MW+),consented,Awaiting Construction,Offshore,60.52966,-1.26594
+West Islay Tidal Array,marine,Tidal Stream,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.6829,-6.5119
+Magallanes (FoW - EMEC),marine,Tidal Stream,Large (1MW+),operational,Operational,Offshore,59.1399,-2.80566
+SR-2000 (FoW - EMEC),marine,Tidal Stream,Large (1MW+),operational,Operational,Offshore,59.1399,-2.80566
+Brims Tidal Array (Cantick Head),marine,Tidal Stream,Large (1MW+),planning,Application Submitted,Orkney Islands,58.76179,-3.23445
+Inner Sound Phase 1A (MeyGen),marine,Tidal Stream,Large (1MW+),operational,Operational,Offshore,58.74184,-3.11601
+Dundee Technology Park,other,Other,Large (1MW+),consented,Awaiting Construction,Dundee City,56.47198,-3.05285
+Learielaw Farm,other,Other,Large (1MW+),consented,Awaiting Construction,West Lothian,55.92219,-3.46918
+Blackpark Energy Storage (Resubmission),other,Other,Large (1MW+),consented,Awaiting Construction,Highland,57.57236,-3.84263
+Troston Loch Wind Farm,other,Other,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.18769,-4.06752
+"Torrdhuin, Auchteraw Battery Storage Facility",other,Other,Large (1MW+),planning,Application Submitted,Highland,57.12968,-4.73156
+"Platchaig House, Kilmorack - Battery Storage Facility",other,Other,Unknown,planning,Application Submitted,Highland,57.4697,-4.50761
+East Ballochy,other,Other,Large (1MW+),consented,Awaiting Construction,Angus,56.74689,-2.5406
+Perth Wastewater Treatment Works (Extension),other,Other,Unknown,consented,Awaiting Construction,Perth and Kinross,56.38265,-3.38831
+Drumcross Battery Storage,other,Other,Large (1MW+),consented,Awaiting Construction,West Lothian,55.88833,-3.51596
+Fell Wind Farm Battery,other,Other,Unknown,planning,Application Submitted,Dumfries and Galloway,55.13194,-3.99855
+Cornharrow Wind Farm Battery,other,Other,Unknown,planning,Application Submitted,Dumfries and Galloway,55.21195,-4.09652
+Tormywheel Wind Farm,other,Other,Large (1MW+),consented,Awaiting Construction,West Lothian,55.80481,-3.67211
+Land SW of Shilton Cottage,other,Other,Large (1MW+),consented,Awaiting Construction,Renfrewshire,55.90907,-4.50052
+Aikengall II Community Wind Farm Battery,other,Other,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.90753,-2.51395
+Land To The East Of Wholeflats Road (Grangemouth),other,Other,Large (1MW+),consented,Awaiting Construction,Falkirk,56.00051,-3.70167
+Bilbo Solar Farm Energy Storage,other,Other,Large (1MW+),construction,Under Construction,Aberdeenshire,57.58943,-1.91256
+Whitelaw Brae Wind farm,other,Other,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.47804,-3.48816
+STOR Field 9,other,Other,Large (1MW+),consented,Awaiting Construction,Fife,56.03889,-3.3948
+Berfern Farm,other,Other,Large (1MW+),consented,Awaiting Construction,Inverclyde,55.89995,-4.87314
+Drumfad Wood,other,Other,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,56.02166,-4.70701
+Shindour Feddal Hill Wood Braco,other,Other,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.25936,-3.92235
+Orchardbank Industrial Estate,other,Other,Large (1MW+),consented,Awaiting Construction,Angus,56.63926,-2.91322
+Ardoch Farm,other,Other,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.661,-4.68575
+Shaws Farm,other,Other,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.72293,-3.95381
+Dunsinane Industrial Estate,other,Other,Large (1MW+),consented,Awaiting Construction,Dundee City,56.48032,-3.01236
+Fordtown Energy Storage (Resubmission),other,Other,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.2214,-2.36611
+Roaring Hill (Resubmission),other,Other,Large (1MW+),consented,Awaiting Construction,Fife,56.20743,-3.20334
+Harestanes Windfarm,other,Other,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.26401,-3.56011
+Arecleoch Wind Farm (extension),other,Other,Large (1MW+),planning,Application Submitted,South Ayrshire,55.06878,-4.79705
+Greenburn Wind Park,other,Other,Large (1MW+),planning,Application Submitted,East Ayrshire,55.40438,-4.26905
+Land North of Thornton Road,other,Other,Large (1MW+),consented,Awaiting Construction,Fife,56.1461,-3.14268
+Whitelee Wind Farm Battery Storage Extension,other,Other,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.69552,-4.1714
+Jamesfield Organic Centre,other,Other,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.34282,-3.29157
+Clauchrie Windfarm Battery,other,Other,Large (1MW+),planning,Application Submitted,South Ayrshire,55.16337,-4.67724
+Hagshaw Hill,other,Other,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.55942,-3.87099
+Tarland Substation,other,Other,Unknown,consented,Awaiting Construction,Aberdeenshire,57.15283,-2.78576
+Pleasance Road,other,Other,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.53785,-3.27283
+Fraserburgh Development,other,Other,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.67143,-2.02639
+Strichen South,other,Other,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.57995,-2.0194
+Strichen North,other,Other,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.58943,-2.04265
+North West Of Jameston Farm,other,Other,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.69045,-4.67121
+Sheirdrim Renewable Energy Development - Battery,other,Other,Large (1MW+),planning,Application Submitted,Argyll and Bute,55.76332,-5.48521
+North-East of Spitfire Way - GCP,other,Other,Unknown,consented,Awaiting Construction,Falkirk,56.00248,-3.70533
+Blackpark Farm,other,Other,Large (1MW+),consented,Awaiting Construction,Highland,57.21167,-3.8276
+Douglas West Wind Farm (extension),other,Other,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.58736,-3.8901
+Shepherd's Rig Wind Farm,other,Other,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.2173,-4.16569
+Foula Community Electricity Scheme,other,Other,Unknown,operational,Operational,Shetland Islands,60.13501,-2.05435
+Horse Island Microgrid Project,other,Other,Unknown,operational,Operational,Highland,57.98753,-5.34445
+Isle of Rum Microgrid Project,other,Other,Unknown,operational,Operational,Highland,57.00948,-6.32388
+Kip Water Hydro Scheme,other,Other,Large (1MW+),planning,Application Submitted,Inverclyde,55.91747,-4.85614
+Hywind 2,other,Other,Large (1MW+),operational,Operational,Aberdeenshire,57.51082,-1.80276
+Isle of Muck Microgrid System,other,Other,Unknown,operational,Operational,Highland,56.83581,-6.23844
+Orkney Storage Park Project,other,Other,Large (1MW+),operational,Operational,Orkney Islands,58.98429,-2.96244
+Northern Isles New Energy Solution (NINES) 1,other,Other,Large (1MW+),operational,Operational,Shetland Islands,60.16696,-1.16472
+Isle of Eigg Electrification Project,other,Other,Small to medium (>=45kW and <1MW),operational,Operational,Highland,56.89953,-6.14162
+Billia Croo Wave Test Site (Extension),marine,Wave Power,Large (1MW+),planning,Application Submitted,Offshore,58.7329,-3.32477
+Wello Penguin Device (Billia Croo - EMEC),marine,Wave Power,Large (1MW+),operational,Operational,Offshore,58.7329,-3.32477
+Douglas West Wind Farm (extension),onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.58736,-3.8901
+Hammars Hill Wind Farm Extension,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Orkney Islands,59.08912,-3.09197
+Lower Rumster,onshore,Wind,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Highland,58.30852,-3.33765
+"Land near Tacher, Latheron",onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.40236,-3.41691
+Ben Sca,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.44318,-6.44254
+Isle of Luing Wind Farm,onshore,Wind,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Argyll and Bute,56.20756,-5.64333
+Pauls Hill 2,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Moray,57.44615,-3.47621
+Limekiln Wind Farm (Extension),onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.52844,-3.71381
+West Dykes,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.62613,-4.1288
+Troston Loch,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.18769,-4.06752
+Ackron Wind Farm Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.53695,-3.87052
+Strath Tirry Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.09677,-4.4128
+Cairnmore Hill Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.59635,-3.62079
+Scoop Hill Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.27337,-3.33157
+Mochrum Fell Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.03427,-4.04468
+Cumberhead West Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.59902,-3.88747
+Forss Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.6024,-3.68235
+Euchanhead Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.31311,-4.1075
+Plascow Wind Turbine,onshore,Wind,Unknown,planning,Application Submitted,Dumfries and Galloway,54.95671,-3.74996
+Berry Burn Wind Farm (extension),onshore,Wind,Large (1MW+),planning,Application Submitted,Moray,57.44661,-3.47539
+Lorg Windfarm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.28989,-4.15516
+Lochluichart Extension II,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.67466,-4.81059
+Brownhill Farm (Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.83964,-3.77597
+Meall Buidhe Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,57.92154,-4.60915
+Skelmonae Wind Farm Extension,onshore,Wind,Large (1MW+),planning,Application Submitted,Aberdeenshire,57.42132,-2.09519
+Crossdykes,onshore,Wind,Large (1MW+),construction,Under Construction,Dumfries and Galloway,55.17615,-3.17287
+Fell Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.13194,-3.99855
+Cornharrow Wind Farm (Resubmission),onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.21195,-4.09652
+Sandy Knowe Wind Farm (S.36 resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.37215,-4.05134
+Glen Ullinish Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.39482,-6.41494
+Hill of Carlincraig wind turbines,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.49225,-2.53005
+Greengairs Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.90653,-3.92632
+Greengairs East Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.90107,-3.91201
+Solwaybank Wind Farm (resubmission),onshore,Wind,Large (1MW+),construction,Under Construction,Dumfries and Galloway,55.10017,-3.10775
+Glenkerie Wind Farm Extension,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.53852,-3.4205
+Loganhead Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.16868,-3.08662
+Drumelzie,onshore,Wind,Large (1MW+),consented,Awaiting Construction,West Lothian,55.90157,-3.77906
+A'Chruach (Phase 2),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,56.12445,-5.3102
+South Priorhill Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.63011,-3.98252
+Stoney Hill Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.60649,-4.12005
+Tormywheel Wind Farm Extension,onshore,Wind,Large (1MW+),consented,Awaiting Construction,West Lothian,55.80097,-3.68311
+Beinn Thulabaigh Wind Turbine,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.20495,-6.4802
+Priestgill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.51121,-3.6507
+Windy Rig Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.27467,-4.17856
+Gass Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,54.96156,-4.73138
+Aultmore Wind Farm -resubmission,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Moray,57.62659,-2.92256
+South Kyle Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.31733,-4.29318
+Kenly Wind Farm (Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Fife,56.30978,-2.72499
+Sandwick North St Community wind turbine,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.27556,-6.75679
+Burnfoot East Wind Farm (further extension),onshore,Wind,Large (1MW+),construction,Under Construction,Clackmannanshire,56.20911,-3.75997
+Enoch Hill,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.35584,-4.23506
+Sneddon Law Community Wind Farm,onshore,Wind,Large (1MW+),construction,Under Construction,East Ayrshire,55.64311,-4.39465
+Camilty Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,West Lothian,55.81788,-3.50787
+Hopsrig Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.18702,-3.14046
+Over Hill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.37229,-4.34185
+Longhill Burn Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,West Lothian,55.8134,-3.62824
+Neart na Gaoithe (Resubmission),offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,56.27,-2.25
+Glenshimmeroch Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.16571,-4.10477
+Glenshero Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,57.01195,-4.38695
+Twentyshilling Hill Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.31976,-3.90048
+MacColl Offshore Windfarm (Moray East),offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,57.96732,-2.79054
+Telford Offshore Windfarm (Moray East),offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,58.21123,-2.79054
+Stevenson Offshore Windfarm (Moray East),offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,58.05463,-3.15858
+Easter Tolmauds,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.15704,-2.62191
+Strathy South,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.43995,-4.07353
+Kincardine Offshore Windfarm,offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,56.99728,-1.8738
+Strathallan Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.29616,-3.92391
+Aikengall 3 Community Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Lothian,55.89342,-2.45259
+Sanquhar 'Six' Community Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.33791,-4.07819
+Deuchries Windfarm (extension),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.57202,-2.60819
+Shepherd's Rig Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.2173,-4.16569
+Sorbie Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.6635,-4.78946
+Pines Burn Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.35374,-2.73027
+Rothes Wind Farm III,onshore,Wind,Large (1MW+),planning,Application Submitted,Moray,57.51526,-3.3204
+Chirmorie Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Ayrshire,55.0815,-4.78146
+Dell Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.12513,-4.4824
+Kirk Hill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Ayrshire,55.30642,-4.73986
+Airigh Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.84235,-5.57664
+Airies Farm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.80205,-4.65774
+Sanquhar 2 Community Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.30792,-4.07239
+Viking Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Shetland Islands,60.33933,-1.20843
+Costa Head Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Orkney Islands,59.14908,-3.22685
+Hesta Head Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Orkney Islands,58.77761,-2.93175
+Seagreen Phase 1 (Alpha),offshore,Wind,Large (1MW+),consented,Awaiting Construction,Offshore,56.63551,-1.92662
+Seagreen Phase 1 (Alpha),offshore,Wind,Large (1MW+),consented,Awaiting Construction,Offshore,56.63551,-1.92662
+An Suidhe,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,56.21867,-5.21937
+Neilston Additional Wind Turbine,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Renfrewshire,55.75407,-4.45947
+Culterfield Windfarm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Shetland Islands,60.04809,-1.24773
+Lochcarnan Community Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,57.23374,-7.34788
+Glen Kyllachy Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.32073,-4.08565
+Limekiln Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.52848,-3.74205
+Clauchrie Windfarm,onshore,Wind,Large (1MW+),planning,Application Submitted,South Ayrshire,55.16337,-4.67724
+Hagshaw Hill (Repowering),onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.55942,-3.87099
+High Constellation Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.70285,-5.48698
+Kennoxhead Wind Farm Extension,onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.50655,-3.95768
+Inch Cape,offshore,Wind,Large (1MW+),consented,Awaiting Construction,Offshore,56.49999,-2.2
+Fallago Rig,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.83131,-2.68803
+Inverclyde Wind Farm (Corlic Hill),onshore,Wind,Large (1MW+),construction,Under Construction,Inverclyde,55.91849,-4.72891
+Kirkan Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,57.65033,-4.58289
+Strathrory Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,57.76649,-4.28783
+Rigghill Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,North Ayrshire,55.85545,-4.85347
+Moorshield Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,East Renfrewshire,55.7143,-4.35795
+Netherton,onshore,Wind,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Aberdeenshire,57.42152,-2.5448
+Mountwest Wind Cluster (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.34674,-2.25919
+Aberarder Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.2569,-4.24222
+Hill of Towie II Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Moray,57.62284,-3.34105
+Blary Hill Wind Farm,onshore,Wind,Large (1MW+),construction,Under Construction,Argyll and Bute,55.56826,-5.64354
+Arecleoch Wind Farm (extension),onshore,Wind,Large (1MW+),planning,Application Submitted,South Ayrshire,55.06878,-4.79705
+Cloiche Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,57.18683,-4.53551
+Greenburn Wind Park,onshore,Wind,Large (1MW+),planning,Application Submitted,East Ayrshire,55.40438,-4.26905
+Lethans Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.4206,-4.08181
+Kype Muir Wind Farm Extension,onshore,Wind,Large (1MW+),construction,Under Construction,South Lanarkshire,55.63265,-4.0361
+Dalquhandy Windfarm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Ayrshire,55.18061,-4.90958
+Lairg Wind Farm Extension (Lairg 2),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.98703,-4.37433
+Hill Of Lychrobbie,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.26931,-3.41698
+Gordonbush (extension),onshore,Wind,Large (1MW+),construction,Under Construction,Highland,58.08822,-3.95886
+Hill of Towie (Drummuir),onshore,Wind,Large (1MW+),operational,Operational,Moray,57.62284,-3.34105
+Creag Riabhach Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.2193,-4.51121
+"Aikengall II, Wester Dod Community Wind Farm",onshore,Wind,Large (1MW+),operational,Operational,East Lothian,55.91721,-2.49007
+Kennoxhead Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.49792,-3.94631
+Balmurrie Fell Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.87249,-4.51647
+Strathy Wood,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.4727,-4.02237
+Faw Side Community Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.25387,-3.02412
+Stornoway Wind Farm (second resubmission),onshore,Wind,Large (1MW+),planning,Application Submitted,Eilean Siar,58.2194,-6.38333
+Beinn an Tuirc Windfarm Phase 3,onshore,Wind,Large (1MW+),construction,Under Construction,Argyll and Bute,55.54571,-5.61149
+Uisenis/Eishken (Muaitheabhal) (Southern Extension),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.00568,-6.59275
+Uisenis/Eishken (Muaitheabhal) (East Extension),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.02869,-6.52519
+Uisenis/Eishken (Muaitheabhal) Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.02706,-6.63259
+Halsary Wind Farm,onshore,Wind,Large (1MW+),construction,Under Construction,Highland,58.4309,-3.44445
+Druim Leathann (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.34774,-6.2503
+Tangy 4 Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.49529,-5.66658
+Stranoch Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,54.99948,-4.88617
+Braemore,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.97407,-4.44775
+Eascairt Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.73984,-5.45044
+Whitelaw Brae Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.47804,-3.48816
+North Hoo Fields,onshore,Wind,Small to medium (>=45kW and <1MW),consented,Awaiting Construction,Shetland Islands,60.16664,-1.18397
+Brackenhills Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.62363,-2.69976
+Green Burn Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Perth and Kinross,56.68486,-3.37492
+Hartwood Windfarm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.8126,-3.83998
+Creag Dhubh,onshore,Wind,Large (1MW+),planning,Application Submitted,Argyll and Bute,56.18837,-5.01793
+Gilston Hill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.8062,-2.89276
+Stranoch 2,onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,54.99948,-4.88617
+Yell Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Shetland Islands,60.7041,-1.08971
+Hare Craig Windfarm,onshore,Wind,Large (1MW+),planning,Application Submitted,East Ayrshire,55.55596,-3.99784
+Clashindarroch 2 (extension),onshore,Wind,Large (1MW+),planning,Application Submitted,Aberdeenshire,57.38397,-2.93309
+Kilgallioch Windfarm (Extension),onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,54.99374,-4.7371
+"Bridge House, Muasdale, Tarbert, Strathclyde",onshore,Wind,Large (1MW+),consented,Awaiting Construction,Argyll and Bute,55.61405,-5.61905
+Narachan Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Argyll and Bute,55.66849,-5.57007
+Coire Na Cloiche Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.76962,-4.37316
+Moray Firth 2 (West),offshore,Wind,Large (1MW+),consented,Awaiting Construction,Offshore,58.06989,-3.31307
+Pencloe Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.36875,-4.24779
+Knockman Hill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.12801,-4.08867
+BARLOCKHART MOOR - extension,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,54.87722,-4.76505
+Glenmuckloch Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.4179,-4.05105
+Cogle Moss Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.48602,-3.24525
+Easter Drumclair Wood (Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Falkirk,55.92417,-3.81202
+Knockshinnoch Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.38868,-4.19719
+Millennium South - Phase 3,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.1254,-4.85559
+Poniel Wind Turbines,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.58237,-3.84076
+Douglas West and Dalquhandy Renewable Energy Project,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.58736,-3.8901
+Hazelside farm - resubmission,onshore,Wind,Large (1MW+),construction,Under Construction,South Lanarkshire,55.55755,-3.88418
+Shewalton Road,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Ayrshire,55.5953,-4.63345
+Beinn Mheadhonach,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,57.35285,-6.33556
+Corriemoillie (Resubmission),onshore,Wind,Large (1MW+),operational,Operational,Highland,57.66873,-4.77302
+Wathegar 2 Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.43516,-3.2159
+Lowther Hills (North Lowther Energy Initiative),onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.41626,-3.84249
+Broken Cross (Former Surface Mine),onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.6045,-3.81617
+Draffanmarshill Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.6871,-3.93337
+North Kyle Energy Project,onshore,Wind,Large (1MW+),planning,Application Submitted,East Ayrshire,55.35173,-4.35966
+Sheirdrim Renewable Energy Development - Wind,onshore,Wind,Large (1MW+),planning,Application Submitted,Argyll and Bute,55.76332,-5.48521
+Crookedstane Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.41948,-3.63498
+Lion Hill Wind Farm (Crookedstane Farm 2),onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.37598,-3.61593
+Polquhairn Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.42072,-4.41905
+Benbrack,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.26719,-4.31197
+Torrs Hill,onshore,Wind,Large (1MW+),construction,Under Construction,Dumfries and Galloway,55.17327,-4.31593
+Dounreay Trì Floating Wind Demonstration,offshore,Wind,Large (1MW+),construction,Under Construction,Offshore,58.69835,-3.8768
+Pogbie Wind Farm 2,onshore,Wind,Large (1MW+),operational,Operational,East Lothian,55.83945,-2.8421
+Work Farm Wind Turbines,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Orkney Islands,58.99973,-2.91261
+Golticlay Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.34657,-3.3285
+Kype Muir Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.63265,-4.0361
+Camster II,onshore,Wind,Large (1MW+),planning,Application Submitted,Highland,58.41777,-3.22057
+"Land between Lorg Hill, Ewe Hill and Brown Hill",onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.28348,-4.1092
+Southrigg 2 (Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.87245,-3.7257
+Crystal Rig Wind Farm Phase IV,onshore,Wind,Large (1MW+),planning,Application Submitted,Scottish Borders,55.90308,-2.52776
+Lurg Hill Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Moray,57.61587,-2.81868
+Forth of Firth (Methil),offshore,Wind,Large (1MW+),consented,Awaiting Construction,Offshore,56.15515,-2.99741
+Clash Gour,onshore,Wind,Large (1MW+),planning,Application Submitted,Moray,57.48498,-3.53532
+Heathland Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,South Lanarkshire,55.79259,-3.65262
+Dorenell Wind Farm (Previously Site A and B Scaut Hill),onshore,Wind,Large (1MW+),operational,Operational,Moray,57.3509,-3.13168
+West Benhar wind farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,North Lanarkshire,55.83629,-3.76496
+Tralorg Wind Farm,onshore,Wind,Large (1MW+),construction,Under Construction,South Ayrshire,55.24977,-4.80617
+Mossy Hill,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Shetland Islands,60.16012,-1.21094
+Sandwick East Community Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,Eilean Siar,58.16989,-6.57042
+Achlachan Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.44892,-3.45459
+Beatrice,offshore,Wind,Large (1MW+),operational,Operational,Offshore,58.08823,-2.95016
+Bad a Cheo Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.42046,-3.42919
+Larbrax Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,54.91003,-5.16646
+Middle Muir Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.51289,-3.80402
+European Offshore Wind Deployment Centre (EOWDC) (Aberdeen Bay - Demonstration site),onshore,Wind,Large (1MW+),operational,Operational,Aberdeen City,57.1462,-2.07281
+Pogbie Wind Farm 1,onshore,Wind,Large (1MW+),operational,Operational,East Lothian,55.82185,-2.83302
+Glendye Estate,onshore,Wind,Large (1MW+),planning,Application Submitted,Aberdeenshire,56.96629,-2.57925
+Stronelairg Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.12692,-4.52637
+Auchadaduie Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.54466,-5.66019
+Moorhouse Farm,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.9039,-2.25084
+Beaw Field Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Shetland Islands,60.51928,-1.08271
+Levenmouth demonstration turbine (Fife Energy Park),offshore,Wind,Large (1MW+),operational,Operational,Offshore,56.16069,-2.95796
+Mochrum Fell Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.05218,-4.0042
+Cornabo,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.25016,-2.59081
+Penbreck & Carmacoup Forest (Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,East Ayrshire,55.52374,-4.06873
+Meikle Hill wind farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Moray,57.53815,-3.4197
+Windy Edge Wind Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.22177,-2.79928
+Sandy Knowe Wind Farm (resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Dumfries and Galloway,55.37215,-4.05134
+Howpark Farm,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Scottish Borders,55.89765,-2.28096
+Glen App,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.00066,-4.98968
+Land to the north west of Hill of Petty,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.41298,-2.41693
+North Haddo,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Aberdeenshire,57.44036,-2.42401
+Hare Hill (East Ayrshire),onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.3628,-4.12628
+Hare Hill Extension,onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.3628,-4.12628
+Afton Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.3116,-4.17428
+Deuchries,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.59066,-2.61571
+North Yell Wind Farm (Garth Community Wind Farm),onshore,Wind,Large (1MW+),operational,Operational,Shetland Islands,60.66611,-1.00516
+Brochloch Rig 1 (formerly Windy Standard),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.29706,-4.18294
+Keith Hill (resubmission),onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.81727,-2.82546
+Evie Wind Energy Project,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Orkney Islands,59.10712,-3.13603
+Stornoway Wind Farm project (was Lewis Wind Farm - Resubmission),onshore,Wind,Large (1MW+),consented,Awaiting Construction,Eilean Siar,58.2194,-6.38333
+Navidale Estate,onshore,Wind,Large (1MW+),consented,Awaiting Construction,Highland,58.14516,-3.6452
+Craigneil Hill,onshore,Wind,Large (1MW+),planning,Application Submitted,Aberdeenshire,57.00971,-2.32929
+Blarghour,onshore,Wind,Large (1MW+),planning,Application Submitted,Argyll and Bute,56.27176,-5.17156
+Hywind Scotland Pilot Park (Hywind 2) Demonstrator,offshore,Wind,Large (1MW+),operational,Operational,Offshore,57.50746,-1.44258
+Harburnhead Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,West Lothian,55.80868,-3.53217
+Forss Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.60236,-3.68814
+Clyde Wind Farm Extension (Clyde 2),onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.50414,-3.5479
+Crystal Rig Wind Farm Phase III,onshore,Wind,Large (1MW+),operational,Operational,East Lothian,55.92641,-2.53448
+Windy Standard III Wind Farm (Brockloch Rig Phase 2),onshore,Wind,Large (1MW+),planning,Application Submitted,Dumfries and Galloway,55.27641,-4.24171
+LADEHEAD FARM - WIND TURBINES,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.64946,-3.92212
+Blackcraig,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.11991,-4.03212
+Whiteside Hill,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.35741,-4.02944
+Cumberhead Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.57184,-3.95894
+Beinn Tharsuinn Extension (Beinn nan Oighrean),onshore,Wind,Large (1MW+),operational,Operational,Highland,57.78823,-4.24815
+Sanquhar Community Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.34418,-4.04657
+Welton Of Creuchies,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.63697,-3.27942
+Beinneun Windfarm Extension,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.09561,-4.96548
+Andershaw,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.50933,-3.84626
+Cairnborrow - resubmission,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.46387,-2.89924
+Tullymurdoch Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.65491,-3.31341
+Bhlaraidh (previously Balmacaan),onshore,Wind,Large (1MW+),operational,Operational,Highland,57.21915,-4.58191
+Brochloch Rig (formerly Windy Standard II),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.29221,-4.20315
+Kilgallioch wind farm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.98845,-4.80172
+Drumduff,onshore,Wind,Large (1MW+),operational,Operational,West Lothian,55.90429,-3.77897
+Dunmaglass Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.25148,-4.2558
+Tormywheel,onshore,Wind,Large (1MW+),operational,Operational,West Lothian,55.80481,-3.67211
+Auchrobert Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.624,-3.98421
+Carraig Gheal,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,56.33901,-5.29454
+Corriegarth,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.19008,-4.35964
+Robin Rigg East,offshore,Wind,Large (1MW+),operational,Operational,Offshore,54.76419,-3.69552
+Robin Rigg West,offshore,Wind,Large (1MW+),operational,Operational,Offshore,54.7473,-3.72931
+Beinneun,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.09561,-4.96548
+Brotherton (formerly Paul Matthew Hill wind turbines),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.81473,-2.37185
+Ewe Hill (extension),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.10709,-3.33387
+Skeddoway Farm Wind Turbine,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.16651,-3.15934
+Hoprigshiels Community Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.92069,-2.3915
+Clentrie Wind Farm (Gevens),onshore,Wind,Large (1MW+),operational,Operational,Fife,56.11771,-3.25264
+Craigannet Farm Wind Turbine,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.04545,-4.06848
+Beatrice Demonstrator,offshore,Wind,Large (1MW+),operational,Operational,Offshore,58.25281,-2.88843
+Rothes Wind (Cairn Uish),onshore,Wind,Large (1MW+),operational,Operational,Moray,57.53726,-3.36296
+Freasdail Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.77701,-5.47064
+Minnygap (Resubmission),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.24877,-3.5148
+Craig Wind Farm (Extension),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.86847,-5.08713
+Lochend Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.59507,-3.26294
+Causeymire,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.44347,-3.08542
+NEILSTON WIND FARM,onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.75413,-4.46672
+Middle Balbeggie Wind Turbines,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.1537,-3.16449
+Ferneylea Farm,onshore,Wind,Large (1MW+),operational,Operational,East Lothian,55.91484,-2.41782
+Pearie Law Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,West Lothian,55.82052,-3.56241
+Southrigg,onshore,Wind,Large (1MW+),operational,Operational,North Lanarkshire,55.87106,-3.72954
+Kinegar Quarry (resubmission),onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.93478,-2.36369
+Hill of Tillymorgan (Kirkton Farm) Wind turbines (resubmission),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.34413,-2.61036
+Quixwood Moor,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.8674,-2.35266
+Millour Hill Community Windfarm (Extension) resubmission,onshore,Wind,Large (1MW+),operational,Operational,North Ayrshire,55.73582,-4.78091
+Hill of Glaschyle Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Moray,57.51052,-3.61559
+Glenchamber Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.96342,-4.75433
+Assel Valley Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Ayrshire,55.22648,-4.77871
+Gawnsmoss Cluster,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.62232,-2.61301
+Galawhistle,onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.53957,-3.97542
+BROWNIELEYS - 3 WIND TURBINES,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.83991,-2.37915
+Lochluichart (Extension),onshore,Wind,Large (1MW+),operational,Operational,Highland,57.68011,-4.84136
+Point Wind / Beinn Ghrideag Farm,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,58.20795,-6.48068
+Dersalloch,onshore,Wind,Large (1MW+),operational,Operational,South Ayrshire,55.30426,-4.48822
+Edintore Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Moray,57.50568,-2.96253
+Sunnyside wind cluster,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.37902,-3.94891
+Ardoch and Over Enoch Wind Farm (Over Enoch),onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.71015,-4.25209
+Ardoch and Over Enoch Wind Farm (Ardoch),onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.71998,-4.25371
+Noble Foods,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.16407,-3.15927
+Marshill Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.6871,-3.93337
+KELLAS WIND FARM,onshore,Wind,Large (1MW+),operational,Operational,Moray,57.56773,-3.39599
+Easter Melrose Wind Energy Project,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.66065,-2.41751
+Woodlands Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.6333,-3.91046
+Earlsburn,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.07081,-4.09551
+Muirhall Extension,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.75839,-3.60555
+Carscreugh Renewable Energy Park,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.8591,-4.72797
+Loch Sminig Wind Project,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,58.38356,-6.49302
+Earlsburn North (Kingsburn) Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.08901,-4.12306
+Penmanshiel Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.89687,-2.3213
+Moy Wind Farm (2nd Application),onshore,Wind,Large (1MW+),operational,Operational,Highland,57.38883,-4.0488
+Black Law Extension - 1b,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.76219,-3.76257
+Green Knowes,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.24923,-3.66626
+Forss Wind Farm (Extension),onshore,Wind,Large (1MW+),operational,Operational,Highland,58.60236,-3.68814
+Droop Hill Wind Farm x,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.9229,-2.40067
+Milton of Fisherie Wind Cluster,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.6204,-2.41905
+Black Law Extension - 1a,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.76219,-3.76257
+Goathill Quarry Turbine,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.08636,-3.32026
+Mossmorran Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.09052,-3.3177
+Srondoire Community Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.9341,-5.48052
+Gremista Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Shetland Islands,60.19243,-1.16712
+Stroupster Wind Farm - additional turbine,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.5719,-3.13697
+Muirhall South,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.75839,-3.60555
+Plascow wind cluster (resubmission),onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.95626,-3.76021
+Burnhead,onshore,Wind,Large (1MW+),operational,Operational,Falkirk,55.91208,-3.77483
+Rhodders Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Clackmannanshire,56.20421,-3.78239
+Rosehill Wind Turbines,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.05498,-3.82806
+Glens of Foudland,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.42535,-2.63607
+Hill of Stroupster Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.57926,-3.13238
+Dungavel Hill,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.60859,-4.09775
+Strathy North,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.49,-4.03359
+Langhope Rig,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.47066,-2.93989
+Bankend Rig II Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.57791,-4.15884
+Forrestfield Wind Farm,onshore,Wind,Large (1MW+),planning,Application Submitted,North Lanarkshire,55.87686,-3.81811
+Skeddoway Farm Wind Turbine (Resubmission),onshore,Wind,Large (1MW+),operational,Operational,Fife,56.16651,-3.15934
+Bankend Wind Farm (extension),onshore,Wind,Large (1MW+),planning,Application Submitted,South Lanarkshire,55.57791,-4.15884
+Torrance Farm Wind Park Extension,onshore,Wind,Large (1MW+),operational,Operational,North Lanarkshire,55.87656,-3.74524
+Clashindarroch 2 (Revised),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.36648,-2.86615
+GlaxoSmithKline Wind Project (Turbine 4),onshore,Wind,Large (1MW+),operational,Operational,North Ayrshire,55.59287,-4.61819
+Tod Hill Farm Wind Turbines,onshore,Wind,Large (1MW+),operational,Operational,Falkirk,56.03249,-3.86212
+Hill of Skilmafilly Cloffrickford (Denmore) Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.45345,-2.16474
+Bonerbo Wind Turbines (resubmission),onshore,Wind,Large (1MW+),operational,Operational,Fife,56.25944,-2.74669
+Nutberry Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.59949,-3.92159
+Calder Water Community Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.63744,-4.21186
+Millour Hill Community Windfarm (Re-submission),onshore,Wind,Large (1MW+),operational,Operational,North Ayrshire,55.73072,-4.77505
+"Hillhead of Auquhirie, Resubmission",onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.9552,-3.17721
+Middleton Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.77514,-4.34262
+Land South East Of Auchterhead,onshore,Wind,Large (1MW+),planning,Application Submitted,North Lanarkshire,55.77243,-3.78892
+Netherton of Windyhills,onshore,Wind,Large (1MW+),operational,Operational,Moray,57.60275,-2.8559
+Monan Hill Wind Turbines,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,57.94168,-6.8318
+St Johns Wells Wind Cluster Extension,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.41824,-2.33528
+Greenhill Croft,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.59461,-2.20106
+Castle of Auchry Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.28276,-2.44769
+Yonderton Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.43084,-1.9419
+Auchinderran Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.58136,-2.64684
+Craig Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.16412,-3.06899
+Braes O'Doune,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.26983,-4.05894
+Carcant Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.76478,-3.01756
+New Holland,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,58.9133,-2.86891
+Lochluichart,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.65459,-4.8167
+Blantyre Muir Wind Farm extension,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.74161,-4.09
+Ark Hill,onshore,Wind,Large (1MW+),operational,Operational,Angus,56.57092,-3.04806
+Edinbane Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.46913,-6.43221
+Damhead Farm,onshore,Wind,Large (1MW+),operational,Operational,North Lanarkshire,55.85391,-3.93349
+Jacksbank Wind Farm (Glenbervie),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.93989,-2.38662
+Barlockhart Moor,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,54.8657,-4.78791
+Burnfoot Hill Extension,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.21539,-3.76891
+Bogenlea Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.56626,-2.29995
+Earlseat,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.17366,-3.08132
+West Browncastle,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.65899,-4.20914
+Harestanes,onshore,Wind,Large (1MW+),operational,Operational,Dumfries and Galloway,55.23903,-3.5742
+Kildrummy Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.2253,-2.70293
+Meikle Carewe (Re-Submission),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.01882,-2.27831
+Barns of Ayre Wind Turbines (2),onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,58.92172,-2.71565
+Phase 1 Bettyhill Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.53559,-4.1947
+Tullo Wind Farm North Extension (Shiels Wind Farm),onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.844,-2.41012
+Torrance Farm,onshore,Wind,Large (1MW+),operational,Operational,North Lanarkshire,55.8718,-3.74608
+Blantyre Muir Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.74161,-4.09
+Little Byth,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.60699,-2.29009
+Calliachar,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.62768,-3.87608
+Land at Overside and Greenwellheads Farms,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.58224,-1.89926
+Bu Farm,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.09725,-2.66008
+Bowbeat Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Midlothian,55.71579,-3.12214
+Crystal Rig Extension II,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.91289,-2.54549
+West Knock Wind Cluster,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.49378,-2.02678
+Hill of Easterton Extension,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.37611,-2.39328
+GlaxoSmithKline Wind Project,onshore,Wind,Large (1MW+),operational,Operational,North Ayrshire,55.59791,-4.63388
+Myreton Crossroads,onshore,Wind,Large (1MW+),operational,Operational,Moray,57.59898,-2.84254
+Dun Law,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.80646,-2.84603
+Dun Law Extension,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.7868,-2.8423
+Cathkin Braes Wind Farm (Castlemilk),onshore,Wind,Large (1MW+),operational,Operational,Glasgow City,55.79713,-4.21531
+Rothes Wind Farm (Extension) (II),onshore,Wind,Large (1MW+),operational,Operational,Moray,57.53726,-3.36296
+St John Hill,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.89355,-2.27242
+Beinn an Tuirc,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.57317,-5.58735
+Gordonstown Hill Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.46192,-2.48276
+Westfield,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.14529,-3.29493
+Wathegar wind farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.43929,-3.22568
+Brockholes Wind Cluster,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.8666,-2.28791
+Pentland Road Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,58.2572,-6.51077
+Glenurquhart and Strathglass Wind Farm project,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.27908,-4.7511
+Baillie Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.56792,-3.67702
+Bankend Rig,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.57827,-4.13422
+Whitelee Windfarm Extension Phase 1,onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.67715,-4.28678
+Whitelee Windfarm Extension phase 2,onshore,Wind,Large (1MW+),operational,Operational,East Ayrshire,55.63943,-4.31763
+The Rosti Factory,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.72466,-3.96062
+Gallowhill,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.27656,-2.98218
+St Fergus Moss Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.57198,-1.91111
+Rosehall Hill Forest Windfarm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.99562,-4.54695
+Clochnahill Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,56.93348,-2.29061
+Allt Dearg Wind Farmers LLP,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.93343,-5.47737
+Spurness Wind Farm Repowering,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.1893,-2.69252
+Methlick Farmers Wind Energy Project,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.42761,-2.24311
+Gordonbush,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.0595,-3.95905
+"F M C Land, Pitreavie Business Park",onshore,Wind,Large (1MW+),operational,Operational,Fife,56.05398,-3.44433
+Lairg Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.00273,-4.3487
+Muirake,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.61136,-2.7244
+Glenkerie Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.53852,-3.4205
+Griffin Wind farm,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.58122,-3.73375
+Flotta,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,58.84125,-3.09725
+Ben Aketil Extension,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.42981,-6.45834
+Tangy Wind Farm Extension/Tangy 2,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.47862,-5.53046
+Tangy Wind Farm/Tangy 1,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,55.49529,-5.66658
+FMC Technologies,onshore,Wind,Large (1MW+),operational,Operational,Fife,56.05644,-3.44659
+Black Law,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.76219,-3.76257
+Arecleoch Windfarm,onshore,Wind,Large (1MW+),operational,Operational,South Ayrshire,55.06878,-4.79705
+Kilbraur Windfarm Farlary - Extension,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.99239,-3.97866
+Upper Ardgrain Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.40637,-2.05977
+Denhill,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.41116,-2.34102
+Haddo,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.42872,-2.3076
+Gairnieston Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.59359,-2.42405
+Mark Hill,onshore,Wind,Large (1MW+),operational,Operational,South Ayrshire,55.12837,-4.74631
+Muirhall,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.76693,-3.58577
+Achany Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.00195,-4.50001
+"West Hill, Flotta",onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,58.82697,-3.12309
+Lochelbank Wind Farm II,onshore,Wind,Large (1MW+),operational,Operational,Perth and Kinross,56.30541,-3.43288
+Millennium Extension II,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.15523,-4.88364
+"Bendealt Wind Farm, Highland",onshore,Wind,Large (1MW+),operational,Operational,Highland,57.7055,-4.42666
+Hagshaw Hill Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.55528,-3.92008
+"Hagshaw Hill (S15) Wind Farm, Lanarkshire",onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.55537,-3.92033
+Beinn Tharsuinn Windfarm Project,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.80527,-4.329
+Roughside Hill,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.7046,-3.06771
+Burnfoot Hill,onshore,Wind,Large (1MW+),operational,Operational,Clackmannanshire,56.20911,-3.77278
+Hammar's Hill,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.09574,-3.07266
+Crystal Rig Wind Farm Phase 2a,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.89948,-2.52931
+Toddleburn,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.76855,-2.87739
+Cairnmore Farm,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.31528,-2.81371
+Boyndie Airfield Extension,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.66067,-2.65182
+Strath of Brydock - Extension,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.62617,-2.58113
+Craigengelt,onshore,Wind,Large (1MW+),operational,Operational,Stirling,56.05426,-4.04966
+Achairn,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.43852,-3.20151
+Hill of Lybster,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.60236,-3.68814
+Hill of Balquhindachy extension,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.47237,-2.24104
+"Burgar Hill (land Near), Evie",onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.11755,-3.14922
+Longpark,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.66916,-2.82747
+Whitelee,onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.68121,-4.27906
+Crystal Rig Phase 1,onshore,Wind,Large (1MW+),operational,Operational,Scottish Borders,55.88295,-2.50751
+Pates Hill,onshore,Wind,Large (1MW+),operational,Operational,West Lothian,55.81639,-3.61132
+Rothiesholm,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.09725,-2.66008
+Arnish Moor,onshore,Wind,Large (1MW+),operational,Operational,Eilean Siar,58.17664,-6.43832
+Meall an Tuirc Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,57.70999,-4.42696
+Bilbster Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Highland,58.44883,-3.24983
+Greendykeside,onshore,Wind,Large (1MW+),operational,Operational,North Lanarkshire,55.91199,-3.90322
+Thorfinn Wind Farm - NM1500,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.11311,-3.14383
+Burgar Hill,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.11755,-3.14922
+Thorfinn Wind Farm - NM2000,onshore,Wind,Large (1MW+),operational,Operational,Orkney Islands,59.10901,-3.14037
+Burradale Hill,onshore,Wind,Large (1MW+),operational,Operational,Shetland Islands,60.16475,-1.23605
+Hill of Easterton,onshore,Wind,Large (1MW+),operational,Operational,Aberdeenshire,57.37611,-2.39328
+Hagshaw Hill Wind Farm Extension,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.5666,-3.92032
+Hadyard Hill,onshore,Wind,Large (1MW+),operational,Operational,South Ayrshire,55.25682,-4.73191
+Lochhead Farm,onshore,Wind,Large (1MW+),operational,Operational,South Lanarkshire,55.69593,-3.98235
+Beinn Ghlas Wind Farm,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,56.38235,-5.29771
+Cruach Mhor,onshore,Wind,Large (1MW+),operational,Operational,Argyll and Bute,56.03904,-5.15593
+Myres Hill,onshore,Wind,Large (1MW+),operational,Operational,East Renfrewshire,55.69186,-4.27904
+Auchtertyre,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Stirling,56.42736,-4.67024
+Garry Gualach,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.05266,-5.02542
+Glen Tarbert,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,56.68736,-5.48608
+Inverbain,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.54012,-5.70939
+Stanley Mill,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Perth and Kinross,56.47927,-3.43959
+Awe Barrage - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Argyll and Bute,56.41636,-5.19545
+Beannachran Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.34621,-4.76151
+Cladach Dam,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,South Ayrshire,55.21803,-4.83559
+Cluanie Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.14336,-5.00696
+Clunie Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Perth and Kinross,56.69961,-3.74334
+"Duchally Power Station - A,C,E",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,58.11025,-4.73943
+Dundreggan Dam A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.1826,-4.79087
+Gisla Power Station - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Eilean Siar,58.13111,-6.87245
+"Invergarry Dam - A, E",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.14644,-4.66497
+"Kilmelford Compset A,C",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Argyll and Bute,56.25649,-5.49003
+Lochay Fish Pass Generator - C,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Stirling,56.47797,-4.32388
+"Loyne Power Station - A,C",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.17844,-4.83786
+Luichart Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.61892,-4.80351
+Meig Dam,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.56412,-4.72451
+Misgeach Power Station - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.40582,-4.83851
+"Morar Power Station - A,C",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,56.96709,-5.80878
+Orrin Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.5684,-4.58467
+Pitlochry Compensation Generation - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Perth and Kinross,56.6993,-3.74081
+Quoich Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.06221,-5.02155
+Shin Diversion Dam - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.94171,-4.41283
+Stronuich Power Station - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Perth and Kinross,56.5471,-4.43145
+"Tobermory Power Station - A,E",hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Argyll and Bute,56.62466,-6.09813
+Tralaig Power Station,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Argyll and Bute,56.25649,-5.49003
+Trinafour Power Station - A,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Perth and Kinross,56.7652,-4.1122
+Vaich Power Station,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Highland,57.73507,-4.78281
+Upper Falloch,hydro,Hydro,Small to medium (>=45kW and <1MW),operational,Operational,Stirling,56.37787,-4.64157
+Edinburgh College,solar,Photovoltaic,Small to medium (>=45kW and <1MW),operational,Operational,Midlothian,55.88139,-3.0795
+East Kilbride,onshore,Wind,Small to medium (>=45kW and <1MW),operational,Operational,South Lanarkshire,55.74236,-4.15995
+Breadalbane Community Campus,bio,Biomass,Large (1MW+),operational,Operating,Perth and Kinross,56.61698,-3.86989
+Queen Margaret University College,bio,Biomass,Large (1MW+),operational,Operating,East Lothian,55.93128,-3.07306
+Shetland Heat And Power Ltd (Sheap) Aka Lerwick District Heating Scheme,bio,Energy From Waste,Large (1MW+),operational,Operating,Shetland Islands,60.1686,-1.16565
+Mawmill Farm Gshp,other,Ground Source Heat Pump,Large (1MW+),construction,Under construction,Perth and Kinross,56.1733,-3.47486
+East Lothian Eggs Gshp Shed,other,Ground Source Heat Pump,Large (1MW+),consented,"Consented, not built",East Lothian,55.89823,-2.79938
+Craignathro Farm Gshp,other,Ground Source Heat Pump,Large (1MW+),consented,"Consented, not built",Angus,56.6289,-2.87959
+Queens Quay District Heating Scheme,other,Water Source Heat Pump,Large (1MW+),operational,Operating,West Dunbartonshire,55.89549,-4.4044
+Glenmhoresco,other,Water Source Heat Pump,Large (1MW+),operational,Operating,Highland,57.4728,-4.22725
+Ormsary Fish Farm Wshp,other,Water Source Heat Pump,Large (1MW+),consented,"Consented, not built",Argyll and Bute,55.88622,-5.62352

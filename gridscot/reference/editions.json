@@ -1,0 +1,24 @@
+{
+ "projects": {
+  "edition": "October 2026",
+  "file": "https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv",
+  "released": "2026-11-13"
+ },
+ "register": {
+  "edition": "18 December 2026"
+ },
+ "waiting": {
+  "edition": "26 December 2026"
+ },
+ "sites": {
+  "edition": "December 2026"
+ },
+ "price": {
+  "edition": "January to March 2027",
+  "files": [
+   "/sites/default/files/2026-11/default-tariff-cap-level.xlsx",
+   "/sites/default/files/2026-11/annex-2-wholesale-cost-allowance-methodology.xlsx",
+   "/sites/default/files/2026-08/Annex-3-network-cost-allowance-methodology-electricity-v1.25.xlsx"
+  ]
+ }
+}

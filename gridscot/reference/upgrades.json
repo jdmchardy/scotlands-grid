@@ -1,0 +1,327 @@
+{
+ "projects": [
+  {
+   "name": "Eastern Green Link 2",
+   "what": "Undersea cable, Peterhead to Yorkshire. It goes round all four bottlenecks.",
+   "due": 2029,
+   "was": 2024,
+   "status": "building",
+   "cost_bn": 4.3,
+   "cost_note": "First proposed in 2012, planned for 2023 to 2024",
+   "fixes": [
+    "SSEN-S",
+    "SSE-SP",
+    "SCOTEX",
+    "SSHARN"
+   ],
+   "source": "SSEN Transmission",
+   "url": "https://www.ssen-transmission.co.uk/projects/project-map/eastern-green-link-2/",
+   "id": "egl2",
+   "adds": {
+    "SSEN-S": 2000,
+    "SSE-SP": 2000,
+    "SCOTEX": 2000,
+    "SSHARN": 2000
+   }
+  },
+  {
+   "name": "Eastern Green Link 1",
+   "what": "Undersea cable, East Lothian to County Durham. It goes round the border only.",
+   "due": 2030,
+   "was": 2024,
+   "status": "building",
+   "cost_bn": 2.5,
+   "cost_note": "£2.0bn allowed by Ofgem in 2018/19 prices, scaled here to today’s",
+   "fixes": [
+    "SCOTEX"
+   ],
+   "source": "Ofgem and the National Audit Office",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2026/09/Upgrading-the-electricity-transmission-network.pdf",
+   "id": "egl1",
+   "adds": {
+    "SCOTEX": 2000
+   }
+  },
+  {
+   "name": "Kintore to Tealing to Westfield",
+   "what": "New 400kV line down the east side.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": "Part of SSEN’s £29bn programme",
+   "fixes": [
+    "SSEN-S",
+    "SSE-SP"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Beauly to Blackhillock to Peterhead",
+   "what": "New 400kV line across the north east.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": "Part of SSEN’s £29bn programme",
+   "fixes": [],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Spittal to Loch Buidhe to Beauly",
+   "what": "New 400kV line from Caithness.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": "Part of SSEN’s £29bn programme",
+   "fixes": [],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Beauly to Denny",
+   "what": "Second circuit raised to 400kV.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": "Part of SSEN’s £29bn programme",
+   "fixes": [
+    "SSEN-S",
+    "SSE-SP"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Denny to Wishaw",
+   "what": "New 400kV link through the central belt.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": null,
+   "fixes": [],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Elvanfoot to Harker",
+   "what": "Stronger wires on the western line over the border.",
+   "due": 2030,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": null,
+   "fixes": [
+    "SCOTEX"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Eastern Green Link 3",
+   "what": "Undersea cable, Peterhead to Lincolnshire.",
+   "due": 2033,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": null,
+   "fixes": [
+    "SSEN-S",
+    "SSE-SP",
+    "SCOTEX",
+    "SSHARN"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "Eastern Green Link 4",
+   "what": "Undersea cable, Fife to the east of England.",
+   "due": 2034,
+   "was": null,
+   "status": "planning",
+   "cost_bn": null,
+   "cost_note": null,
+   "fixes": [
+    "SCOTEX",
+    "SSHARN"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  },
+  {
+   "name": "New line, Scotland to north west England",
+   "what": "Onshore, over the border.",
+   "due": 2034,
+   "was": null,
+   "status": "early",
+   "cost_bn": 1.0,
+   "cost_note": "NESO puts it between £0.5bn and £1.5bn. The date is the earliest possible.",
+   "fixes": [
+    "SCOTEX",
+    "SSHARN"
+   ],
+   "source": "NESO",
+   "url": "https://www.neso.energy/document/383401/download"
+  }
+ ],
+ "grid": {
+  "years": [
+   2025,
+   2026,
+   2027,
+   2028,
+   2029,
+   2030,
+   2031,
+   2032,
+   2033,
+   2034,
+   2035
+  ],
+  "scenario": "Holistic Transition",
+  "fits": {
+   "SSEN-S": [
+    2600,
+    3885,
+    4596,
+    4596,
+    5761,
+    6068,
+    6068,
+    6068,
+    11860,
+    11860,
+    13661
+   ],
+   "SSE-SP": [
+    4002,
+    4408,
+    4861,
+    4861,
+    4923,
+    7313,
+    7313,
+    7313,
+    12917,
+    12917,
+    14577
+   ],
+   "SCOTEX": [
+    6700,
+    7041,
+    9610,
+    9610,
+    11456,
+    15354,
+    15354,
+    15561,
+    15627,
+    15673,
+    19290
+   ],
+   "SSHARN": [
+    9400,
+    10609,
+    10609,
+    10609,
+    10609,
+    15947,
+    15947,
+    18037,
+    18037,
+    19957,
+    22029
+   ]
+  },
+  "windy": {
+   "SSEN-S": [
+    4616,
+    4692,
+    4937,
+    5397,
+    6168,
+    8552,
+    10287,
+    12394,
+    15648,
+    18368,
+    21057
+   ],
+   "SSE-SP": [
+    6064,
+    6124,
+    6375,
+    6839,
+    7516,
+    9655,
+    11871,
+    14344,
+    17423,
+    19565,
+    23391
+   ],
+   "SCOTEX": [
+    10148,
+    10707,
+    11298,
+    12587,
+    14220,
+    17175,
+    19201,
+    23855,
+    26205,
+    28063,
+    31019
+   ],
+   "SSHARN": [
+    14681,
+    15996,
+    15396,
+    15372,
+    19041,
+    21325,
+    22481,
+    26118,
+    28159,
+    29511,
+    32970
+   ]
+  },
+  "source": "NESO, Electricity Ten Year Statement 2025",
+  "url": "https://www.neso.energy/document/383896/download"
+ },
+ "home": {
+  "year": "2030 to 2031",
+  "pay_from": 44,
+  "pay_to": 104,
+  "pay": 60,
+  "save_jam": 100,
+  "save_gas": 20,
+  "net": 60,
+  "invest_bn": 70,
+  "jam_without_bn": [
+   10.9,
+   12.7
+  ],
+  "jam_late_bn": [
+   6.6,
+   7.8
+  ],
+  "jam_with_bn": [
+   2.8,
+   3.6
+  ],
+  "gas_now": 0.9,
+  "gas_then": 0.3,
+  "late": 50,
+  "of": 56,
+  "source": "National Audit Office, September 2026, using Ofgem’s estimates",
+  "url": "https://www.nao.org.uk/wp-content/uploads/2026/09/Upgrading-the-electricity-transmission-network.pdf"
+ }
+}

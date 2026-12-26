@@ -1,0 +1,166 @@
+prefix,name,kind,zone,lat,lon
+T_SGRWO-,Seagreen,wind_offshore,N,56.60,-1.80
+T_INCWO-,Inch Cape,wind_offshore,S,56.49,-2.20
+T_MOWEO-,Moray East,wind_offshore,N,58.19,-2.72
+T_MOWWO-,Moray West,wind_offshore,N,58.09,-3.02
+T_BEATO-,Beatrice,wind_offshore,N,58.26,-2.88
+T_NNGAO-,Neart na Gaoithe,wind_offshore,S,56.27,-2.32
+T_ABRBO-,Aberdeen Bay,wind_offshore,N,57.22,-1.98
+E_KINCW-,Kincardine floating,wind_offshore,N,57.00,-1.87
+E_HYWDW-,Hywind Scotland,wind_offshore,N,57.48,-1.35
+T_WHILW-,Whitelee,wind_onshore,S,55.69,-4.27
+T_VKNGW-,Viking (Shetland),wind_onshore,N,60.26,-1.27
+T_KLGLW-,Kilgallioch,wind_onshore,S,55.07,-4.79
+T_SOKYW-,South Kyle,wind_onshore,S,55.28,-4.33
+T_STLGW-,Stronelairg,wind_onshore,N,57.10,-4.46
+T_DOREW-,Dorenell,wind_onshore,N,57.35,-3.10
+T_AKGLW-,Aikengall,wind_onshore,S,55.92,-2.48
+T_CRYRW-,Crystal Rig,wind_onshore,S,55.89,-2.52
+T_NOKYW-,North Kyle,wind_onshore,S,55.37,-4.37
+T_GRIFW-,Griffin,wind_onshore,N,56.57,-3.75
+T_CLDCW-,Clyde,wind_onshore,S,55.47,-3.66
+T_CLDNW-,Clyde,wind_onshore,S,55.47,-3.66
+T_CLDSW-,Clyde,wind_onshore,S,55.47,-3.66
+T_BLLA-,Black Law,wind_onshore,S,55.77,-3.73
+T_FARR-,Farr,wind_onshore,N,57.33,-4.10
+T_CUMHW-,Cumberhead,wind_onshore,S,55.56,-3.95
+T_GORDW-,Gordonbush,wind_onshore,N,58.06,-3.95
+T_FALGW-,Fallago Rig,wind_onshore,S,55.82,-2.67
+T_HRSTW-,Harestanes,wind_onshore,S,55.25,-3.55
+T_HADHW-,Hadyard Hill,wind_onshore,S,55.25,-4.72
+2__PENEC,Paul's Hill and other Eneco sites,wind_onshore,N,57.41,-3.47
+2__PSTAT,Cairn Uish and other Statkraft sites,wind_onshore,N,57.54,-3.36
+T_ARCHW-,Arecleoch,wind_onshore,S,55.06,-4.82
+T_BEINW-,Beinneun,wind_onshore,N,57.09,-4.97
+T_BHLAW-,Bhlaraidh,wind_onshore,N,57.22,-4.62
+T_LIMKW-,Limekiln,wind_onshore,N,58.52,-3.73
+T_DUNGW-,Dunmaglass,wind_onshore,N,57.23,-4.25
+E_BTUIW-,Beinn an Tuirc,wind_onshore,N,55.57,-5.57
+T_CREAW-,Creag Riabhach,wind_onshore,N,58.28,-4.50
+T_KPMRW-,Kype Muir,wind_onshore,S,55.60,-4.09
+T_KYPEW-,Kype Muir Extension,wind_onshore,S,55.60,-4.07
+T_SAKNW-,Sandy Knowe,wind_onshore,S,55.37,-3.97
+T_PLOEW-,Pencloe,wind_onshore,S,55.34,-4.16
+E_BRDUW-,Braes of Doune,wind_onshore,N,56.27,-4.06
+T_DRSLW-,Dersalloch,wind_onshore,S,55.32,-4.50
+T_ENHLW-,Enoch Hill,wind_onshore,S,55.32,-4.28
+T_STRNW-,Strathy North,wind_onshore,N,58.48,-4.02
+T_CGTHW-,Corriegarth,wind_onshore,N,57.19,-4.33
+T_LCLTW-,Lochluichart,wind_onshore,N,57.69,-4.76
+T_KILBW-,Kilbraur,wind_onshore,N,58.05,-4.07
+T_BENBW-,Benbrack,wind_onshore,S,55.27,-4.25
+T_DWEXW-,Douglas West Extension,wind_onshore,S,55.55,-3.90
+T_DOUGW-,Douglas West,wind_onshore,S,55.56,-3.87
+T_MILWW-,Millennium,wind_onshore,N,57.13,-4.85
+E_BRYBW-,Berry Burn,wind_onshore,N,57.47,-3.58
+T_WISTW-,Brockloch Rig (Windy Standard),wind_onshore,S,55.28,-4.15
+T_KENNW-,Kennoxhead,wind_onshore,S,55.50,-3.90
+E_MOYEW-,Moy,wind_onshore,N,57.39,-4.07
+T_BLKWW-,Blackcraig,wind_onshore,S,55.12,-4.03
+T_GLWSW-,Galawhistle,wind_onshore,S,55.54,-3.93
+T_MKHLW-,Mark Hill,wind_onshore,S,55.14,-4.82
+E_BABAW-,Baillie,wind_onshore,N,58.56,-3.66
+T_GLNKW-,Glen Kyllachy,wind_onshore,N,57.33,-4.02
+E_HBHDW-,Harburnhead,wind_onshore,S,55.82,-3.55
+T_HAGHW-,Hagshaw Hill,wind_onshore,S,55.56,-3.90
+T_HAHAW-,Hagshaw Hill,wind_onshore,S,55.56,-3.90
+T_MIDMW-,Middle Muir,wind_onshore,S,55.51,-3.81
+T_AFTOW-,Afton,wind_onshore,S,55.31,-4.17
+T_BROCW-,Broken Cross,wind_onshore,S,55.60,-3.83
+T_CRDEW-,Crossdykes,wind_onshore,S,55.18,-3.17
+T_CRMLW-,Corriemoillie,wind_onshore,N,57.68,-4.72
+E_HLTWW-,Hill of Towie,wind_onshore,N,57.51,-3.04
+T_CRGHW-,Carraig Gheal,wind_onshore,N,56.32,-5.28
+T_PRSTW-,Priestgill,wind_onshore,S,55.60,-3.98
+T_DALQW-,Dalquhandy,wind_onshore,S,55.58,-3.88
+T_WDRGW-,Windy Rig,wind_onshore,S,55.27,-4.18
+T_ACHRW-,A'Chruach,wind_onshore,N,56.13,-5.28
+E_TULWW-,Tullo,wind_onshore,N,56.84,-2.41
+T_EDINW-,Edinbane (Skye),wind_onshore,N,57.47,-6.42
+E_CLDRW-,Clashindarroch,wind_onshore,N,57.37,-2.93
+E_MINSW-,Minsca,wind_onshore,S,55.10,-3.25
+E_AIRSW-,Airies,wind_onshore,S,54.97,-4.71
+T_EWHLW-,Ewe Hill,wind_onshore,S,55.13,-3.13
+T_TWSHW-,Twentyshilling,wind_onshore,S,55.33,-3.94
+E_GRGRW-,Greengairs East,wind_onshore,S,55.91,-3.93
+E_STRHW-,Strathrory,wind_onshore,N,57.80,-4.28
+E_ABRTW-,Auchrobert,wind_onshore,S,55.62,-3.99
+E_CMSTW-,Camster II,wind_onshore,N,58.40,-3.25
+E_PIBUW-,Pines Burn,wind_onshore,S,55.37,-2.72
+E_ASHWW-,Andershaw,wind_onshore,S,55.52,-3.81
+E_BLARW-,Blary Hill,wind_onshore,N,55.53,-5.62
+E_SWBKW-,Solwaybank,wind_onshore,S,55.10,-3.10
+T_SANQW-,Sanquhar Community,wind_onshore,S,55.32,-4.02
+T_TDBNW-,Toddleburn,wind_onshore,S,55.77,-2.81
+E_CNCLW-,Coire na Cloiche,wind_onshore,N,57.79,-4.38
+E_DALSW-,Dalswinton,wind_onshore,S,55.18,-3.66
+T_HALSW-,Halsary,wind_onshore,N,58.43,-3.41
+E_HRHLW-,Hare Hill Extension,wind_onshore,S,55.37,-4.12
+E_BETHW-,Beinn Tharsuinn,wind_onshore,N,57.82,-4.28
+T_DNLWW-,Dun Law Extension,wind_onshore,S,55.82,-2.85
+E_HLGLW-,Hill of Glaschyle,wind_onshore,N,57.51,-3.62
+T_WHIHW-,Whiteside Hill,wind_onshore,S,55.32,-4.02
+E_GLCHW-,Glenchamber,wind_onshore,S,54.96,-4.75
+T_BDCHW-,Bad a Cheo,wind_onshore,N,58.42,-3.42
+E_GLOFW-,Glens of Foudland,wind_onshore,N,57.39,-2.70
+E_ASLVW-,Assel Valley,wind_onshore,S,55.22,-4.83
+T_MYGPW-,Minnygap,wind_onshore,S,55.25,-3.52
+E_BNWKW-,Burn of Whilk,wind_onshore,N,58.35,-3.21
+T_FSDLW-,Freasdail,wind_onshore,N,55.78,-5.48
+T_GNAPW-,Glen App,wind_onshore,S,55.02,-5.03
+T_COUWW-,Cour,wind_onshore,N,55.68,-5.48
+T_ANSUW-,An Suidhe,wind_onshore,N,56.22,-5.20
+E_KHLLW-,Kirk Hill,wind_onshore,S,55.30,-4.74
+T_TRLGW-,Tralorg,wind_onshore,S,55.23,-4.81
+E_CLFLW-,Clachan Flats,wind_onshore,N,56.28,-4.96
+E_TLYMW-,Tullymurdoch,wind_onshore,N,56.67,-3.29
+E_GDSTW-,Gordonstown,wind_onshore,N,57.46,-2.48
+T_PGBIW-,Pogbie,wind_onshore,S,55.83,-2.85
+E_BRNLW-,Brownieleys,wind_onshore,N,56.84,-2.38
+E_CRGTW-,Craig 2,wind_onshore,S,55.16,-3.07
+T_KTHLW-,Keith Hill,wind_onshore,S,55.82,-2.83
+T_GLNDO-,Glendoe,hydro,N,57.09,-4.57
+M_CAS-CON,Conon cascade,hydro,N,57.62,-4.83
+M_CAS-BEU,Beauly cascade,hydro,N,57.44,-4.55
+M_SLOY-,Sloy,hydro,N,56.25,-4.71
+T_SLOY-,Sloy,hydro,N,56.25,-4.71
+T_FINL-,Finlarig,hydro,N,56.48,-4.32
+2__PMARB,Lochaber,hydro,N,56.83,-5.08
+T_ERRO-,Errochty,hydro,N,56.72,-3.99
+M_CAS-CLU,Clunie cascade,hydro,N,56.72,-3.78
+M_CAS-MOR,Moriston cascade,hydro,N,57.21,-4.83
+M_CAS-KIL,Killin cascade,hydro,N,56.49,-4.36
+T_FASN-,Fasnakyle,hydro,N,57.32,-4.79
+E_FASN-,Fasnakyle,hydro,N,57.32,-4.79
+E_CLAC-,Clachan,hydro,N,56.28,-4.92
+M_CAS-GAR,Garry cascade,hydro,N,57.07,-5.02
+T_NANT-,Nant,hydro,N,56.36,-5.20
+T_CRUA-,Cruachan,pumped,S,56.39,-5.11
+T_FOYE-,Foyers,pumped,N,57.26,-4.49
+T_TORN-,Torness,nuclear,S,55.97,-2.41
+T_HUNB-,Hunterston B (closed),nuclear,S,55.72,-4.89
+T_PEHE-,Peterhead,gas,N,57.48,-1.79
+T_GRMO-,Grangemouth CHP,gas,S,56.02,-3.69
+E_MARK-,Markinch biomass,biomass,S,56.20,-3.16
+T_COALB-,Coalburn battery,battery,S,55.58,-3.89
+T_BLHLB-,Blackhillock battery,battery,N,57.53,-2.95
+T_KILSB-,Kilmarnock South battery,battery,S,55.58,-4.49
+T_HRSTB-,Harestanes battery,battery,S,55.25,-3.55
+T_WHLWB-,Whitelee battery,battery,S,55.69,-4.27
+T_WISHB-,Wishaw battery,battery,S,55.77,-3.92
+E_BROXB-,Broxburn battery,battery,S,55.94,-3.47
+T_COYLB-,Coylton battery,battery,S,55.44,-4.50
+E_LITRB-,Little Raith battery,battery,S,56.11,-3.30
+T_NLSTB-,Neilston battery,battery,S,55.78,-4.43
+E_ROARB-,Roaring Hill battery,battery,S,56.18,-3.15
+E_CATHB-,Cathkin battery,battery,S,55.80,-4.20
+E_JAMBB-,Jamesfield battery,battery,N,56.35,-3.30
+E_OVRHB-,Overhill battery,battery,N,,
+E_CUPAB-,Coupar Angus battery,battery,N,56.54,-3.27
+E_DALMB-,Dalmarnock battery,battery,S,55.84,-4.21
+E_SHILB-,Shilton Lane battery,battery,S,,
+E_ARBRB-,Arbroath battery,battery,N,56.57,-2.60
+E_DYCEB-,Dyce battery,battery,N,57.20,-2.19
+E_HOLMB-,Holmston battery,battery,S,55.46,-4.60
+E_ERSKB-,Erskine battery,battery,S,55.90,-4.47
+T_ECCLB-,Eccles battery,battery,S,55.67,-2.33
