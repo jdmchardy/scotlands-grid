@@ -1,0 +1,107 @@
+# Keeps the public site current Every three hours it looks for
+# new data, tests it, saves what changed to this repository, and puts the page back on GitHub Pages.
+# To set up: Settings > Pages > Source: GitHub Actions, before adding this file. The first run takes about 15 minutes, to fill in a year.
+name: Update the site
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+
+      # GitHub's upload page takes 100 files at a time, so a browser upload carries the hill shading as one file.
+      # The first run unpacks it, and "Save what changed" keeps the pictures in the repository.
+      - name: Unpack the hill shading, if it came as one file
+        run: |
+          if [ -f web/projects/relief.zip ]; then
+            unzip -qo web/projects/relief.zip -d web/projects
+            rm web/projects/relief.zip
+          fi
+
+      # The half-hourly history. If it is ever lost, the next run fetches it again.
+      - uses: actions/cache/restore@v6
+        with:
+          path: data
+          key: history-${{ github.run_id }}
+          restore-keys: history-
+
+      - name: Look for new editions of the slower data
+        id: update
+        continue-on-error: true
+        run: python -m gridscot --update --if-due | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Test it
+        id: test
+        continue-on-error: true
+        run: python -m pytest -q
+
+      - name: Go back to the old data if a test failed
+        if: steps.test.outcome == 'failure'
+        run: |
+          git checkout -- web/projects gridscot/reference
+          python -m pytest -q
+
+      - name: Save what changed
+        run: |
+          git add web/projects gridscot/reference
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "New data, $(date -u +'%-d %B %Y')"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Fetch the half-hourly data
+        id: fetch
+        continue-on-error: true
+        run: python -m gridscot --fetch-only | tr '\r' '\n' | tail -n 12
+
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: data
+          key: history-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - run: python -m gridscot --snapshot site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: pages
+
+      # The site is up with the last good data. Failing here makes GitHub email whoever set this up.
+      - name: Say if anything needs a look
+        if: contains(join(steps.*.outcome), 'failure')
+        run: |
+          echo "Looking for new editions: ${{ steps.update.outcome }}. Tests: ${{ steps.test.outcome }}. Half-hourly data: ${{ steps.fetch.outcome }}."
+          exit 1
