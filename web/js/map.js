@@ -114,7 +114,7 @@ const GridMap = (() => {
   // The title sits over the map, so it steps aside when a pop-up needs the space.
   function clear(popup) {
     const box = popup?.isOpen() && popup.getElement()?.getBoundingClientRect(), wrap = $('map').parentElement;
-    wrap.classList.toggle('covered', !!box && [...wrap.querySelectorAll('.overlay h2,.overlay p')].some(e => { const r = e.getBoundingClientRect(); return r.left < box.right && r.right > box.left && r.top < box.bottom && r.bottom > box.top; }));
+    wrap.classList.toggle('covered', !!box && [...wrap.querySelectorAll('.overlay h1,.overlay p')].some(e => { const r = e.getBoundingClientRect(); return r.left < box.right && r.right > box.left && r.top < box.bottom && r.bottom > box.top; }));
   }
 
   // What each limit cost over the last 12 months.

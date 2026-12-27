@@ -6,7 +6,7 @@ The page has eight tabs:
 
 | Tab | What it shows |
 |---|---|
-| The grid today | Key facts, the map of power lines and bottlenecks, and the four limits |
+| The grid today | The map of power lines and bottlenecks, then key facts and the four limits |
 | What's coming | Wind farms and power lines being built, when, and how much more power could get through |
 | Planning | How long permission takes compared with building, what delay costs, and what is changing |
 | Projects map | Every renewable project, with filters, a searchable list, links to the grid data and each wind farm's turbines |

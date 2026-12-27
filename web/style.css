@@ -41,7 +41,7 @@ input[type=date],input[type=search]{min-height:44px;padding:0 10px;border:1px so
 .mapwrap{position:relative;overflow:hidden}
 #map{position:absolute;inset:0;background:var(--sea);font:inherit;z-index:0}
 .overlay{position:absolute;left:max(3vw,16px);top:28px;width:min(440px,60%);z-index:500;pointer-events:none}
-.overlay h2{font-size:clamp(28px,3.1vw,44px);line-height:1.06;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.overlay h1{max-width:none;font-size:clamp(28px,3.1vw,44px);line-height:1.06;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
 .overlay p{margin-top:12px;color:var(--soft);font-size:15px;max-width:34ch;--back:color-mix(in srgb,var(--sea) 78%,transparent);background:var(--back);box-shadow:0 0 0 6px var(--back);border-radius:2px}
 .mapkey{position:absolute;left:max(calc(3vw - 10px),6px);bottom:22px;padding:4px 10px;border-radius:8px;background:color-mix(in srgb,var(--sea) 78%,transparent);z-index:500;display:grid;gap:4px;font-size:14px;color:var(--ink)}
 .mapkey label{display:flex;gap:9px;align-items:center;min-height:30px;cursor:pointer}
@@ -72,7 +72,7 @@ input[type=date],input[type=search]{min-height:44px;padding:0 10px;border:1px so
 .leaflet-bar a{background:var(--panel);color:var(--ink);border-color:var(--axis);width:40px!important;height:40px!important;line-height:40px!important}.leaflet-bar a:hover{background:var(--raise);color:var(--ink)}
 .blabel>div{position:absolute;width:max-content;left:0;top:0;transform:translateY(-50%);display:grid;padding:3px 9px 5px;border-radius:6px;background:color-mix(in srgb,var(--panel) 92%,transparent);white-space:nowrap;line-height:1.15}
 .blabel>div{transition:opacity .15s}.blabel .hot,.blabel .hot span{background:var(--off);color:var(--ink)}.blabel .dim{opacity:.35}
-.covered .overlay :is(h2,p){visibility:hidden}
+.covered .overlay :is(h1,p){visibility:hidden}
 .blabel.up>div{transform:translateY(-92%)}
 @media(max-width:389px){.blabel.far>div{left:-34px}}
 .blabel b{font-size:18px;font-weight:700;letter-spacing:-.01em}.blabel span{font-size:13px;color:var(--soft)}
@@ -171,7 +171,7 @@ details.tv{margin-top:6px;font-size:14px}details.tv summary{cursor:pointer;color
   .now{grid-template-columns:minmax(0,1fr);height:auto}
   .mapwrap{height:max(790px,min(100vh,880px))}
   #map{bottom:148px}.mapkey{left:0;right:0;bottom:0;height:148px;border-radius:0;background:var(--sea);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:0 18px;align-content:center}
-  .overlay{width:auto;right:16px;top:18px}.overlay p{max-width:none}.overlay h2{font-size:clamp(25px,6.6vw,34px)}
+  .overlay{width:auto;right:16px;top:18px}.overlay p{max-width:none}.overlay h1{font-size:clamp(25px,6.6vw,34px)}
   .nowside{padding:22px max(5vw,16px)}
 }
 @media(max-width:900px){

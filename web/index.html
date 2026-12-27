@@ -19,24 +19,24 @@
 
 <main>
 <div class="view" id="grid">
-  <section class="band take">
-    <h1 id="gridhead">Scotland’s grid over the last 12 months</h1>
-    <ul id="gridfacts" class="takes"><li><p>Adding up the last 12 months…</p></li></ul>
-    <p class="small" id="gridsource"></p>
-  </section>
   <section class="now" aria-label="Map of the grid">
     <div class="mapwrap">
       <div id="map" role="application" aria-label="Map of Scottish power lines, power stations and grid bottlenecks"></div>
       <div class="overlay">
         <div class="modes" role="group" aria-label="Map view"><button type="button" data-mode="cost" aria-pressed="true">Last 12 months</button><button type="button" data-mode="now" aria-pressed="false">Right now</button></div>
-        <h2 id="headline">Where the lines fill up</h2>
+        <h1 id="headline">Where the lines fill up</h1>
         <p id="asof"></p>
       </div>
       <div class="mapkey" id="mapkey"></div>
     </div>
     <aside class="nowside" id="side"></aside>
   </section>
-  <section class="band">
+  <section class="band take">
+    <h2 id="gridhead">Scotland’s grid over the last 12 months</h2>
+    <ul id="gridfacts" class="takes"><li><p>Adding up the last 12 months…</p></li></ul>
+    <p class="small" id="gridsource"></p>
+  </section>
+  <section class="band tint">
     <h2>What happens when a line is full</h2>
     <ol class="steps">
       <li><h3>Each route has a limit</h3><p>NESO, which runs the grid, sets how much each group of lines can carry safely. The limit drops when equipment is out for repair or building work.</p></li>
@@ -45,7 +45,7 @@
       <li><h3>The cost goes on bills</h3><p>Both payments are collected from electricity customers across Great Britain, under “balancing the grid”.</p></li>
     </ol>
   </section>
-  <section class="band tint">
+  <section class="band">
     <h2>The four limits, north to south</h2>
     <div id="bounds" class="bounds"></div>
     <p class="small" id="boundsource"></p>
