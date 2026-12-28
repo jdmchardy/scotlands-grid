@@ -53,7 +53,7 @@ const GridMap = (() => {
     map.fitBounds(wide ? [[53.75, -6.3], [58.75, .7]] : [[53.55, -6.0], [58.75, 2.6]], { paddingTopLeft: [wide ? Math.min(w * .3, 330) : 0, wide ? 10 : 235], paddingBottomRight: [wide ? 80 : w < 380 ? 14 : 0, 10], animate: false });
   }
 
-  const at = (x, icon, size, popup) => L.marker([x.lat, x.lon], { icon: L.divIcon({ html: icon, className: '', iconSize: [size * 2, size * 2] }), title: x.name, alt: x.name, keyboard: true }).bindPopup(popup);
+  const at = (x, icon, size, popup) => L.marker([x.lat, x.lon], { icon: L.divIcon({ html: icon, className: '', iconSize: [size * 2, size * 2] }), title: x.name, alt: x.name, keyboard: true }).bindPopup(popup, { maxWidth: 320 });
   const canvas = (size, ...kids) => s('svg', { width: size * 2, height: size * 2, viewBox: `${-size} ${-size} ${size * 2} ${size * 2}` }, s('circle', { r: size, fill: 'transparent' }), kids);
   function stations(list, details) {
     for (const g of Object.values(layers)) g.clearLayers();

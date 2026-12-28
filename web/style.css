@@ -64,10 +64,11 @@ input[type=date],input[type=search]{min-height:44px;padding:0 10px;border:1px so
 
 .leaflet-container{font:inherit}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--bg);color:var(--ink)}.leaflet-popup-content-wrapper{border-radius:8px;border:1px solid var(--axis)}.leaflet-container a{color:var(--accent)}.leaflet-container a.leaflet-popup-close-button{width:36px;height:36px;line-height:36px;color:var(--soft)}
-.leaflet-popup-content{margin:16px 18px;line-height:1.45;font-size:15px;min-width:210px}
-.leaflet-popup-content h3{font-size:18px;margin-bottom:6px}
-.leaflet-popup-content dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
-.leaflet-popup-content dt{color:var(--soft)}.leaflet-popup-content dd{overflow-wrap:anywhere}
+/* Leaflet sizes a pop-up by measuring this box, so max-content makes it measure whole rows and not the narrowest fit. */
+.leaflet-popup-content{margin:16px 18px;line-height:1.45;font-size:15px;min-width:210px;width:max-content;max-width:calc(100vw - 58px)}
+.leaflet-popup-content h3{font-size:18px;margin-bottom:6px;padding-right:16px}
+.leaflet-popup-content dl{display:grid;grid-template-columns:auto minmax(min-content,1fr);gap:4px 14px}
+.leaflet-popup-content dt{color:var(--soft)}.leaflet-popup-content dd{overflow-wrap:break-word}
 .leaflet-control-attribution{background:var(--sea)!important;color:var(--soft);font-size:12px}.leaflet-control-attribution a{color:var(--ink)}
 .leaflet-bar a{background:var(--panel);color:var(--ink);border-color:var(--axis);width:40px!important;height:40px!important;line-height:40px!important}.leaflet-bar a:hover{background:var(--raise);color:var(--ink)}
 .blabel>div{position:absolute;width:max-content;left:0;top:0;transform:translateY(-50%);display:grid;padding:3px 9px 5px;border-radius:6px;background:color-mix(in srgb,var(--panel) 92%,transparent);white-space:nowrap;line-height:1.15}
